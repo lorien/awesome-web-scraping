@@ -11,7 +11,6 @@ This list contains JavaScript libraries related to web scraping and data process
    * [Text Processing](#text-processing)
    * [Natural Language Processing](#natural-language-processing)
    * [Structured Formats](#structured-formats)
-   * [Job Queue](#job-queue)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Proxy Server](#proxy-server)
@@ -182,11 +181,6 @@ This list contains JavaScript libraries related to web scraping and data process
 
 ### Structured Formats : Email
 * [mailparser](https://github.com/andris9/mailparser) - Decode mime formatted e-mails
-
-## Job Queue
-
-* [kue](https://github.com/Automattic/kue) - Kue is a priority job queue backed by redis, built for node.js
-* [bull](https://github.com/OptimalBits/bull) - A lightweight, robust and fast job processing queue. Carefully written for rock solid stability and atomicity.
 
 ## Concurrency
 

@@ -13,7 +13,6 @@ This list contains python libraries related to web scraping and data processing
 * [Natural Language Processing](#natural-language-processing)
 * [Structured Formats](#structured-formats)
 * [Data Serialization](#data-serialization)
-* [Job Queue](#job-queue)
 * [Concurrency](#concurrency)
 * [URL and Network Address](#url-and-network-address)
 * [Account Management](#account-management)
@@ -307,15 +306,6 @@ Libraries for working with human languages.
 * [msgpack](https://github.com/msgpack/msgpack-python) - MessagePack serializer implementation for Python
 * [pydantic](https://github.com/pydantic/pydantic) - Data validation using Python type hints
 * [cloudpickle](https://github.com/cloudpipe/cloudpickle) - Extended pickling support for Python objects
-
-## Job Queue
-* [celery](http://www.celeryproject.org/) - An asynchronous task queue/job queue based on distributed message passing.
-* [huey](https://github.com/coleifer/huey) - Little multi-threaded task queue.
-* [mrq](https://github.com/pricingassistant/mrq) - Mr. Queue - A distributed worker task queue in Python using Redis & gevent.
-* [RQ](https://github.com/rq/rq) - lightweight task queue manager based on redis
-* [simpleq](https://github.com/rdegges/simpleq) - A simple, infinitely scalable, Amazon SQS based queue.
-* [python-gearman](https://github.com/Yelp/python-gearman) - python API for Gearman
-* [kombu](https://github.com/celery/kombu) - Messaging library for Python
 
 ## Concurrency
 

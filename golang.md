@@ -11,7 +11,6 @@ This list contains Golang libraries related to web scraping and data processing
    * [Text Processing](#text-processing)
    * [Natural Language Processing](#natural-language-processing)
    * [Structured Formats](#structured-formats)
-   * [Job Queue](#job-queue)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Other Golang Lists](#other-golang-lists)
@@ -139,11 +138,6 @@ This list contains Golang libraries related to web scraping and data processing
 
 ### Structured Formats : Email
 * [go-message](https://github.com/emersion/go-message) - A streaming library for the Internet Message Format and mail messages
-
-## Job Queue
-
-* [NSQ](https://github.com/nsqio/nsq) - A realtime distributed messaging platform.
-* [NATS](https://github.com/nats-io/go-nats) - Golang client for NATS, the cloud native messaging system.
 
 ## Concurrency
 

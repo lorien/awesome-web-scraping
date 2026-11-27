@@ -11,7 +11,6 @@ This list contains Java libraries related to web scraping and data processing
    * [Text Processing](#text-processing)
    * [Natural Language Processing](#natural-language-processing)
    * [Structured Formats](#structured-formats)
-   * [Job Queue](#job-queue)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Other Java Lists](#other-java-lists)
@@ -77,10 +76,6 @@ This list contains Java libraries related to web scraping and data processing
 
 ### Structured Formats : General
 * [Apache Tika](https://tika.apache.org/) - Content detection and analysis toolkit extracting text and metadata from documents
-
-## Job Queue
-
-* TODO
 
 ## Concurrency
 

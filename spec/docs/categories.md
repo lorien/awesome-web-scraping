@@ -42,18 +42,16 @@ subcategories.
    Microformats, Portable Executable, Bookmarks File, Email, and more.
 9. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, msgpack, schema-validation libraries, extended pickling.
-10. **Job Queue** — background job queues and worker systems; message queue
-    libraries are folded in here.
-11. **Concurrency** — event loops, greenlets, thread and process pools.
-12. **URL and Network Address** — URL and address manipulation.
+10. **Concurrency** — event loops, greenlets, thread and process pools.
+11. **URL and Network Address** — URL and address manipulation.
     - `URL and Network Address : URL`
     - `URL and Network Address : Network Address`
     - `URL and Network Address : Domain Names`
-13. **Account Management** — automated creation and operation of remote
+12. **Account Management** — automated creation and operation of remote
     accounts.
-14. Standing single purpose categories: Proxy Tools, Proxy Server, Whois,
+13. Standing single purpose categories: Proxy Tools, Proxy Server, Whois,
     JavaScript Engine.
-15. **Other Lists** — links to sibling curated lists for the same language.
+14. **Other Lists** — links to sibling curated lists for the same language.
 
 New categories are added by updating this document first, so the tree stays
 consistent across languages.

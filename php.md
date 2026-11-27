@@ -11,7 +11,6 @@ This list contains PHP libraries related to web scraping and data processing
    * [Text Processing](#text-processing)
    * [Natural Language Processing](#natural-language-processing)
    * [Structured Formats](#structured-formats)
-   * [Job Queue](#job-queue)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Other PHP Lists](#other-php-lists)
@@ -135,13 +134,6 @@ This list contains PHP libraries related to web scraping and data processing
 
 ### Structured Formats : Email
 * [Email Reply Parser](https://github.com/willdurand/EmailReplyParser) - An email reply parser library.
-
-## Job Queue
-
-* [Pheanstalk](https://github.com/pda/pheanstalk) - A Beanstalkd client library.
-* [PHP AMQP](https://github.com/videlalvaro/php-amqplib) - A pure PHP AMQP library.
-* [Thumper](https://github.com/videlalvaro/Thumper) - A RabbitMQ pattern library.
-* [Bernard](https://github.com/bernardphp/bernard) - A multibackend abstraction library.
 
 ## Concurrency
 

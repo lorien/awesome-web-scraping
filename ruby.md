@@ -11,7 +11,6 @@ This list contains ruby libraries related to web scraping and data processing
    * [Text Processing](#text-processing)
    * [Natural Language Processing](#natural-language-processing)
    * [Structured Formats](#structured-formats)
-   * [Job Queue](#job-queue)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Other Ruby Lists](#other-ruby-lists)
@@ -241,19 +240,6 @@ This list contains ruby libraries related to web scraping and data processing
 
 ### Structured Formats : RDF
 * [rdf](https://github.com/ruby-rdf/rdf) - pure-Ruby library for working with Resource Description Framework (RDF) data
-
-## Job Queue
-
-* [Resque](https://github.com/resque/resque) - A Redis-backed Ruby library for creating background jobs, placing them on multiple queues.
-* [Delayed::Job](https://github.com/tobi/delayed_job) - Database backed asynchronous priority queue.
-* [Qu](https://github.com/bkeepers/qu) - A Ruby library for queuing and processing background jobs.
-* [Sidekiq](http://sidekiq.org) - A full-featured background processing framework for Ruby. It aims to be simple to integrate with any modern Rails application and much higher performance than other existing solutions.
-* [Sneakers](https://github.com/jondot/sneakers) - A fast background processing framework for Ruby and RabbitMQ
-* [Backburner](https://github.com/nesquena/backburner) - Backburner is a beanstalkd-powered job queue that can handle a very high volume of jobs.
-* [Delayed::Job](https://github.com/collectiveidea/delayed_job) - Database backed asynchronous priority queue.
-* [Que](https://github.com/chanks/que) - A Ruby job queue that uses PostgreSQL's advisory locks for speed and reliability.
-* [Shoryuken](https://github.com/phstc/shoryuken) - A super efficient AWS SQS thread based message processor for Ruby.
-* [Sucker Punch](https://github.com/brandonhilkert/sucker_punch) - A single process background processing library using Celluloid. Aimed to be Sidekiq's little brother.
 
 ## Concurrency
 
