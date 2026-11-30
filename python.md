@@ -179,7 +179,6 @@ Libraries for working with WebSocket.
 * [esmre](https://code.google.com/p/esmre/) - Regular expression accelerator.
 * [ftfy](https://github.com/LuminosoInsight/python-ftfy) - Makes Unicode text less broken and more consistent automagically.
 * [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
-* [babel](https://github.com/python-babel/babel) - An internationalization library for Python.
 
 ### Text Processing : Typography
 * [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
