@@ -254,13 +254,15 @@ Libraries for working with human languages.
 ## Structured Formats
 
 ### Structured Formats : General
-* [tablib](https://github.com/kennethreitz/tablib) - A module for Tabular Datasets in XLS, CSV, JSON, YAML.
 * [textract](https://github.com/deanmalmgren/textract) - Extract text from any document, Word, PowerPoint, PDFs, etc.
-* [messytables](https://github.com/okfn/messytables) - Tools for parsing messy tabular data
-* [rows](https://github.com/turicas/rows) - A common, beautiful interface to tabular data, no matter the format (currently CSV, HTML, XLS, TXT -- more coming!)
 * [markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
 * [docling](https://github.com/docling-project/docling) - Library for converting documents into structured data.
 * [pypandoc](https://github.com/JessicaTegner/pypandoc) - A thin wrapper for pandoc, the universal document converter.
+
+### Structured Formats : Tabular Data
+* [tablib](https://github.com/jazzband/tablib) - A module for Tabular Datasets in XLS, CSV, JSON, YAML.
+* [rows](https://github.com/turicas/rows) - A common, beautiful interface to tabular data, no matter the format (currently CSV, HTML, XLS, TXT -- more coming!)
+* [frictionless](https://github.com/frictionlessdata/frictionless-py) - Data management framework that describes, extracts, validates and transforms tabular data.
 
 ### Structured Formats : Office
 * [python-docx](https://github.com/python-openxml/python-docx) - Reads, queries and modifies Microsoft Word 2007/2008 docx files.
