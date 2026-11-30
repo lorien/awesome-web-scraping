@@ -248,9 +248,9 @@ Libraries for working with human languages.
 ### Structured Formats : Office
 * [python-docx](https://github.com/python-openxml/python-docx) - Reads, queries and modifies Microsoft Word 2007/2008 docx files.
 * [xlwt](https://github.com/python-excel/xlwt) / [xlrd](https://github.com/python-excel/xlrd) - Writing and reading data and formatting information from Excel files.
-* [XlsxWriter](https://xlsxwriter.readthedocs.org/) - A Python module for creating Excel .xlsx files.
+* [XlsxWriter](https://github.com/jmcnamara/XlsxWriter) - A Python module for creating Excel .xlsx files.
 * [xlwings](http://xlwings.org/) - A BSD-licensed library that makes it easy to call Python from Excel and vice versa.
-* [openpyxl](https://openpyxl.readthedocs.org/en/latest/) - A library for reading and writing Excel 2010 xlsx/xlsm/xltx/xltm files.
+* [openpyxl](https://foss.heptapod.net/openpyxl/openpyxl) - A library for reading and writing Excel 2010 xlsx/xlsm/xltx/xltm files.
 * [Marmir](https://github.com/brianray/mm) - Takes Python data structures and turns them into spreadsheets.
 
 ### Structured Formats : PDF
@@ -272,10 +272,10 @@ Libraries for working with human languages.
 * [cssutils](https://pypi.python.org/pypi/cssutils/) - A CSS library for Python.
 
 ### Structured Formats : ATOM/RSS
-* [feedparser](http://pythonhosted.org/feedparser/) - Universal feed parser.
+* [feedparser](https://github.com/kurtmckee/feedparser) - Universal feed parser.
 
 ### Structured Formats : SQL
-* [sqlparse](https://sqlparse.readthedocs.org/) - A non-validating SQL parser.
+* [sqlparse](https://github.com/andialbrecht/sqlparse) - A non-validating SQL parser.
 
 ### Structured Formats : HTTP
 * [http-parser](https://github.com/benoitc/http-parser) - HTTP request/response parser for python in C
