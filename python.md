@@ -265,7 +265,6 @@ Libraries for working with human languages.
 * [markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
 * [docling](https://github.com/docling-project/docling) - Library for converting documents into structured data.
 * [pypandoc](https://github.com/JessicaTegner/pypandoc) - A thin wrapper for pandoc, the universal document converter.
-* [tomllib](https://docs.python.org/3/library/tomllib.html) - (Python standard library) Parse TOML files.
 
 ### Structured Formats : Office
 * [python-docx](https://github.com/python-openxml/python-docx) - Reads, queries and modifies Microsoft Word 2007/2008 docx files.
@@ -293,6 +292,9 @@ Libraries for working with human languages.
 
 ### Structured Formats : YAML
 * [PyYAML](https://github.com/yaml/pyyaml) - YAML implementations for Python.
+
+### Structured Formats : TOML
+* [tomllib](https://docs.python.org/3/library/tomllib.html) - (Python standard library) Parse TOML files.
 
 ### Structured Formats : CSS
 * [cssutils](https://pypi.python.org/pypi/cssutils/) - A CSS library for Python.

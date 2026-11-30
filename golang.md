@@ -132,9 +132,11 @@ This list contains Golang libraries related to web scraping and data processing
 * [sh](https://github.com/mvdan/sh) - A shell parser and formatter
 * [slug](https://github.com/gosimple/slug) - URL-friendly slugify with multiple languages support.
 * [Slugify](https://github.com/avelino/slugify) - A Go slugify application that handles string.
-* [toml](https://github.com/BurntSushi/toml) - TOML configuration format (encoder/decoder with reflection).
 * [xpath](https://github.com/antchfx/xpath) - XPath package for Go.
 * [xquery](https://github.com/antchfx/xquery) - XQuery lets you extract data from HTML/XML documents using XPath expression.
+
+### Structured Formats : TOML
+* [toml](https://github.com/BurntSushi/toml) - TOML configuration format (encoder/decoder with reflection).
 
 ### Structured Formats : Email
 * [go-message](https://github.com/emersion/go-message) - A streaming library for the Internet Message Format and mail messages

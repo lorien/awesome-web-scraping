@@ -38,7 +38,7 @@ subcategories.
 7. **Natural Language Processing** — tokenization, morphology, language
    detection; usually flat.
 8. **Structured Formats** — parsers and writers for external documents and
-   niche file formats: Office, PDF, Markdown, YAML, CSS, ATOM/RSS, SQL,
+   niche file formats: Office, PDF, Markdown, YAML, TOML, CSS, ATOM/RSS, SQL,
    Microformats, Portable Executable, Bookmarks File, Email, and more.
 9. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, msgpack, schema-validation libraries, extended pickling.
