@@ -261,7 +261,6 @@ Libraries for working with human languages.
 * [textract](https://github.com/deanmalmgren/textract) - Extract text from any document, Word, PowerPoint, PDFs, etc.
 * [messytables](https://github.com/okfn/messytables) - Tools for parsing messy tabular data
 * [rows](https://github.com/turicas/rows) - A common, beautiful interface to tabular data, no matter the format (currently CSV, HTML, XLS, TXT -- more coming!)
-* [pyelftools](https://github.com/eliben/pyelftools) - Parsing and analyzing ELF files and DWARF debugging information.
 * [markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
 * [docling](https://github.com/docling-project/docling) - Library for converting documents into structured data.
 * [pypandoc](https://github.com/JessicaTegner/pypandoc) - A thin wrapper for pandoc, the universal document converter.
@@ -313,8 +312,9 @@ Libraries for working with human languages.
 ### Structured Formats : Microformats
 * [opengraph](https://github.com/erikriver/opengraph) - A Python module to parse the Open Graph Protocol tags
 
-### Structured Formats : Portable Executable
+### Structured Formats : Executable File
 * [pefile](https://github.com/erocarrera/pefile) - A multi-platform module to parse and work with Portable Executable (aka PE) files.
+* [pyelftools](https://github.com/eliben/pyelftools) - Parsing and analyzing ELF files and DWARF debugging information.
 
 ### Structured Formats : PSD
 * [psd-tools](https://github.com/kmike/psd-tools) - reading Adobe Photoshop PSD files

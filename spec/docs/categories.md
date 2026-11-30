@@ -39,7 +39,7 @@ subcategories.
    detection; usually flat.
 8. **Structured Formats** — parsers and writers for external documents and
    niche file formats: Office, PDF, Markdown, YAML, TOML, CSS, ATOM/RSS, SQL,
-   Microformats, Portable Executable, Bookmarks File, Email, and more.
+   Microformats, Executable File, Bookmarks File, Email, and more.
 9. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, msgpack, schema-validation libraries, extended pickling.
 10. **Concurrency** — event loops, greenlets, thread and process pools.
