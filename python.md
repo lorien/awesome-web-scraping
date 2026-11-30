@@ -254,8 +254,8 @@ Libraries for working with human languages.
 * [Marmir](https://github.com/brianray/mm) - Takes Python data structures and turns them into spreadsheets.
 
 ### Structured Formats : PDF
-* [PDFMiner](https://github.com/euske/pdfminer) - A tool for extracting information from PDF documents.
-* [PyPDF2](https://github.com/mstamy2/PyPDF2) - A library capable of splitting, merging and transforming PDF pages.
+* [pdfminer.six](https://github.com/pdfminer/pdfminer.six) - A tool for extracting information from PDF documents.
+* [pypdf](https://github.com/py-pdf/pypdf) - A library capable of splitting, merging and transforming PDF pages.
 * [ReportLab](http://www.reportlab.com/opensource/) - Allowing Rapid creation of rich PDF documents.
 * [pdftables](https://pypi.python.org/pypi/pdftables) - Extract tables from PDF files directly
 
