@@ -95,9 +95,7 @@ This list contains JavaScript libraries related to web scraping and data process
 
 ### Text Processing : Date and Time
 * [moment](https://github.com/moment/moment) - Parse, validate, manipulate, and display dates in javascript.
-* [moment-timezone](https://github.com/moment/moment-timezone) - Timezone support for moment.js.
 * [date](https://github.com/MatthewMueller/date) - Date() for humans.
-* [ms.js](https://github.com/guille/ms.js) - Tiny millisecond conversion utility.
 
 ### Text Processing : HTML Entities
 * [he](https://github.com/mathiasbynens/he) - A robust HTML entity encoder/decoder written in JavaScript.

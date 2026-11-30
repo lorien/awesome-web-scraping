@@ -227,9 +227,6 @@ Libraries for working with WebSocket.
 * [dateutil](https://github.com/dateutil/dateutil) - Useful extensions to the standard Python datetime features
 * [dateparser](https://github.com/scrapinghub/dateparser) - python parser for human readable dates
 * [ciso8601](https://github.com/closeio/ciso8601) - converts ISO 8601 or RFC 3339 date time strings into Python datetime objects
-* [pendulum](https://github.com/python-pendulum/pendulum) - Python datetimes made easy.
-* [whenever](https://github.com/ariebovenberg/whenever) - A modern datetime library, type-safe and DST-safe, in Rust or pure Python.
-* [zoneinfo](https://docs.python.org/3/library/zoneinfo.html) - (Python standard library) IANA time zone support. Brings the [tz database](https://en.wikipedia.org/wiki/Tz_database) into Python.
 
 ### Text Processing : Price and Currency
 * [price-parser](https://github.com/scrapinghub/price-parser) - a small library for extracting price and currency from raw text strings.
