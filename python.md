@@ -181,6 +181,9 @@ Libraries for working with WebSocket.
 * [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
 * [babel](https://github.com/python-babel/babel) - An internationalization library for Python.
 
+### Text Processing : Typography
+* [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
+
 ### Text Processing : Transliteration
 * [unidecode](https://pypi.python.org/pypi/Unidecode) - ASCII transliterations of Unicode text.
 * [OpenCC](https://github.com/BYVoid/OpenCC) - Traditional/Simplified Chinese conversion with regional variants and phrase-level rules.
@@ -190,7 +193,6 @@ Libraries for working with WebSocket.
 ### Text Processing : Character Encoding
 * [uniout](https://github.com/moskytw/uniout) - Print readable chars instead of the escaped string.
 * [chardet](https://github.com/chardet/chardet) - Python 2/3 compatible character encoding detector.
-* [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
 * [cchardet](https://github.com/PyYoshi/cChardet) - cChardet is high speed universal character encoding detector. - binding to uchardet.
 * [charset-normalizer](https://github.com/jawah/charset_normalizer) - Universal character encoding detector, and a dependency of requests.
 

@@ -32,9 +32,9 @@ subcategories.
    - `Browser Automation : Frameworks` — high level automation frameworks.
    - `Browser Automation : Tools` — helpers such as virtual displays.
 6. **Text Processing** — plain-text manipulation subcategories: General,
-   Transliteration, Character Encoding, Slugify, General Parser, Human Names,
-   Phone Number, User-Agent Strings, robots.txt, Date and Time, Price and
-   Currency.
+   Typography, Transliteration, Character Encoding, Slugify, General Parser,
+   Human Names, Phone Number, User-Agent Strings, robots.txt, Date and Time,
+   Price and Currency.
 7. **Natural Language Processing** — tokenization, morphology, language
    detection; usually flat.
 8. **Structured Formats** — parsers and writers for external documents and
