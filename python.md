@@ -58,6 +58,8 @@ Libraries for working with WebSocket.
 
 * [Crossbar](https://github.com/crossbario/crossbar/) - Open-source Unified Application Router (Websocket & WAMP for Python on Autobahn).
 * [WebSocket-for-Python](https://github.com/Lawouach/WebSocket-for-Python) - WebSocket client and server library for Python 2 and 3 as well as PyPy.
+* [websockets](https://github.com/python-websockets/websockets) - A library for building WebSocket servers and clients with a focus on correctness and simplicity.
+* [autobahn-python](https://github.com/crossbario/autobahn-python) - WebSocket & WAMP for Python on Twisted and asyncio
 
 ### Network : DNS
 * [dnspython](https://github.com/rthalley/dnspython) - a powerful DNS toolkit for python
@@ -77,6 +79,7 @@ Libraries for working with WebSocket.
 * [ScrapeGraphAI](https://github.com/ScrapeGraphAI/Scrapegraph-ai) - Web scraping framework that uses AI for extracting data
 * [Crawl4AI](https://github.com/unclecode/crawl4ai) - web crawler and scraper
 * [spider-py](https://github.com/spider-rs/spider-py) - Python bindings to the Rust spider crawler, with concurrent crawling and optional headless Chrome
+* [scrapling](https://github.com/D4Vinci/Scrapling) - An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders.
 
 ### Web Scraping : Tools
 * [portia](https://github.com/scrapinghub/portia) - Visual scraping for Scrapy.
@@ -116,6 +119,7 @@ Libraries for working with WebSocket.
 * [parsel](https://github.com/scrapy/parsel) - Lets you extract data from XML/HTML documents using XPath or CSS selectors.
 * [html5-parser](https://github.com/kovidgoyal/html5-parser) - Fast C based HTML 5 parsing for python.
 * [gazpacho](https://github.com/maxhumber/gazpacho/) - A simple, fast, and modern web scraping library. 
+* [justhtml](https://github.com/EmilStenstrom/justhtml) - A pure Python HTML5 parser that sanitizes untrusted HTML by default.
 
 ### HTML/XML Parsing : Sanitizing
 * [Bleach](https://github.com/mozilla/bleach) - cleaning of HTML (requires html5lib)
@@ -142,6 +146,7 @@ Libraries for working with WebSocket.
 * [advertools](https://github.com/eliasdabbas/advertools) - A customizable crawler to analyze SEO and content of pages and websites.
 * [photon](https://github.com/s0md3v/Photon) - Incredibly fast crawler designed for OSINT
 * [extractnet](https://github.com/currentsapi/extractnet) - Machine Learning based content and metadata extraction in Python 3
+* [markdownify](https://github.com/matthewwithanm/python-markdownify) - Convert HTML to Markdown, with customizable tag handling.
 
 ## Browser Automation
 
@@ -173,9 +178,13 @@ Libraries for working with WebSocket.
 * [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy) - Fuzzy String Matching.
 * [esmre](https://code.google.com/p/esmre/) - Regular expression accelerator.
 * [ftfy](https://github.com/LuminosoInsight/python-ftfy) - Makes Unicode text less broken and more consistent automagically.
+* [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
+* [babel](https://github.com/python-babel/babel) - An internationalization library for Python.
 
 ### Text Processing : Transliteration
 * [unidecode](https://pypi.python.org/pypi/Unidecode) - ASCII transliterations of Unicode text.
+* [OpenCC](https://github.com/BYVoid/OpenCC) - Traditional/Simplified Chinese conversion with regional variants and phrase-level rules.
+* [pypinyin](https://github.com/mozillazg/python-pinyin) - Convert Chinese hanzi (漢字) to pinyin (拼音).
 
 ### Text Processing : Character Encoding
 * [uniout](https://github.com/moskytw/uniout) - Print readable chars instead of the escaped string.
@@ -183,6 +192,7 @@ Libraries for working with WebSocket.
 * [xpinyin](https://github.com/lxneng/xpinyin) - A library to translate Chinese hanzi (漢字) to pinyin (拼音).
 * [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
 * [cchardet](https://github.com/PyYoshi/cChardet) - cChardet is high speed universal character encoding detector. - binding to uchardet.
+* [charset-normalizer](https://github.com/jawah/charset_normalizer) - Universal character encoding detector, and a dependency of requests.
 
 ### Text Processing : Slugify
 * [awesome-slugify](https://github.com/dimka665/awesome-slugify) - A Python slugify library that can preserve unicode.
@@ -193,6 +203,7 @@ Libraries for working with WebSocket.
 ### Text Processing : General Parser
 * [PLY](http://www.dabeaz.com/ply/) - Implementation of lex and yacc parsing tools for Python
 * [pyparsing](https://github.com/pyparsing/pyparsing) - A general purpose framework for generating parsers.
+* [parsy](https://github.com/python-parsy/parsy) - Easy, generic parser combinator library for creating parsers.
 
 ### Text Processing : Human Names
 * [python-nameparser](https://github.com/derek73/python-nameparser) - Parsing human names into their individual components.
@@ -214,6 +225,9 @@ Libraries for working with WebSocket.
 * [dateutil](https://github.com/dateutil/dateutil) - Useful extensions to the standard Python datetime features
 * [dateparser](https://github.com/scrapinghub/dateparser) - python parser for human readable dates
 * [ciso8601](https://github.com/closeio/ciso8601) - converts ISO 8601 or RFC 3339 date time strings into Python datetime objects
+* [pendulum](https://github.com/python-pendulum/pendulum) - Python datetimes made easy.
+* [whenever](https://github.com/ariebovenberg/whenever) - A modern datetime library, type-safe and DST-safe, in Rust or pure Python.
+* [zoneinfo](https://docs.python.org/3/library/zoneinfo.html) - (Python standard library) IANA time zone support. Brings the [tz database](https://en.wikipedia.org/wiki/Tz_database) into Python.
 
 ### Text Processing : Price and Currency
 * [price-parser](https://github.com/scrapinghub/price-parser) - a small library for extracting price and currency from raw text strings.
@@ -236,6 +250,7 @@ Libraries for working with human languages.
 * [pymorphy2](https://github.com/kmike/pymorphy2) - Morphological analyzer (POS tagger + inflection engine) for Russian language.
 * [PyPLN](https://github.com/NAMD/pypln.backend) - A distributed pipeline for natural language processing, made in Python. he goal of the project is to create an easy way to use NLTK for processing big corpora, with a Web interface.
 * [langdetect](https://github.com/Mimino666/langdetect) - Port of Google's language-detection library to Python
+* [stanza](https://github.com/stanfordnlp/stanza) - The Stanford NLP Group's official Python library, supporting 60+ languages.
 
 ## Structured Formats
 
@@ -244,6 +259,11 @@ Libraries for working with human languages.
 * [textract](https://github.com/deanmalmgren/textract) - Extract text from any document, Word, PowerPoint, PDFs, etc.
 * [messytables](https://github.com/okfn/messytables) - Tools for parsing messy tabular data
 * [rows](https://github.com/turicas/rows) - A common, beautiful interface to tabular data, no matter the format (currently CSV, HTML, XLS, TXT -- more coming!)
+* [pyelftools](https://github.com/eliben/pyelftools) - Parsing and analyzing ELF files and DWARF debugging information.
+* [markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
+* [docling](https://github.com/docling-project/docling) - Library for converting documents into structured data.
+* [pypandoc](https://github.com/JessicaTegner/pypandoc) - A thin wrapper for pandoc, the universal document converter.
+* [tomllib](https://docs.python.org/3/library/tomllib.html) - (Python standard library) Parse TOML files.
 
 ### Structured Formats : Office
 * [python-docx](https://github.com/python-openxml/python-docx) - Reads, queries and modifies Microsoft Word 2007/2008 docx files.
@@ -252,18 +272,22 @@ Libraries for working with human languages.
 * [xlwings](http://xlwings.org/) - A BSD-licensed library that makes it easy to call Python from Excel and vice versa.
 * [openpyxl](https://foss.heptapod.net/openpyxl/openpyxl) - A library for reading and writing Excel 2010 xlsx/xlsm/xltx/xltm files.
 * [Marmir](https://github.com/brianray/mm) - Takes Python data structures and turns them into spreadsheets.
+* [python-pptx](https://github.com/scanny/python-pptx) - Python library for creating and updating PowerPoint (.pptx) files.
 
 ### Structured Formats : PDF
 * [pdfminer.six](https://github.com/pdfminer/pdfminer.six) - A tool for extracting information from PDF documents.
 * [pypdf](https://github.com/py-pdf/pypdf) - A library capable of splitting, merging and transforming PDF pages.
 * [ReportLab](http://www.reportlab.com/opensource/) - Allowing Rapid creation of rich PDF documents.
 * [pdftables](https://pypi.python.org/pypi/pdftables) - Extract tables from PDF files directly
+* [pymupdf](https://github.com/pymupdf/PyMuPDF) - A fast MuPDF-based library for extracting, rendering, and editing PDFs and other documents.
+* [weasyprint](https://github.com/Kozea/WeasyPrint) - A visual rendering engine for HTML and CSS that can export to PDF.
 
 ### Structured Formats : Markdown
 * [Python-Markdown](https://github.com/waylan/Python-Markdown) - A Python implementation of John Gruber’s Markdown.
 * [Mistune](https://github.com/lepture/mistune) - Fastest and full featured pure Python parsers of Markdown.
 * [markdown2](https://pypi.python.org/pypi/markdown2) - A fast and complete Python implementation of Markdown
 * [mistletoe](https://github.com/miyuchina/mistletoe) - A fast, extensible and spec-compliant Markdown parser in pure Python
+* [markdown-it-py](https://github.com/executablebooks/markdown-it-py) - Markdown parser with 100% CommonMark support, extensions, and syntax plugins.
 
 ### Structured Formats : YAML
 * [PyYAML](https://github.com/yaml/pyyaml) - YAML implementations for Python.
@@ -276,6 +300,7 @@ Libraries for working with human languages.
 
 ### Structured Formats : SQL
 * [sqlparse](https://github.com/andialbrecht/sqlparse) - A non-validating SQL parser.
+* [sqlglot](https://github.com/tobymao/sqlglot) - A no-dependency SQL parser, transpiler, optimizer, and engine.
 
 ### Structured Formats : HTTP
 * [http-parser](https://github.com/benoitc/http-parser) - HTTP request/response parser for python in C
@@ -307,6 +332,9 @@ Libraries for working with human languages.
 * [msgpack](https://github.com/msgpack/msgpack-python) - MessagePack serializer implementation for Python
 * [pydantic](https://github.com/pydantic/pydantic) - Data validation using Python type hints
 * [cloudpickle](https://github.com/cloudpipe/cloudpickle) - Extended pickling support for Python objects
+* [marshmallow](https://github.com/marshmallow-code/marshmallow) - A lightweight library for converting complex objects to and from simple Python datatypes.
+* [dill](https://github.com/uqfoundation/dill) - Extends pickle to serialize almost any object, including closures and interpreter sessions.
+* [jsonschema](https://github.com/python-jsonschema/jsonschema) - An implementation of [JSON Schema](https://json-schema.org/) for Python.
 
 ## Concurrency
 
@@ -325,6 +353,9 @@ event loops.*
 * [eventlet](http://eventlet.net/) - Asynchronous framework with WSGI support.
 * [Tomorrow](https://github.com/madisonmay/Tomorrow) - Magic decorator syntax for asynchronous code.
 * [grequests](https://github.com/kennethreitz/grequests) - Make asynchronous HTTP Requests easily.
+* [anyio](https://github.com/agronholm/anyio) - A high-level async concurrency and networking framework that works on top of asyncio or trio.
+* [uvloop](https://github.com/MagicStack/uvloop) - Ultra-fast asyncio event loop.
+* [trio](https://github.com/python-trio/trio) - A friendly library for async concurrency and I/O.
 
 ## URL and Network Address
 
@@ -333,6 +364,7 @@ event loops.*
 * [purl](https://github.com/codeinthehole/purl) - A simple, immutable URL class with a clean API for interrogation and manipulation.
 * [urllib.parse](https://docs.python.org/3/library/urllib.parse.html) - interface to break URL strings up in components (addressing scheme, network location, path etc.), to combine the components back into a URL string, and to convert a “relative URL” to an absolute URL.
 * [courlan](https://github.com/adbar/courlan) - Clean, filter and sample URLs to optimize data collection: Deduplication, spam, content and language filters
+* [yarl](https://github.com/aio-libs/yarl) - Yet another URL library.
 
 ### URL and Network Address : Network Address
 * [netaddr](https://github.com/drkjam/netaddr) - A Python library for representing and manipulating network addresses.
