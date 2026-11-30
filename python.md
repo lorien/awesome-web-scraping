@@ -172,8 +172,13 @@ Libraries for working with WebSocket.
 
 ## Text Processing
 
-### Text Processing : General
-* [esmre](https://code.google.com/p/esmre/) - Regular expression accelerator.
+### Text Processing : Regular Expressions
+* [esmre](https://github.com/wharris/esmre) - Regular expression accelerator.
+* [regex](https://github.com/mrabarnett/mrab-regex) - Alternative regular expression module, to replace re.
+* [google-re2](https://github.com/google/re2) - Python bindings to RE2, a fast, safe, thread-friendly alternative to backtracking regular expression engines.
+* [hyperscan](https://github.com/darvid/python-hyperscan) - CPython extension for the Hyperscan high-performance regular expression matching library.
+* [rebulk](https://github.com/Toilal/rebulk) - Define patterns in bulk to perform advanced matching on text.
+* [rurex](https://github.com/lorien/rurex) - Python bindings to the Rust regex crate, with a re-compatible API and linear-time matching.
 
 ### Text Processing : Text Similarity
 * [difflib](https://docs.python.org/3/library/difflib.html) - (Python standard library) Helpers for computing deltas.
