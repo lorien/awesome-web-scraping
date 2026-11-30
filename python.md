@@ -177,11 +177,11 @@ Libraries for working with WebSocket.
 * [Levenshtein](https://github.com/ztane/python-Levenshtein/) - Fast computation of Levenshtein distance and string similarity.
 * [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy) - Fuzzy String Matching.
 * [esmre](https://code.google.com/p/esmre/) - Regular expression accelerator.
-* [ftfy](https://github.com/LuminosoInsight/python-ftfy) - Makes Unicode text less broken and more consistent automagically.
 * [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
 
-### Text Processing : Typography
+### Text Processing : Normalization
 * [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
+* [ftfy](https://github.com/LuminosoInsight/python-ftfy) - Makes Unicode text less broken and more consistent automagically.
 
 ### Text Processing : Transliteration
 * [unidecode](https://pypi.python.org/pypi/Unidecode) - ASCII transliterations of Unicode text.
