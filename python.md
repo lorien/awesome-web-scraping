@@ -173,10 +173,12 @@ Libraries for working with WebSocket.
 ## Text Processing
 
 ### Text Processing : General
+* [esmre](https://code.google.com/p/esmre/) - Regular expression accelerator.
+
+### Text Processing : Text Similarity
 * [difflib](https://docs.python.org/3/library/difflib.html) - (Python standard library) Helpers for computing deltas.
 * [Levenshtein](https://github.com/ztane/python-Levenshtein/) - Fast computation of Levenshtein distance and string similarity.
 * [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy) - Fuzzy String Matching.
-* [esmre](https://code.google.com/p/esmre/) - Regular expression accelerator.
 * [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
 
 ### Text Processing : Normalization
