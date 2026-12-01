@@ -90,6 +90,7 @@ Libraries for working with WebSocket.
 * [Gerapy](https://github.com/Gerapy/Gerapy) - Distributed Crawler Management Framework Based on Scrapy, Scrapyd, Django and Vue.js
 * [crawler-buddy](https://github.com/rumca-js/crawler-buddy) - Crawling server, provides crawl information via JSON interface
 * [python-proxy-headers](https://github.com/proxymesh/python-proxy-headers) - extensions for popular libraries to better handle proxy headers 
+* [shopify-spy](https://github.com/ndgigliotti/shopify-spy) - Library and CLI that exports product catalogs from Shopify, WooCommerce, Magento, BigCommerce and other online stores through their public endpoints.
 
 ### Web Scraping : Bypass Protection
 * [unicaptcha](https://github.com/lorien/unicaptcha) - Universal Python interface to multiple captcha solving services
