@@ -6,6 +6,7 @@ This list contains network and data processing tools with command line interface
 
 * [Network](#network)
 * [Web Scraping](#web-scraping)
+* [Data](#data)
 * [URLs](#urls)
 
 ## Network
@@ -18,6 +19,10 @@ This list contains network and data processing tools with command line interface
 * [trafilatura](https://github.com/adbar/trafilatura) - Gather text and metadata on the Web: Crawling, scraping, extraction, output as CSV, JSON, HTML, MD, TXT, XML
 * [spider_cli](https://github.com/spider-rs/spider/tree/main/spider_cli) - Command line web crawler written in Rust that crawls a site and downloads or prints its pages
 * [SpyWeb](https://github.com/spyweb-app/spyweb) - Self-hosted scraping/monitoring engine with Lua hooks, scheduler, dedupe, embedded storage, dashboard/API server, Lua test runner, browser automation (CDP), and a ~8MB cross-platform self-contained binary
+
+## Data
+
+* [csvkit](https://github.com/wireservice/csvkit) - Suite of command-line utilities for converting and querying CSV files.
 
 ## URLs
 

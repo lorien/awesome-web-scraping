@@ -41,6 +41,7 @@ This list contains python libraries related to web scraping and data processing
 * [gakido](https://github.com/HappyHackingSpace/gakido) - The hungry ghost, HTTP client focused on browser impersonation; reproduces real browser TLS (JA3/JA4) and HTTP/2 fingerprints via an optional Go + uTLS backend. 96 browser profiles, sync and async.
 * [httpx](https://github.com/encode/httpx) - HTTPX is a fully featured HTTP client library for Python 3. It includes an integrated command line client, has support for both HTTP/1.1 and HTTP/2, and provides both sync and async APIs.
 * [httpx2](https://github.com/pydantic/httpx2) - Fork of HTTPX; the same client, maintained by Pydantic.
+* [httpcore](https://github.com/encode/httpcore) - Low-level HTTP transport with sync and async connection pools, the layer HTTPX is built on.
 
 ### Network : Asynchronous
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
@@ -60,6 +61,8 @@ Libraries for working with WebSocket.
 * [WebSocket-for-Python](https://github.com/Lawouach/WebSocket-for-Python) - WebSocket client and server library for Python 2 and 3 as well as PyPy.
 * [websockets](https://github.com/python-websockets/websockets) - A library for building WebSocket servers and clients with a focus on correctness and simplicity.
 * [autobahn-python](https://github.com/crossbario/autobahn-python) - WebSocket & WAMP for Python on Twisted and asyncio
+* [websocket-client](https://github.com/websocket-client/websocket-client) - Low-level WebSocket client library with sync and async APIs.
+* [python-socketio](https://github.com/miguelgrinberg/python-socketio) - Socket.IO client and server with sync and asyncio backends.
 
 ### Network : DNS
 * [dnspython](https://github.com/rthalley/dnspython) - a powerful DNS toolkit for python
@@ -120,6 +123,7 @@ Libraries for working with WebSocket.
 * [html5-parser](https://github.com/kovidgoyal/html5-parser) - Fast C based HTML 5 parsing for python.
 * [gazpacho](https://github.com/maxhumber/gazpacho/) - A simple, fast, and modern web scraping library. 
 * [justhtml](https://github.com/EmilStenstrom/justhtml) - A pure Python HTML5 parser that sanitizes untrusted HTML by default.
+* [soupsieve](https://github.com/facelessuser/soupsieve) - CSS selector engine used by BeautifulSoup, with a compiled-selector API.
 
 ### HTML/XML Parsing : Sanitizing
 * [Bleach](https://github.com/mozilla/bleach) - cleaning of HTML (requires html5lib)
@@ -166,6 +170,9 @@ Libraries for working with WebSocket.
 ### Browser Automation : Frameworks
 * [botasaurus](https://github.com/omkarcloud/botasaurus) - all-in-one web scraping framework
 * [crawlee](https://github.com/apify/crawlee-python) - A web scraping and browser automation library for Python to build reliable crawlers
+* [DrissionPage](https://github.com/g1879/DrissionPage) - Controls a browser and HTTP sessions through one API, without a WebDriver.
+* [pydoll](https://github.com/autoscrape-labs/pydoll) - Automates Chromium over the DevTools Protocol without a WebDriver.
+* [helium](https://github.com/mherrmann/helium) - Thin wrapper that simplifies browser automation with Selenium.
 
 ### Browser Automation : Tools
 * [xvfbwrapper](https://github.com/cgoldberg/xvfbwrapper) - Python wrapper for running a display inside X virtual framebuffer (Xvfb)
@@ -185,6 +192,7 @@ Libraries for working with WebSocket.
 * [Levenshtein](https://github.com/ztane/python-Levenshtein/) - Fast computation of Levenshtein distance and string similarity.
 * [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy) - Fuzzy String Matching.
 * [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
+* [pyahocorasick](https://github.com/WojciechMula/pyahocorasick) - Aho-Corasick automaton for matching many literal strings in one pass.
 
 ### Text Processing : Normalization
 * [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
@@ -264,6 +272,7 @@ Libraries for working with human languages.
 * [markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
 * [docling](https://github.com/docling-project/docling) - Library for converting documents into structured data.
 * [pypandoc](https://github.com/JessicaTegner/pypandoc) - A thin wrapper for pandoc, the universal document converter.
+* [jmespath](https://github.com/jmespath/jmespath.py) - JMESPath query language for JSON, for pulling fields out of API responses.
 
 ### Structured Formats : Tabular Data
 * [tablib](https://github.com/jazzband/tablib) - A module for Tabular Datasets in XLS, CSV, JSON, YAML.
@@ -283,9 +292,9 @@ Libraries for working with human languages.
 * [pdfminer.six](https://github.com/pdfminer/pdfminer.six) - A tool for extracting information from PDF documents.
 * [pypdf](https://github.com/py-pdf/pypdf) - A library capable of splitting, merging and transforming PDF pages.
 * [ReportLab](http://www.reportlab.com/opensource/) - Allowing Rapid creation of rich PDF documents.
-* [pdftables](https://pypi.python.org/pypi/pdftables) - Extract tables from PDF files directly
 * [pymupdf](https://github.com/pymupdf/PyMuPDF) - A fast MuPDF-based library for extracting, rendering, and editing PDFs and other documents.
 * [weasyprint](https://github.com/Kozea/WeasyPrint) - A visual rendering engine for HTML and CSS that can export to PDF.
+* [camelot](https://github.com/camelot-dev/camelot) - Extracts tabular data from PDFs with lattice and stream parsing modes.
 
 ### Structured Formats : Markdown
 * [Python-Markdown](https://github.com/waylan/Python-Markdown) - A Python implementation of John Gruber’s Markdown.
@@ -389,6 +398,7 @@ event loops.*
 ## Proxy Tools
 * [scylla](https://github.com/imWildCat/scylla) - Intelligent proxy pool for Humans
 * [ProxyBroker](https://github.com/constverum/Proxybroker) - Proxy [Finder | Checker | Server]. HTTP(S) & SOCKS
+* [proxy_pool](https://github.com/jhao104/proxy_pool) - Proxy pool with validation, scoring and an API for crawlers.
 
 ## Proxy Server
 * [shadowsocks](https://github.com/shadowsocks/shadowsocks) - A fast tunnel proxy that helps you bypass firewalls (TCP & UDP support, User management API, TCP Fast Open, Workers and graceful restart, Destination IP blacklist)

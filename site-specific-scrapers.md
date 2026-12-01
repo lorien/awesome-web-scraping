@@ -15,6 +15,7 @@ named set of websites, regardless of the implementation language.
 * [ytscrape](https://github.com/vsmutok/ytscrape) - (Python) Fast, lightweight, pure-HTTP library for scraping YouTube search, video & channel metadata, comments, and transcripts (sync & async).
 * [Youtube-Downloader](https://github.com/jeckman/YouTube-Downloader) - (PHP) Script for downloading videos from youtube; also parsing youtube feed into RSS enclosures for podcatchers
 * [ytdl-core](https://github.com/distubejs/ytdl-core) - (JavaScript) DisTube fork of ytdl-core: YouTube video info and downloads for Node.js.
+* [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) - (Python) Fetches YouTube transcripts and subtitles without an API key.
 
 ## Other Sites
 
@@ -24,3 +25,4 @@ named set of websites, regardless of the implementation language.
 * [Wayback-Archive](https://github.com/GeiserX/Wayback-Archive) - (Python) Download a whole website from the Wayback Machine and rewrite its links for offline viewing
 * [tme-s](https://github.com/axmaier/tme-s) - (Python) Read public Telegram channels from the t.me/s/ web preview as JSON lines, without an API key, phone number or account
 * [career-site-jobs-crawler](https://github.com/lx1112/career-site-jobs-crawler) - (JavaScript) Crawls the public job-board APIs of Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee and Workday for a directory of about 20,000 company boards built from Common Crawl
+* [instagrapi](https://github.com/subzeroid/instagrapi) - (Python) Client for Instagram profiles, posts and media through its private API.
