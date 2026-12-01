@@ -45,7 +45,8 @@ Rules:
 - A project built for one specific website, or a small named set of websites,
   belongs in `site-specific-scrapers.md`, not in a language list. Move the
   entry there and prefix the description with the implementation language,
-  e.g. ` - (Python) description`.
+  e.g. ` - (Python) description`, or ` - (Python / API) description` when the
+  project talks to the service's API rather than scraping HTML.
 - The entry is appended to the end of the relevant list; it is never
   inserted into the middle of an existing list.
 - Section headings and the table of contents follow `conventions.md`.

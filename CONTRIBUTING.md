@@ -26,7 +26,9 @@ The following content is restricted in this repo:
 * A project built for one specific website, or a small named set of websites,
   goes to `site-specific-scrapers.md` instead and is moved out of the language
   list; prefix its description with the implementation language, e.g.
-  `* [project-name](https://example.com) - (Python) description of software`
+  `* [project-name](https://example.com) - (Python) description of software`.
+  Use `(Python / API)` when the project works through the service's API
+  rather than scraping HTML
 * Add a new section only if needed; align it with the canonical category
   tree in `spec/docs/categories.md`:
     * Add a section description

@@ -26,3 +26,11 @@ named set of websites, regardless of the implementation language.
 * [tme-s](https://github.com/axmaier/tme-s) - (Python) Read public Telegram channels from the t.me/s/ web preview as JSON lines, without an API key, phone number or account
 * [career-site-jobs-crawler](https://github.com/lx1112/career-site-jobs-crawler) - (JavaScript) Crawls the public job-board APIs of Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee and Workday for a directory of about 20,000 company boards built from Common Crawl
 * [instagrapi](https://github.com/subzeroid/instagrapi) - (Python) Client for Instagram profiles, posts and media through its private API.
+* [tweepy](https://github.com/tweepy/tweepy) - (Python / API) Client library for the Twitter/X API.
+* [praw](https://github.com/praw-dev/praw) - (Python / API) Python Reddit API Wrapper, for reading and posting through the Reddit API.
+* [spotipy](https://github.com/spotipy-dev/spotipy) - (Python / API) Client library for the Spotify Web API.
+* [PyGithub](https://github.com/PyGithub/PyGithub) - (Python / API) Typed client for the GitHub API v3.
+* [gspread](https://github.com/burnash/gspread) - (Python / API) Client for the Google Sheets API.
+* [Wikipedia](https://github.com/goldsmith/Wikipedia) - (Python / API) Wrapper for the Wikipedia API.
+* [wechatpy](https://github.com/wechatpy/wechatpy) - (Python / API) WeChat SDK for official accounts, enterprise accounts and mini programs.
+* [steam](https://github.com/ValvePython/steam) - (Python / API) Client for the Steam Web API and the Steam client protocol.
