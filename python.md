@@ -355,7 +355,7 @@ Libraries for working with human languages.
 
 ## Data Serialization
 * [orjson](https://github.com/ijl/orjson) - Fast, correct Python JSON library supporting dataclasses and datetimes
-* [ujson](https://github.com/esnme/ultrajson) - Ultra fast JSON decoder and encoder written in C with Python bindings
+* [ujson](https://github.com/ultrajson/ultrajson) - Ultra fast JSON decoder and encoder written in C with Python bindings
 * [msgspec](https://github.com/jcrist/msgspec) - A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML
 * [msgpack](https://github.com/msgpack/msgpack-python) - MessagePack serializer implementation for Python
 * [pydantic](https://github.com/pydantic/pydantic) - Data validation using Python type hints
