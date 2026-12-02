@@ -43,6 +43,8 @@ a small named set of websites, regardless of the implementation language.
   list; the entry is not duplicated in both files.
 - The description begins with the implementation language in parentheses, e.g.
   `* [name](url) - (Python) description`.
+- When a project works through the service's API or JSON endpoints rather than
+  scraping HTML, the description says so.
 - The file groups entries into per-site sections, currently `## Video
   Platforms` and `## Other Sites`. A new entry is appended to the matching
   section; `## Other Sites` is the catch-all for projects without a dedicated

@@ -15,6 +15,8 @@ named set of websites, regardless of the implementation language.
 * [ytscrape](https://github.com/vsmutok/ytscrape) - (Python) Fast, lightweight, pure-HTTP library for scraping YouTube search, video & channel metadata, comments, and transcripts (sync & async).
 * [Youtube-Downloader](https://github.com/jeckman/YouTube-Downloader) - (PHP) Script for downloading videos from youtube; also parsing youtube feed into RSS enclosures for podcatchers
 * [ytdl-core](https://github.com/distubejs/ytdl-core) - (JavaScript) DisTube fork of ytdl-core: YouTube video info and downloads for Node.js.
+* [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) - (Python) Fetches YouTube transcripts and subtitles without an API key.
+* [TikTok-Api](https://github.com/davidteather/TikTok-Api) - (Python) Unofficial client for TikTok's web API: videos, users and trends.
 
 ## Other Sites
 
@@ -24,3 +26,22 @@ named set of websites, regardless of the implementation language.
 * [Wayback-Archive](https://github.com/GeiserX/Wayback-Archive) - (Python) Download a whole website from the Wayback Machine and rewrite its links for offline viewing
 * [tme-s](https://github.com/axmaier/tme-s) - (Python) Read public Telegram channels from the t.me/s/ web preview as JSON lines, without an API key, phone number or account
 * [career-site-jobs-crawler](https://github.com/lx1112/career-site-jobs-crawler) - (JavaScript) Crawls the public job-board APIs of Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Recruitee and Workday for a directory of about 20,000 company boards built from Common Crawl
+* [instagrapi](https://github.com/subzeroid/instagrapi) - (Python) Client for Instagram profiles, posts and media through its private API.
+* [tweepy](https://github.com/tweepy/tweepy) - (Python) Client library for the Twitter/X API.
+* [praw](https://github.com/praw-dev/praw) - (Python) Python Reddit API Wrapper, for reading and posting through the Reddit API.
+* [spotipy](https://github.com/spotipy-dev/spotipy) - (Python) Client library for the Spotify Web API.
+* [PyGithub](https://github.com/PyGithub/PyGithub) - (Python) Typed client for the GitHub API v3.
+* [gspread](https://github.com/burnash/gspread) - (Python) Client for the Google Sheets API.
+* [Wikipedia](https://github.com/goldsmith/Wikipedia) - (Python) Wrapper for the Wikipedia API.
+* [wechatpy](https://github.com/wechatpy/wechatpy) - (Python) WeChat SDK for official accounts, enterprise accounts and mini programs.
+* [steam](https://github.com/ValvePython/steam) - (Python) Client for the Steam Web API and the Steam client protocol.
+* [twikit](https://github.com/d60/twikit) - (Python) Client for X/Twitter's internal API, without an API key.
+* [weibo-crawler](https://github.com/dataabc/weibo-crawler) - (Python) Collects Weibo posts, comments and media for a set of users.
+* [WechatSogou](https://github.com/chyroc/WechatSogou) - (Python) Reads WeChat public-account articles through Sogou search.
+* [google-images-download](https://github.com/hardikvasa/google-images-download) - (Python) Downloads images from Google Images search results.
+* [gdown](https://github.com/wkentaro/gdown) - (Python) Downloads public Google Drive files, including ones that need the confirmation token.
+* [python-slack-sdk](https://github.com/slackapi/python-slack-sdk) - (Python) Slack SDK for the Web API, RTM and OAuth flows.
+* [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) - (Python) Client for the Google Maps Platform web services: geocoding, directions and places.
+* [notion-py](https://github.com/jamalex/notion-py) - (Python) Unofficial client for Notion's private API: pages, blocks and databases.
+* [mihomo](https://github.com/MetaCubeX/mihomo) - (Python) Pydantic model for parsed Honkai: Star Rail data from the mihomo API.
+* [shopify-spy](https://github.com/ndgigliotti/shopify-spy) - (Python) Library and CLI that exports product catalogs from Shopify, WooCommerce, Magento, BigCommerce and other online stores through their public endpoints.

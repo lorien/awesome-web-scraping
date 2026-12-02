@@ -19,6 +19,8 @@ subcategories.
 2. **Web Scraping** — crawl orchestration.
    - `Web Scraping : Frameworks` — full featured crawling frameworks.
    - `Web Scraping : Tools` — management UI, schedulers, crawler utilities.
+   - `Web Scraping : Path Discovery` — enumerating paths, endpoints and
+     directories before a crawl.
    - `Web Scraping : Bypass Protection` — HTTP-level anti-bot page handling
      and captcha solving services.
 3. **HTML/XML Parsing** — parsing and querying markup documents.
