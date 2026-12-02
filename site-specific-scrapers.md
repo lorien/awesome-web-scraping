@@ -40,3 +40,9 @@ named set of websites, regardless of the implementation language.
 * [WechatSogou](https://github.com/chyroc/WechatSogou) - (Python) Reads WeChat public-account articles through Sogou search.
 * [google-images-download](https://github.com/hardikvasa/google-images-download) - (Python) Downloads images from Google Images search results.
 * [gdown](https://github.com/wkentaro/gdown) - (Python) Downloads public Google Drive files, including ones that need the confirmation token.
+* [python-slack-sdk](https://github.com/slackapi/python-slack-sdk) - (Python) Slack SDK for the Web API, RTM and OAuth flows.
+* [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) - (Python) Client for the Google Maps Platform web services: geocoding, directions and places.
+* [alpha_vantage](https://github.com/RomelTorres/alpha_vantage) - (Python) Wrapper for the Alpha Vantage financial data API.
+* [python-binance](https://github.com/sammchardy/python-binance) - (Python) Client for the Binance exchange REST and WebSocket APIs.
+* [notion-py](https://github.com/jamalex/notion-py) - (Python) Unofficial client for Notion's private API: pages, blocks and databases.
+* [mihomo](https://github.com/MetaCubeX/mihomo) - (Python) Pydantic model for parsed Honkai: Star Rail data from the mihomo API.
