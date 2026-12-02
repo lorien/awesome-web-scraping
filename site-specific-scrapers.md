@@ -16,6 +16,7 @@ named set of websites, regardless of the implementation language.
 * [Youtube-Downloader](https://github.com/jeckman/YouTube-Downloader) - (PHP) Script for downloading videos from youtube; also parsing youtube feed into RSS enclosures for podcatchers
 * [ytdl-core](https://github.com/distubejs/ytdl-core) - (JavaScript) DisTube fork of ytdl-core: YouTube video info and downloads for Node.js.
 * [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) - (Python) Fetches YouTube transcripts and subtitles without an API key.
+* [TikTok-Api](https://github.com/davidteather/TikTok-Api) - (Python) Unofficial client for TikTok's web API: videos, users and trends.
 
 ## Other Sites
 
@@ -34,3 +35,8 @@ named set of websites, regardless of the implementation language.
 * [Wikipedia](https://github.com/goldsmith/Wikipedia) - (Python) Wrapper for the Wikipedia API.
 * [wechatpy](https://github.com/wechatpy/wechatpy) - (Python) WeChat SDK for official accounts, enterprise accounts and mini programs.
 * [steam](https://github.com/ValvePython/steam) - (Python) Client for the Steam Web API and the Steam client protocol.
+* [twikit](https://github.com/d60/twikit) - (Python) Client for X/Twitter's internal API, without an API key.
+* [weibo-crawler](https://github.com/dataabc/weibo-crawler) - (Python) Collects Weibo posts, comments and media for a set of users.
+* [WechatSogou](https://github.com/chyroc/WechatSogou) - (Python) Reads WeChat public-account articles through Sogou search.
+* [google-images-download](https://github.com/hardikvasa/google-images-download) - (Python) Downloads images from Google Images search results.
+* [gdown](https://github.com/wkentaro/gdown) - (Python) Downloads public Google Drive files, including ones that need the confirmation token.

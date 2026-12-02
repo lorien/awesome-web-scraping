@@ -42,6 +42,7 @@ This list contains python libraries related to web scraping and data processing
 * [httpx](https://github.com/encode/httpx) - HTTPX is a fully featured HTTP client library for Python 3. It includes an integrated command line client, has support for both HTTP/1.1 and HTTP/2, and provides both sync and async APIs.
 * [httpx2](https://github.com/pydantic/httpx2) - Fork of HTTPX; the same client, maintained by Pydantic.
 * [httpcore](https://github.com/encode/httpcore) - Low-level HTTP transport with sync and async connection pools, the layer HTTPX is built on.
+* [python-zeep](https://github.com/mvantellingen/python-zeep) - SOAP client that builds Python bindings from a WSDL definition.
 
 ### Network : Asynchronous
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
@@ -63,6 +64,7 @@ Libraries for working with WebSocket.
 * [autobahn-python](https://github.com/crossbario/autobahn-python) - WebSocket & WAMP for Python on Twisted and asyncio
 * [websocket-client](https://github.com/websocket-client/websocket-client) - Low-level WebSocket client library with sync and async APIs.
 * [python-socketio](https://github.com/miguelgrinberg/python-socketio) - Socket.IO client and server with sync and asyncio backends.
+* [httpx-ws](https://github.com/frankie567/httpx-ws) - WebSocket support for HTTPX, adding ws:// and wss:// connections to its client.
 
 ### Network : DNS
 * [dnspython](https://github.com/rthalley/dnspython) - a powerful DNS toolkit for python
@@ -83,6 +85,7 @@ Libraries for working with WebSocket.
 * [Crawl4AI](https://github.com/unclecode/crawl4ai) - web crawler and scraper
 * [spider-py](https://github.com/spider-rs/spider-py) - Python bindings to the Rust spider crawler, with concurrent crawling and optional headless Chrome
 * [scrapling](https://github.com/D4Vinci/Scrapling) - An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders.
+* [gain](https://github.com/elliotgao2/gain) - Async crawling framework built on asyncio.
 
 ### Web Scraping : Tools
 * [portia](https://github.com/scrapinghub/portia) - Visual scraping for Scrapy.
@@ -93,6 +96,7 @@ Libraries for working with WebSocket.
 * [Gerapy](https://github.com/Gerapy/Gerapy) - Distributed Crawler Management Framework Based on Scrapy, Scrapyd, Django and Vue.js
 * [crawler-buddy](https://github.com/rumca-js/crawler-buddy) - Crawling server, provides crawl information via JSON interface
 * [python-proxy-headers](https://github.com/proxymesh/python-proxy-headers) - extensions for popular libraries to better handle proxy headers 
+* [toapi](https://github.com/elliotgao2/toapi) - Turns a web page into a JSON API by parsing it with selectors.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
@@ -105,6 +109,7 @@ Libraries for working with WebSocket.
 * [python3-anticaptcha](https://github.com/AndreiDrang/python3-anticaptcha) - Python library for anti-captcha services
 * [unicaps](https://github.com/sergey-scat/unicaps) - a unified Python API for CAPTCHA solving services
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
+* [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium with source-level fingerprint patches, shipped as a Playwright drop-in.
 
 ## HTML/XML Parsing
 
@@ -276,6 +281,8 @@ Libraries for working with human languages.
 * [docling](https://github.com/docling-project/docling) - Library for converting documents into structured data.
 * [pypandoc](https://github.com/JessicaTegner/pypandoc) - A thin wrapper for pandoc, the universal document converter.
 * [jmespath](https://github.com/jmespath/jmespath.py) - JMESPath query language for JSON, for pulling fields out of API responses.
+* [json_repair](https://github.com/mangiucugna/json_repair) - Repairs malformed JSON strings into parseable output.
+* [python-magic](https://github.com/ahupp/python-magic) - Wrapper for libmagic that detects file types from content.
 
 ### Structured Formats : Tabular Data
 * [tablib](https://github.com/jazzband/tablib) - A module for Tabular Datasets in XLS, CSV, JSON, YAML.

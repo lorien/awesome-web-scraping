@@ -12,6 +12,8 @@ This list contains network and data processing tools with command line interface
 ## Network
 
 * [httpx](https://github.com/projectdiscovery/httpx) - fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library
+* [httpstat](https://github.com/reorx/httpstat) - Visualises curl timings, splitting a request into DNS, connect, TLS and transfer phases.
+* [posting](https://github.com/darrenburns/posting) - Terminal HTTP client for composing and inspecting API requests.
 
 ## Web Scraping
 
