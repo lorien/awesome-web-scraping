@@ -51,3 +51,4 @@ named set of websites, regardless of the implementation language.
 * [WeiboSpider](https://github.com/nghuyong/WeiboSpider) - (Python) Weibo crawler for posts, users and comments.
 * [JMComic-Crawler-Python](https://github.com/hect0x7/JMComic-Crawler-Python) - (Python) Client and downloader for the JMComic site.
 * [pandas-datareader](https://github.com/pydata/pandas-datareader) - (Python) Reads financial and economic series from several online sources.
+* [shopify-spy](https://github.com/ndgigliotti/shopify-spy) - (Python) Library and CLI that exports product catalogs from Shopify, WooCommerce, Magento, BigCommerce and other online stores through their public endpoints.
