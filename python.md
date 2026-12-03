@@ -20,6 +20,9 @@ This list contains python libraries related to web scraping and data processing
 * [Proxy Server](#proxy-server)
 * [Whois](#whois)
 * [JavaScript Engine](#javascript-engine)
+* [Geolocation](#geolocation)
+* [Storage](#storage)
+* [Data Structure Validation](#data-structure-validation)
 * [Other Python Lists](#other-python-lists)
 
 ## Network
@@ -43,6 +46,7 @@ This list contains python libraries related to web scraping and data processing
 * [httpx2](https://github.com/pydantic/httpx2) - Fork of HTTPX; the same client, maintained by Pydantic.
 * [httpcore](https://github.com/encode/httpcore) - Low-level HTTP transport with sync and async connection pools, the layer HTTPX is built on.
 * [python-zeep](https://github.com/mvantellingen/python-zeep) - SOAP client that builds Python bindings from a WSDL definition.
+* [requests-futures](https://github.com/ross/requests-futures) - Threaded adapter that runs request sets through a thread pool and returns futures.
 
 ### Network : Asynchronous
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
@@ -65,6 +69,7 @@ Libraries for working with WebSocket.
 * [websocket-client](https://github.com/websocket-client/websocket-client) - Low-level WebSocket client library with sync and async APIs.
 * [python-socketio](https://github.com/miguelgrinberg/python-socketio) - Socket.IO client and server with sync and asyncio backends.
 * [httpx-ws](https://github.com/frankie567/httpx-ws) - WebSocket support for HTTPX, adding ws:// and wss:// connections to its client.
+* [websockify](https://github.com/novnc/websockify) - WebSocket-to-TCP bridge and proxy.
 
 ### Network : DNS
 * [dnspython](https://github.com/rthalley/dnspython) - a powerful DNS toolkit for python
@@ -202,9 +207,14 @@ Libraries for working with WebSocket.
 * [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
 * [pyahocorasick](https://github.com/WojciechMula/pyahocorasick) - Aho-Corasick automaton for matching many literal strings in one pass.
 
+### Text Processing : Format Validation
+* [python-email-validator](https://github.com/JoshData/python-email-validator) - Validates email addresses and checks whether the domain can receive mail.
+* [validators](https://github.com/python-validators/validators) - Validation functions for emails, URLs, IP addresses and other formats.
+
 ### Text Processing : Normalization
 * [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
 * [ftfy](https://github.com/LuminosoInsight/python-ftfy) - Makes Unicode text less broken and more consistent automagically.
+* [emoji](https://github.com/carpedm20/emoji) - Emoji handling for Python strings: detection, removal and aliases.
 
 ### Text Processing : Transliteration
 * [unidecode](https://pypi.python.org/pypi/Unidecode) - ASCII transliterations of Unicode text.
@@ -297,6 +307,7 @@ Libraries for working with human languages.
 * [openpyxl](https://foss.heptapod.net/openpyxl/openpyxl) - A library for reading and writing Excel 2010 xlsx/xlsm/xltx/xltm files.
 * [Marmir](https://github.com/brianray/mm) - Takes Python data structures and turns them into spreadsheets.
 * [python-pptx](https://github.com/scanny/python-pptx) - Python library for creating and updating PowerPoint (.pptx) files.
+* [pyexcel-xlsx](https://github.com/pyexcel/pyexcel-xlsx) - Reads and writes xlsx files through the pyexcel API.
 
 ### Structured Formats : PDF
 * [pdfminer.six](https://github.com/pdfminer/pdfminer.six) - A tool for extracting information from PDF documents.
@@ -305,6 +316,8 @@ Libraries for working with human languages.
 * [pymupdf](https://github.com/pymupdf/PyMuPDF) - A fast MuPDF-based library for extracting, rendering, and editing PDFs and other documents.
 * [weasyprint](https://github.com/Kozea/WeasyPrint) - A visual rendering engine for HTML and CSS that can export to PDF.
 * [camelot](https://github.com/camelot-dev/camelot) - Extracts tabular data from PDFs with lattice and stream parsing modes.
+* [pdfmux](https://github.com/NameetP/pdfmux) - Audits and extracts PDF content.
+* [borb](https://github.com/borb-pdf/borb) - Library for reading, creating and manipulating PDF files.
 
 ### Structured Formats : Markdown
 * [Python-Markdown](https://github.com/waylan/Python-Markdown) - A Python implementation of John Gruber’s Markdown.
@@ -318,6 +331,7 @@ Libraries for working with human languages.
 
 ### Structured Formats : TOML
 * [tomllib](https://docs.python.org/3/library/tomllib.html) - (Python standard library) Parse TOML files.
+* [rtoml](https://github.com/samuelcolvin/rtoml) - TOML parser and writer implemented in Rust.
 
 ### Structured Formats : CSS
 * [cssutils](https://pypi.python.org/pypi/cssutils/) - A CSS library for Python.
@@ -363,6 +377,13 @@ Libraries for working with human languages.
 * [marshmallow](https://github.com/marshmallow-code/marshmallow) - A lightweight library for converting complex objects to and from simple Python datatypes.
 * [dill](https://github.com/uqfoundation/dill) - Extends pickle to serialize almost any object, including closures and interpreter sessions.
 * [jsonschema](https://github.com/python-jsonschema/jsonschema) - An implementation of [JSON Schema](https://json-schema.org/) for Python.
+* [pysimdjson](https://github.com/TkTech/pysimdjson) - SIMD-accelerated JSON parsing through the simdjson library.
+* [jsonpickle](https://github.com/jsonpickle/jsonpickle) - Serialises arbitrary Python object graphs to JSON and back.
+* [simplejson](https://github.com/simplejson/simplejson) - Extensible JSON encoder and decoder with optional C speedups.
+* [python-rapidjson](https://github.com/python-rapidjson/python-rapidjson) - Bindings to the rapidjson C++ parser.
+* [hickle](https://github.com/telegraphic/hickle) - HDF5-based replacement for pickle.
+* [srsly](https://github.com/explosion/srsly) - Serialization utilities for JSON, MessagePack and pickle.
+* [flatbuffers](https://github.com/google/flatbuffers) - Memory-efficient serialization library from Google.
 
 ## Concurrency
 
@@ -393,6 +414,7 @@ event loops.*
 * [urllib.parse](https://docs.python.org/3/library/urllib.parse.html) - interface to break URL strings up in components (addressing scheme, network location, path etc.), to combine the components back into a URL string, and to convert a “relative URL” to an absolute URL.
 * [courlan](https://github.com/adbar/courlan) - Clean, filter and sample URLs to optimize data collection: Deduplication, spam, content and language filters
 * [yarl](https://github.com/aio-libs/yarl) - Yet another URL library.
+* [uritemplate](https://github.com/python-hyper/uritemplate) - URI template expansion per RFC 6570, for building URLs from parameters.
 
 ### URL and Network Address : Network Address
 * [netaddr](https://github.com/drkjam/netaddr) - A Python library for representing and manipulating network addresses.
@@ -421,6 +443,17 @@ event loops.*
 ## JavaScript Engine
 * [Js2Py](https://github.com/PiotrDabkowski/Js2Py) - JavaScript to Python Translator & JavaScript interpreter written in 100% pure Python
 * [v8eval](https://github.com/sony/v8eval/) - Multi-language bindings to JavaScript engine V8
+
+## Geolocation
+* [geopy](https://github.com/geopy/geopy) - Geocoding clients for several providers, including Nominatim, Google and Bing.
+
+## Storage
+* [smart-open](https://github.com/piskvorky/smart_open) - Streams files from S3, GCS, HDFS, HTTP and other backends through one API.
+
+## Data Structure Validation
+* [voluptuous](https://github.com/alecthomas/voluptuous) - Schema validation for Python data structures.
+* [cerberus](https://github.com/pyeve/cerberus) - Lightweight schema validation for dictionaries.
+* [schema](https://github.com/keleshev/schema) - Schema validation with a small declarative API.
 
 ## Other Python Lists
 * [awesome-python](https://github.com/vinta/awesome-python) - general purpose curated list of awesome Python packages

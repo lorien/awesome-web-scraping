@@ -44,3 +44,10 @@ named set of websites, regardless of the implementation language.
 * [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) - (Python) Client for the Google Maps Platform web services: geocoding, directions and places.
 * [notion-py](https://github.com/jamalex/notion-py) - (Python) Unofficial client for Notion's private API: pages, blocks and databases.
 * [mihomo](https://github.com/MetaCubeX/mihomo) - (Python) Pydantic model for parsed Honkai: Star Rail data from the mihomo API.
+* [openstates-scrapers](https://github.com/openstates/openstates-scrapers) - (Python) Scrapy spiders that collect US state legislative bills and votes.
+* [python-binance](https://github.com/sammchardy/python-binance) - (Python) Client for the Binance exchange REST and WebSocket APIs.
+* [alpha_vantage](https://github.com/RomelTorres/alpha_vantage) - (Python) Wrapper for the Alpha Vantage financial data API.
+* [weiboSpider](https://github.com/dataabc/weiboSpider) - (Python) Crawls Weibo posts for a set of users.
+* [WeiboSpider](https://github.com/nghuyong/WeiboSpider) - (Python) Weibo crawler for posts, users and comments.
+* [JMComic-Crawler-Python](https://github.com/hect0x7/JMComic-Crawler-Python) - (Python) Client and downloader for the JMComic site.
+* [pandas-datareader](https://github.com/pydata/pandas-datareader) - (Python) Reads financial and economic series from several online sources.

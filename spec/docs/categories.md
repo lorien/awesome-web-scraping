@@ -34,9 +34,10 @@ subcategories.
    - `Browser Automation : Frameworks` — high level automation frameworks.
    - `Browser Automation : Tools` — helpers such as virtual displays.
 6. **Text Processing** — plain-text manipulation subcategories: General,
-   Regular Expressions, Text Similarity, Normalization, Transliteration,
-   Character Encoding, Slugify, General Parser, Human Names, Phone Number,
-   User-Agent Strings, robots.txt, Date and Time, Price and Currency.
+   Regular Expressions, Text Similarity, Format Validation, Normalization,
+   Transliteration, Character Encoding, Slugify, General Parser, Human Names,
+   Phone Number, User-Agent Strings, robots.txt, Date and Time, Price and
+   Currency.
 7. **Natural Language Processing** — tokenization, morphology, language
    detection; usually flat.
 8. **Structured Formats** — parsers and writers for external documents and
@@ -53,7 +54,7 @@ subcategories.
 12. **Account Management** — automated creation and operation of remote
     accounts.
 13. Standing single purpose categories: Proxy Tools, Proxy Server, Whois,
-    JavaScript Engine.
+    JavaScript Engine, Geolocation, Storage, Data Structure Validation.
 14. **Other Lists** — links to sibling curated lists for the same language.
 
 New categories are added by updating this document first, so the tree stays
