@@ -44,3 +44,4 @@ named set of websites, regardless of the implementation language.
 * [google-maps-services-python](https://github.com/googlemaps/google-maps-services-python) - (Python) Client for the Google Maps Platform web services: geocoding, directions and places.
 * [notion-py](https://github.com/jamalex/notion-py) - (Python) Unofficial client for Notion's private API: pages, blocks and databases.
 * [mihomo](https://github.com/MetaCubeX/mihomo) - (Python) Pydantic model for parsed Honkai: Star Rail data from the mihomo API.
+* [shopify-spy](https://github.com/ndgigliotti/shopify-spy) - (Python) Library and CLI that exports product catalogs from Shopify, WooCommerce, Magento, BigCommerce and other online stores through their public endpoints.
