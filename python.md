@@ -51,6 +51,7 @@ This list contains python libraries related to web scraping and data processing
 ### Network : Asynchronous
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
 * [aiohttp](https://github.com/KeepSafe/aiohttp) - http client/server for asyncio (PEP-3156)
+* [aiofiles](https://github.com/Tinche/aiofiles) - File I/O with asyncio, moving blocking reads and writes off the event loop.
 
 ### Network : Low Level
 * [dpkt](https://github.com/kbandla/dpkt) - fast, simple packet creation / parsing, with definitions for the basic TCP/IP protocols
@@ -58,6 +59,9 @@ This list contains python libraries related to web scraping and data processing
 * [tlslite-ng](https://github.com/tomato42/tlslite-ng) - TLS implementation in pure python
 * [scapy](https://github.com/secdev/scapy) - powerful Python-based interactive packet manipulation program and library
 * [impacket](https://github.com/SecureAuthCorp/impacket/) - low-level programmatic access to the packets of network protocols
+* [paramiko](https://github.com/paramiko/paramiko) - Native Python SSHv2 protocol library.
+* [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
+* [certifi](https://github.com/certifi/python-certifi) - Curated collection of root certificates for validating TLS connections.
 
 ### Network : WebSocket
 Libraries for working with WebSocket.
@@ -102,6 +106,8 @@ Libraries for working with WebSocket.
 * [crawler-buddy](https://github.com/rumca-js/crawler-buddy) - Crawling server, provides crawl information via JSON interface
 * [python-proxy-headers](https://github.com/proxymesh/python-proxy-headers) - extensions for popular libraries to better handle proxy headers 
 * [toapi](https://github.com/elliotgao2/toapi) - Turns a web page into a JSON API by parsing it with selectors.
+* [vcrpy](https://github.com/kevin1024/vcrpy) - Records HTTP interactions to cassettes and replays them in tests.
+* [tenacity](https://github.com/jd/tenacity) - Retry library with configurable backoff and stop policies.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
@@ -206,6 +212,7 @@ Libraries for working with WebSocket.
 * [fuzzywuzzy](https://github.com/seatgeek/fuzzywuzzy) - Fuzzy String Matching.
 * [rapidfuzz](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
 * [pyahocorasick](https://github.com/WojciechMula/pyahocorasick) - Aho-Corasick automaton for matching many literal strings in one pass.
+* [datasketch](https://github.com/ekzhu/datasketch) - MinHash and LSH sketches for near-duplicate detection and set similarity.
 
 ### Text Processing : Format Validation
 * [python-email-validator](https://github.com/JoshData/python-email-validator) - Validates email addresses and checks whether the domain can receive mail.
@@ -298,6 +305,7 @@ Libraries for working with human languages.
 * [tablib](https://github.com/jazzband/tablib) - A module for Tabular Datasets in XLS, CSV, JSON, YAML.
 * [rows](https://github.com/turicas/rows) - A common, beautiful interface to tabular data, no matter the format (currently CSV, HTML, XLS, TXT -- more coming!)
 * [frictionless](https://github.com/frictionlessdata/frictionless-py) - Data management framework that describes, extracts, validates and transforms tabular data.
+* [petl](https://github.com/petl-developers/petl) - Extract, transform and load tables of data with a small functional API.
 
 ### Structured Formats : Office
 * [python-docx](https://github.com/python-openxml/python-docx) - Reads, queries and modifies Microsoft Word 2007/2008 docx files.
@@ -332,6 +340,12 @@ Libraries for working with human languages.
 ### Structured Formats : TOML
 * [tomllib](https://docs.python.org/3/library/tomllib.html) - (Python standard library) Parse TOML files.
 * [rtoml](https://github.com/samuelcolvin/rtoml) - TOML parser and writer implemented in Rust.
+
+### Structured Formats : RDF
+* [rdflib](https://github.com/RDFLib/rdflib) - Library for working with RDF: parsing, querying and serialising.
+
+### Structured Formats : HDF5
+* [h5py](https://github.com/h5py/h5py) - Reads and writes HDF5 files through NumPy-like datasets.
 
 ### Structured Formats : CSS
 * [cssutils](https://pypi.python.org/pypi/cssutils/) - A CSS library for Python.
@@ -405,6 +419,8 @@ event loops.*
 * [anyio](https://github.com/agronholm/anyio) - A high-level async concurrency and networking framework that works on top of asyncio or trio.
 * [uvloop](https://github.com/MagicStack/uvloop) - Ultra-fast asyncio event loop.
 * [trio](https://github.com/python-trio/trio) - A friendly library for async concurrency and I/O.
+* [asyncer](https://github.com/fastapi/asyncer) - Async helpers on top of anyio: asyncify, soonify and task groups.
+* [aiomisc](https://github.com/aiokitchen/aiomisc) - Utilities for asyncio: worker pools, timeouts, signals and services.
 
 ## URL and Network Address
 
@@ -422,6 +438,7 @@ event loops.*
 ### URL and Network Address : Domain Names
 * [tldextract](https://github.com/john-kurkowski/tldextract) - Accurately separate the TLD from the registered domain and subdomains of a URL, using the Public Suffix List.
 * [find_domains](https://github.com/rushter/find_domains) - a library to search for domain names in text data
+* [idna](https://github.com/kjd/idna) - IDNA 2003 and 2008 implementation for internationalized domain names.
 
 ## Account Management
 * [ninjemail](https://github.com/david96182/ninjemail) - Python library for automated email account creation for different providers.
@@ -431,11 +448,13 @@ event loops.*
 * [scylla](https://github.com/imWildCat/scylla) - Intelligent proxy pool for Humans
 * [ProxyBroker](https://github.com/constverum/Proxybroker) - Proxy [Finder | Checker | Server]. HTTP(S) & SOCKS
 * [proxy_pool](https://github.com/jhao104/proxy_pool) - Proxy pool with validation, scoring and an API for crawlers.
+* [sshtunnel](https://github.com/pahaz/sshtunnel) - SSH tunnels to a remote server, for routing traffic through it.
 
 ## Proxy Server
 * [shadowsocks](https://github.com/shadowsocks/shadowsocks) - A fast tunnel proxy that helps you bypass firewalls (TCP & UDP support, User management API, TCP Fast Open, Workers and graceful restart, Destination IP blacklist)
 * [tproxy](https://github.com/benoitc/tproxy) - tproxy is a simple TCP routing proxy (layer 7) built on Gevent that lets you configure the routine logic in Python
 * [ProxyForFree](https://github.com/vsmutok/ProxyForFree) - Python tool and FastAPI service to manage multiple local proxy servers routed through free OpenVPN configurations.
+* [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive HTTPS proxy with a Python API, for inspecting and rewriting traffic.
 
 ## Whois
 * [python-whois](https://github.com/joepie91/python-whois) - A python module for retrieving and parsing WHOIS data
@@ -449,6 +468,7 @@ event loops.*
 
 ## Storage
 * [smart-open](https://github.com/piskvorky/smart_open) - Streams files from S3, GCS, HDFS, HTTP and other backends through one API.
+* [fsspec](https://github.com/fsspec/filesystem_spec) - Common interface over local and remote filesystems: S3, GCS, HDFS, SFTP and more.
 
 ## Data Structure Validation
 * [voluptuous](https://github.com/alecthomas/voluptuous) - Schema validation for Python data structures.

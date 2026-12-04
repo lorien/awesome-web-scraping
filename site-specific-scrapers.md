@@ -17,6 +17,7 @@ named set of websites, regardless of the implementation language.
 * [ytdl-core](https://github.com/distubejs/ytdl-core) - (JavaScript) DisTube fork of ytdl-core: YouTube video info and downloads for Node.js.
 * [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) - (Python) Fetches YouTube transcripts and subtitles without an API key.
 * [TikTok-Api](https://github.com/davidteather/TikTok-Api) - (Python) Unofficial client for TikTok's web API: videos, users and trends.
+* [pytubefix](https://github.com/JuanBindez/pytubefix) - (Python) Downloads YouTube videos, maintained fork of pytube.
 
 ## Other Sites
 
@@ -52,3 +53,6 @@ named set of websites, regardless of the implementation language.
 * [JMComic-Crawler-Python](https://github.com/hect0x7/JMComic-Crawler-Python) - (Python) Client and downloader for the JMComic site.
 * [pandas-datareader](https://github.com/pydata/pandas-datareader) - (Python) Reads financial and economic series from several online sources.
 * [shopify-spy](https://github.com/ndgigliotti/shopify-spy) - (Python) Library and CLI that exports product catalogs from Shopify, WooCommerce, Magento, BigCommerce and other online stores through their public endpoints.
+* [Telethon](https://codeberg.org/Lonami/Telethon) - (Python) Client for Telegram's MTProto API.
+* [discord.py](https://github.com/Rapptz/discord.py) - (Python) Client library for the Discord API, with asyncio support.
+* [jira](https://github.com/pycontribs/jira) - (Python) Client for the Jira REST API.
