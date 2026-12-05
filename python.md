@@ -47,6 +47,7 @@ This list contains python libraries related to web scraping and data processing
 * [httpcore](https://github.com/encode/httpcore) - Low-level HTTP transport with sync and async connection pools, the layer HTTPX is built on.
 * [python-zeep](https://github.com/mvantellingen/python-zeep) - SOAP client that builds Python bindings from a WSDL definition.
 * [requests-futures](https://github.com/ross/requests-futures) - Threaded adapter that runs request sets through a thread pool and returns futures.
+* [niquests](https://github.com/jawah/niquests) - Requests-compatible HTTP client with HTTP/2, HTTP/3 and async support.
 
 ### Network : Asynchronous
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
@@ -121,6 +122,11 @@ Libraries for working with WebSocket.
 * [cloudscraper](https://github.com/venomous/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
 * [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium with source-level fingerprint patches, shipped as a Playwright drop-in.
+* [nodriver](https://github.com/ultrafunkamsterdam/nodriver) - Async Chrome automation over CDP without chromedriver, successor to undetected-chromedriver.
+* [undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) - Selenium ChromeDriver patched to avoid detection.
+* [patchright-python](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) - Stealth fork of Playwright for Python with patched fingerprints.
+* [primp](https://github.com/deedy5/primp) - Rust-backed HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
+* [tls-client](https://github.com/FlorianREGAZ/Python-Tls-Client) - Python bindings to a TLS client that mimics browser fingerprints.
 
 ## HTML/XML Parsing
 
@@ -170,6 +176,12 @@ Libraries for working with WebSocket.
 * [photon](https://github.com/s0md3v/Photon) - Incredibly fast crawler designed for OSINT
 * [extractnet](https://github.com/currentsapi/extractnet) - Machine Learning based content and metadata extraction in Python 3
 * [markdownify](https://github.com/matthewwithanm/python-markdownify) - Convert HTML to Markdown, with customizable tag handling.
+* [resiliparse](https://github.com/chatnoir-eu/chatnoir-resiliparse) - Fast text and metadata extraction from HTML, with encoding and boilerplate handling.
+* [jusText](https://github.com/miso-belica/jusText) - Boilerplate removal that keeps the main text of an HTML page.
+* [goose3](https://github.com/goose3/goose3) - Article extraction: main text, images, videos and metadata.
+* [newspaper4k](https://github.com/AndyTheFactory/newspaper4k) - Article scraping and curation, maintained fork of newspaper3k.
+* [html-text](https://github.com/TeamHG-Memex/html-text) - Extracts text from HTML with the layout preserved.
+* [dragnet](https://github.com/dragnet-org/dragnet) - Content extraction and boilerplate removal for article pages.
 
 ## Browser Automation
 
@@ -192,6 +204,7 @@ Libraries for working with WebSocket.
 * [DrissionPage](https://github.com/g1879/DrissionPage) - Controls a browser and HTTP sessions through one API, without a WebDriver.
 * [pydoll](https://github.com/autoscrape-labs/pydoll) - Automates Chromium over the DevTools Protocol without a WebDriver.
 * [helium](https://github.com/mherrmann/helium) - Thin wrapper that simplifies browser automation with Selenium.
+* [scrapy-playwright](https://github.com/scrapy-plugins/scrapy-playwright) - Playwright integration for Scrapy, adding a browser download handler.
 
 ### Browser Automation : Tools
 * [xvfbwrapper](https://github.com/cgoldberg/xvfbwrapper) - Python wrapper for running a display inside X virtual framebuffer (Xvfb)
