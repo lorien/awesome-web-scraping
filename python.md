@@ -6,6 +6,7 @@ This list contains python libraries related to web scraping and data processing
 
 * [Network](#network)
 * [Web Scraping](#web-scraping)
+* [Anti-Detection](#anti-detection)
 * [HTML/XML Parsing](#htmlxml-parsing)
 * [Content Extraction](#content-extraction)
 * [Browser Automation](#browser-automation)
@@ -110,31 +111,37 @@ Libraries for working with WebSocket.
 * [toapi](https://github.com/elliotgao2/toapi) - Turns a web page into a JSON API by parsing it with selectors.
 * [vcrpy](https://github.com/kevin1024/vcrpy) - Records HTTP interactions to cassettes and replays them in tests.
 * [tenacity](https://github.com/jd/tenacity) - Retry library with configurable backoff and stop policies.
+* [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
 
-### Web Scraping : Captcha Solving
+## Anti-Detection
+
+### Anti-Detection : Captcha Solving
 * [unicaptcha](https://github.com/lorien/unicaptcha) - Universal Python interface to multiple captcha solving services
 * [captcha_solver](https://github.com/lorien/captcha_solver) - Universal python API to captcha solving services
 * [unicaps](https://github.com/sergey-scat/unicaps) - a unified Python API for CAPTCHA solving services
-* [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - Proxy server that solves Cloudflare challenges on behalf of the client.
-* [Turnstile-Solver](https://github.com/Theyka/Turnstile-Solver) - Solves Cloudflare Turnstile locally with a patched browser.
 * [ddddocr](https://github.com/sml2h3/ddddocr) - OCR captcha recognition, including slide puzzles.
 * [captcha-recognizer](https://github.com/chenwei-zhao/captcha-recognizer) - Recognises slider captchas locally and serves recognition over an API.
 
-### Web Scraping : Bot-Detection Bypass
+### Anti-Detection : Challenge Solving
 * [cloudscraper](https://github.com/venomous/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
-* [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
+* [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - Proxy server that solves Cloudflare challenges on behalf of the client.
+* [Turnstile-Solver](https://github.com/Theyka/Turnstile-Solver) - Solves Cloudflare Turnstile locally with a patched browser.
+
+### Anti-Detection : Stealth Browsers
 * [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium with source-level fingerprint patches, shipped as a Playwright drop-in.
 * [nodriver](https://github.com/ultrafunkamsterdam/nodriver) - Async Chrome automation over CDP without chromedriver, successor to undetected-chromedriver.
 * [undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) - Selenium ChromeDriver patched to avoid detection.
 * [patchright-python](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) - Stealth fork of Playwright for Python with patched fingerprints.
+* [zendriver](https://github.com/cdpdriver/zendriver) - Undetectable async browser automation over CDP, a fork of nodriver.
+
+### Anti-Detection : Fingerprint Impersonation
+* [browserforge](https://github.com/daijro/browserforge) - Generates browser headers and fingerprints that match real browsers.
 * [primp](https://github.com/deedy5/primp) - Rust-backed HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
 * [tls-client](https://github.com/FlorianREGAZ/Python-Tls-Client) - Python bindings to a TLS client that mimics browser fingerprints.
 * [wreq-python](https://github.com/0x676e67/wreq-python) - HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
-* [zendriver](https://github.com/cdpdriver/zendriver) - Undetectable async browser automation over CDP, a fork of nodriver.
-* [browserforge](https://github.com/daijro/browserforge) - Generates browser headers and fingerprints that match real browsers.
 
 ## HTML/XML Parsing
 

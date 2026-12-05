@@ -21,43 +21,48 @@ subcategories.
    - `Web Scraping : Tools` — management UI, schedulers, crawler utilities.
    - `Web Scraping : Path Discovery` — enumerating paths, endpoints and
      directories before a crawl.
-   - `Web Scraping : Captcha Solving` — universal multi-backend clients for
-     captcha solving services.
-   - `Web Scraping : Bot-Detection Bypass` — local techniques that get past
-     bot detection without a solving service.
-3. **HTML/XML Parsing** — parsing and querying markup documents.
+3. **Anti-Detection** — getting past the checks that block automated clients.
+   - `Anti-Detection : Captcha Solving` — universal multi-backend clients and
+     local recognisers for captchas.
+   - `Anti-Detection : Challenge Solving` — local solvers for JavaScript and
+     WAF challenges such as Cloudflare's.
+   - `Anti-Detection : Stealth Browsers` — browser builds and drivers patched
+     to look like ordinary visitors.
+   - `Anti-Detection : Fingerprint Impersonation` — clients and generators that
+     imitate TLS, HTTP/2, header and in-page fingerprints.
+4. **HTML/XML Parsing** — parsing and querying markup documents.
    - `HTML/XML Parsing : General`
    - `HTML/XML Parsing : Sanitizing`
    - `HTML/XML Parsing : Metadata`
-4. **Content Extraction** — pulling article text, metadata, and media out of
+5. **Content Extraction** — pulling article text, metadata, and media out of
    already fetched pages; media downloaders live here too.
-5. **Browser Automation** — real browsers driven by code.
+6. **Browser Automation** — real browsers driven by code.
    - `Browser Automation : Drivers` — bindings speaking browser protocols.
    - `Browser Automation : Frameworks` — high level automation frameworks.
    - `Browser Automation : Tools` — helpers such as virtual displays.
-6. **Text Processing** — plain-text manipulation subcategories: General,
+7. **Text Processing** — plain-text manipulation subcategories: General,
    Regular Expressions, Text Similarity, Format Validation, Normalization,
    Transliteration, Character Encoding, Slugify, General Parser, Human Names,
    Phone Number, User-Agent Strings, robots.txt, Date and Time, Price and
    Currency.
-7. **Natural Language Processing** — tokenization, morphology, language
+8. **Natural Language Processing** — tokenization, morphology, language
    detection; usually flat.
-8. **Structured Formats** — parsers and writers for external documents and
+9. **Structured Formats** — parsers and writers for external documents and
    niche file formats: Document Conversion, Tabular Data, Office, PDF,
    Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Microformats,
    Executable File, File Type Detection, Bookmarks File, Email, and more.
-9. **Data Serialization** — encoding your own objects to wire formats: JSON
+10. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, msgpack, schema-validation libraries, extended pickling.
-10. **Concurrency** — event loops, greenlets, thread and process pools.
-11. **URL and Network Address** — URL and address manipulation.
+11. **Concurrency** — event loops, greenlets, thread and process pools.
+12. **URL and Network Address** — URL and address manipulation.
     - `URL and Network Address : URL`
     - `URL and Network Address : Network Address`
     - `URL and Network Address : Domain Names`
-12. **Account Management** — automated creation and operation of remote
+13. **Account Management** — automated creation and operation of remote
     accounts.
-13. Standing single purpose categories: Proxy Tools, Proxy Server, Whois,
+14. Standing single purpose categories: Proxy Tools, Proxy Server, Whois,
     JavaScript Engine, Geolocation, Storage, Data Structure Validation.
-14. **Other Lists** — links to sibling curated lists for the same language.
+15. **Other Lists** — links to sibling curated lists for the same language.
 
 New categories are added by updating this document first, so the tree stays
 consistent across languages.
