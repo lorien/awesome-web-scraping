@@ -112,13 +112,13 @@ Libraries for working with WebSocket.
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
 
-### Web Scraping : Bypass Protection
+### Web Scraping : Captcha Solving
 * [unicaptcha](https://github.com/lorien/unicaptcha) - Universal Python interface to multiple captcha solving services
-* [cloudscraper](https://github.com/venomous/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
 * [captcha_solver](https://github.com/lorien/captcha_solver) - Universal python API to captcha solving services
-* [python-anticaptcha](https://github.com/ad-m/python-anticaptcha) - Client library for solve captchas with anti-captcha.com support
-* [python3-anticaptcha](https://github.com/AndreiDrang/python3-anticaptcha) - Python library for anti-captcha services
 * [unicaps](https://github.com/sergey-scat/unicaps) - a unified Python API for CAPTCHA solving services
+
+### Web Scraping : Bot-Detection Bypass
+* [cloudscraper](https://github.com/venomous/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
 * [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium with source-level fingerprint patches, shipped as a Playwright drop-in.
 
@@ -292,14 +292,11 @@ Libraries for working with human languages.
 
 ## Structured Formats
 
-### Structured Formats : General
+### Structured Formats : Document Conversion
 * [textract](https://github.com/deanmalmgren/textract) - Extract text from any document, Word, PowerPoint, PDFs, etc.
 * [markitdown](https://github.com/microsoft/markitdown) - Python tool for converting files and office documents to Markdown.
 * [docling](https://github.com/docling-project/docling) - Library for converting documents into structured data.
 * [pypandoc](https://github.com/JessicaTegner/pypandoc) - A thin wrapper for pandoc, the universal document converter.
-* [jmespath](https://github.com/jmespath/jmespath.py) - JMESPath query language for JSON, for pulling fields out of API responses.
-* [json_repair](https://github.com/mangiucugna/json_repair) - Repairs malformed JSON strings into parseable output.
-* [python-magic](https://github.com/ahupp/python-magic) - Wrapper for libmagic that detects file types from content.
 
 ### Structured Formats : Tabular Data
 * [tablib](https://github.com/jazzband/tablib) - A module for Tabular Datasets in XLS, CSV, JSON, YAML.
@@ -347,6 +344,10 @@ Libraries for working with human languages.
 ### Structured Formats : HDF5
 * [h5py](https://github.com/h5py/h5py) - Reads and writes HDF5 files through NumPy-like datasets.
 
+### Structured Formats : JSON
+* [jmespath](https://github.com/jmespath/jmespath.py) - JMESPath query language for JSON, for pulling fields out of API responses.
+* [json_repair](https://github.com/mangiucugna/json_repair) - Repairs malformed JSON strings into parseable output.
+
 ### Structured Formats : CSS
 * [cssutils](https://pypi.python.org/pypi/cssutils/) - A CSS library for Python.
 
@@ -367,6 +368,9 @@ Libraries for working with human languages.
 ### Structured Formats : Executable File
 * [pefile](https://github.com/erocarrera/pefile) - A multi-platform module to parse and work with Portable Executable (aka PE) files.
 * [pyelftools](https://github.com/eliben/pyelftools) - Parsing and analyzing ELF files and DWARF debugging information.
+
+### Structured Formats : File Type Detection
+* [python-magic](https://github.com/ahupp/python-magic) - Wrapper for libmagic that detects file types from content.
 
 ### Structured Formats : PSD
 * [psd-tools](https://github.com/kmike/psd-tools) - reading Adobe Photoshop PSD files

@@ -21,8 +21,10 @@ subcategories.
    - `Web Scraping : Tools` — management UI, schedulers, crawler utilities.
    - `Web Scraping : Path Discovery` — enumerating paths, endpoints and
      directories before a crawl.
-   - `Web Scraping : Bypass Protection` — HTTP-level anti-bot page handling
-     and captcha solving services.
+   - `Web Scraping : Captcha Solving` — universal multi-backend clients for
+     captcha solving services.
+   - `Web Scraping : Bot-Detection Bypass` — local techniques that get past
+     bot detection without a solving service.
 3. **HTML/XML Parsing** — parsing and querying markup documents.
    - `HTML/XML Parsing : General`
    - `HTML/XML Parsing : Sanitizing`
@@ -41,9 +43,9 @@ subcategories.
 7. **Natural Language Processing** — tokenization, morphology, language
    detection; usually flat.
 8. **Structured Formats** — parsers and writers for external documents and
-   niche file formats: Tabular Data, Office, PDF, Markdown, YAML, TOML, RDF,
-   HDF5, CSS, ATOM/RSS, SQL, Microformats, Executable File, Bookmarks File,
-   Email, and more.
+   niche file formats: Document Conversion, Tabular Data, Office, PDF,
+   Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Microformats,
+   Executable File, File Type Detection, Bookmarks File, Email, and more.
 9. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, msgpack, schema-validation libraries, extended pickling.
 10. **Concurrency** — event loops, greenlets, thread and process pools.
@@ -69,7 +71,7 @@ consistent across languages.
   even when implemented with an HTML parser.
 - Asynchronous HTTP clients go to `Network : Asynchronous`; event loop and
   coroutine machinery goes to `Concurrency`.
-- Captcha solving services belong to `Web Scraping : Bypass Protection`.
+- Captcha solving services belong to `Web Scraping : Captcha Solving`.
 - Every project appears exactly once: if two categories fit, pick the one
   matching the dominant use case and mention the secondary role in the
   entry description.
