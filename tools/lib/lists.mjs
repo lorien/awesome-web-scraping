@@ -19,4 +19,5 @@ export const INTERNAL_DOCS = [
   "spec/docs/categories.md",
   "spec/docs/agent-workflow.md",
   "spec/docs/tooling.md",
+  "spec/docs/topics.md",
 ]

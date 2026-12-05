@@ -10,6 +10,8 @@ Before working in this repository, read:
 - `spec/docs/conventions.md` — how the list documents are structured and formatted
 - `spec/docs/categories.md` — the canonical category tree shared by the lists
 - `spec/docs/tooling.md` — the markdown checker commands to run
+- `spec/docs/topics.md` — the topic sweep ledger, so a topic and language
+  pair is not scanned twice
 - `spec/docs/plan.md` — open tasks and pending decisions
 - `spec/docs/contribution.md` — how contributions are proposed and validated
 - `spec/docs/agent-workflow.md` — how to keep docs in sync with the

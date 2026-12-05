@@ -1,0 +1,44 @@
+# Topic Sweeps
+
+Ledger of GitHub topic searches already processed, so that a topic is not
+scanned twice for the same language. A topic and language pair appears once;
+to refresh it later, replace its line with a new date and outcome.
+
+Each line records the filters, how many repositories were scanned, and how
+many were new to this repository after deduplication and the content filters
+(freshness, age, archived, forks, AI projects).
+
+## Python
+
+* `topic:web-scraping`, `language:python` — 2026-12-05: 100 of
+  205 matching repositories scanned.
+* `topic:scraper`, `language:python` — 2026-12-05: 100 of
+  196 matching repositories scanned.
+* `topic:scraping`, `language:python` — 2026-12-05: 100 of
+  141 matching repositories scanned.
+* `topic:crawler`, `language:python` — 2026-12-05: 100 of
+  165 matching repositories scanned.
+* `topic:data-extraction`, `language:python` — 2026-12-05: 38 of
+  38 matching repositories scanned.
+* `topic:html-parsing`, `language:python` — 2026-12-05: 7 of
+  7 matching repositories scanned.
+* `topic:captcha`, `language:python` — 2026-12-05: 51 of
+  51 matching repositories scanned.
+* `topic:anti-bot`, `language:python` — 2026-12-05: 19 of
+  19 matching repositories scanned.
+* `topic:browser-automation`, `language:python` — 2026-12-05: 100 of
+  100 matching repositories scanned.
+* `topic:proxy`, `language:python` — 2026-12-05: 100 of
+  192 matching repositories scanned.
+
+The Python sweep covered ten topics in one pass: 347 repositories were new
+after filtering, 38 were shortlisted and 309 rejected with reasons.
+
+## Running a sweep
+
+- Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
+  sorted by stars, one page of 100.
+- Filters: not archived, not a fork, created at least two months ago, absent
+  from the lists, absent from earlier reject logs, no AI or agent automation.
+- Append a line per topic and language above, and keep the shortlist and
+  reject files outside the repository until entries are accepted.
