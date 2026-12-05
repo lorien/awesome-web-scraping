@@ -96,6 +96,7 @@ Libraries for working with WebSocket.
 * [spider-py](https://github.com/spider-rs/spider-py) - Python bindings to the Rust spider crawler, with concurrent crawling and optional headless Chrome
 * [scrapling](https://github.com/D4Vinci/Scrapling) - An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders.
 * [gain](https://github.com/elliotgao2/gain) - Async crawling framework built on asyncio.
+* [feapder](https://github.com/Boris-code/feapder) - Crawler framework with scheduling, pipelines and distributed support.
 
 ### Web Scraping : Tools
 * [portia](https://github.com/scrapinghub/portia) - Visual scraping for Scrapy.
@@ -117,6 +118,10 @@ Libraries for working with WebSocket.
 * [unicaptcha](https://github.com/lorien/unicaptcha) - Universal Python interface to multiple captcha solving services
 * [captcha_solver](https://github.com/lorien/captcha_solver) - Universal python API to captcha solving services
 * [unicaps](https://github.com/sergey-scat/unicaps) - a unified Python API for CAPTCHA solving services
+* [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - Proxy server that solves Cloudflare challenges on behalf of the client.
+* [Turnstile-Solver](https://github.com/Theyka/Turnstile-Solver) - Solves Cloudflare Turnstile locally with a patched browser.
+* [ddddocr](https://github.com/sml2h3/ddddocr) - OCR captcha recognition, including slide puzzles.
+* [captcha-recognizer](https://github.com/chenwei-zhao/captcha-recognizer) - Recognises slider captchas locally and serves recognition over an API.
 
 ### Web Scraping : Bot-Detection Bypass
 * [cloudscraper](https://github.com/venomous/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
@@ -127,6 +132,9 @@ Libraries for working with WebSocket.
 * [patchright-python](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) - Stealth fork of Playwright for Python with patched fingerprints.
 * [primp](https://github.com/deedy5/primp) - Rust-backed HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
 * [tls-client](https://github.com/FlorianREGAZ/Python-Tls-Client) - Python bindings to a TLS client that mimics browser fingerprints.
+* [wreq-python](https://github.com/0x676e67/wreq-python) - HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
+* [zendriver](https://github.com/cdpdriver/zendriver) - Undetectable async browser automation over CDP, a fork of nodriver.
+* [browserforge](https://github.com/daijro/browserforge) - Generates browser headers and fingerprints that match real browsers.
 
 ## HTML/XML Parsing
 
@@ -197,6 +205,7 @@ Libraries for working with WebSocket.
 * [wavexis](https://github.com/MathiasPaulenko/wavexis) - async browser automation library with dual backend (CDP for Chrome/Edge, BiDi for Firefox). No driver needed for CDP. Stealth mode, network interception, a11y snapshots.
 * [nokk](https://github.com/koloss777/nokk) - Headless browser engine with Chrome's TLS, HTTP/2 and JavaScript fingerprint that passes Cloudflare challenges without Chromium; Python and Node launchers, CDP for Playwright and Puppeteer
 * [clearcote](https://github.com/clearcotelabs/clearcote-browser) - Playwright drop-in that launches a Chromium build with its fingerprint protection patched into the engine
+* [rustwright](https://github.com/Skyvern-AI/rustwright) - Playwright-compatible API running on a Rust CDP engine.
 
 ### Browser Automation : Frameworks
 * [botasaurus](https://github.com/omkarcloud/botasaurus) - all-in-one web scraping framework
@@ -466,12 +475,18 @@ event loops.*
 * [ProxyBroker](https://github.com/constverum/Proxybroker) - Proxy [Finder | Checker | Server]. HTTP(S) & SOCKS
 * [proxy_pool](https://github.com/jhao104/proxy_pool) - Proxy pool with validation, scoring and an API for crawlers.
 * [sshtunnel](https://github.com/pahaz/sshtunnel) - SSH tunnels to a remote server, for routing traffic through it.
+* [ProxyPool](https://github.com/Python3WebSpider/ProxyPool) - Proxy pool with fetchers, validators and an API server.
+* [cloudproxy](https://github.com/claffin/cloudproxy) - Provisions cloud instances as rotating proxies for scrapers.
+* [scrapy-rotating-proxies](https://github.com/TeamHG-Memex/scrapy-rotating-proxies) - Scrapy middleware that rotates proxies and bans failing ones.
 
 ## Proxy Server
 * [shadowsocks](https://github.com/shadowsocks/shadowsocks) - A fast tunnel proxy that helps you bypass firewalls (TCP & UDP support, User management API, TCP Fast Open, Workers and graceful restart, Destination IP blacklist)
 * [tproxy](https://github.com/benoitc/tproxy) - tproxy is a simple TCP routing proxy (layer 7) built on Gevent that lets you configure the routine logic in Python
 * [ProxyForFree](https://github.com/vsmutok/ProxyForFree) - Python tool and FastAPI service to manage multiple local proxy servers routed through free OpenVPN configurations.
 * [mitmproxy](https://github.com/mitmproxy/mitmproxy) - Interactive HTTPS proxy with a Python API, for inspecting and rewriting traffic.
+* [proxy.py](https://github.com/abhinavsingh/proxy.py) - Lightweight proxy server written in Python, with pluggable HTTP, HTTPS and SOCKS handling.
+* [ProxyCat](https://github.com/honmashironeko/ProxyCat) - Turns static proxy lists into a rotating tunnel pool behind one endpoint.
+* [ssh-mitm](https://github.com/ssh-mitm/ssh-mitm) - SSH man-in-the-middle server for auditing SSH clients.
 
 ## Whois
 * [python-whois](https://github.com/joepie91/python-whois) - A python module for retrieving and parsing WHOIS data
