@@ -44,8 +44,6 @@ This list contains Golang libraries related to web scraping and data processing
 * [dataflow kit](https://github.com/slotix/dataflowkit) - Dataflow Kit - extract structured data from web sites.
 * [flyscrape](https://github.com/philippta/flyscrape) - flyscrape is a standalone and scriptable web scraper.
 * [goscrapy](https://github.com/tech-engine/goscrapy) - Scrapy inspired webscraping framework.
-
-### Web Scraping : Bypass Protection
 * [ferret](https://github.com/MontFerret/ferret) - A web scraping tool with a declarative query language.
 
 ## HTML/XML Parsing
@@ -105,7 +103,6 @@ This list contains Golang libraries related to web scraping and data processing
 *Libraries for parsing and manipulating specific text formats.*
 
 ### Structured Formats : General
-* [encoding/json](https://golang.org/pkg/encoding/json/) - A built-in package implements encoding and decoding of JSON as defined in RFC 4627.
 * [allot](https://github.com/sbstjn/allot) - Placeholder and wildcard text parsing for CLI tools and bots
 * [bbConvert](https://github.com/CalebQ42/bbConvert) - Converts bbCode to HTML that allows you to add support for custom bbCode tags
 * [blackfriday](https://github.com/russross/blackfriday) - Markdown processor in Go
@@ -134,6 +131,9 @@ This list contains Golang libraries related to web scraping and data processing
 * [Slugify](https://github.com/avelino/slugify) - A Go slugify application that handles string.
 * [xpath](https://github.com/antchfx/xpath) - XPath package for Go.
 * [xquery](https://github.com/antchfx/xquery) - XQuery lets you extract data from HTML/XML documents using XPath expression.
+
+### Structured Formats : JSON
+* [encoding/json](https://golang.org/pkg/encoding/json/) - A built-in package implements encoding and decoding of JSON as defined in RFC 4627.
 
 ### Structured Formats : TOML
 * [toml](https://github.com/BurntSushi/toml) - TOML configuration format (encoder/decoder with reflection).

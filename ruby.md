@@ -193,9 +193,6 @@ This list contains ruby libraries related to web scraping and data processing
 
 *Libraries for parsing and manipulating specific text formats.*
 
-### Structured Formats : General
-* [markup](https://github.com/github/markup) - GitHub library to convert mardown, rst, creole, etc into HTML
-
 ### Structured Formats : Office
 * [Yomu](https://github.com/Erol) - Read text and metadata from files and documents (.doc, .docx, .pages, .odt, .rtf, .pdf)
 * [spreadsheet](https://github.com/zdavatz/spreadsheet) - The Spreadsheet Library is designed to read and write Spreadsheet Documents.
@@ -219,6 +216,7 @@ This list contains ruby libraries related to web scraping and data processing
 * [OJ](https://github.com/ohler55/oj) - Optimized JSON, as the name implies, was written to provide speed optimized JSON handling. So far it has achieved that, and is about 2 times faster than any other Ruby JSON parser, and 3 or more times faster at serializing JSON.
 
 ### Structured Formats : Markdown
+* [markup](https://github.com/github/markup) - GitHub library to convert mardown, rst, creole, etc into HTML
 * [kramdown](https://github.com/gettalong/kramdown) - Kramdown is yet-another-markdown-parser but fast, pure Ruby, using a strict syntax definition and supporting several common extensions.
 * [Maruku](https://github.com/bhollis/maruku) - A pure-Ruby Markdown-superset interpreter.
 * [Redcarpet](https://github.com/vmg/redcarpet) - A fast, safe and extensible Markdown to (X)HTML parser.

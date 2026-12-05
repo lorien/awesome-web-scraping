@@ -44,12 +44,11 @@ This list contains Java libraries related to web scraping and data processing
 
 ## HTML/XML Parsing
 
-* [Apache Tika](https://tika.apache.org/) - Content detection and analysis toolkit extracting text and metadata from documents
+* TODO
 
 ## Content Extraction
 
 * [Boilerpipe](https://github.com/kohlschutter/boilerpipe) - Boilerplate removal and full text extraction from HTML pages
-* [Apache Tika](https://tika.apache.org/) - Content detection and analysis toolkit extracting text and metadata from documents
 
 ## Browser Automation
 
@@ -60,7 +59,7 @@ This list contains Java libraries related to web scraping and data processing
 *Libraries for parsing and manipulating plain texts.*
 
 ### Text Processing : General
-* [Apache Tika](https://tika.apache.org/) - Content detection and analysis toolkit extracting text and metadata from documents
+* TODO
 
 ## Natural Language Processing
 
@@ -68,13 +67,12 @@ This list contains Java libraries related to web scraping and data processing
 
 * [Apache OpenNLP](https://opennlp.apache.org/) - Machine learning based natural language processing toolkit
 * [Stanford CoreNLP](https://stanfordnlp.github.io/CoreNLP/) - Statistical NLP toolkit providing tokenization, parsing, and entity recognition
-* [Apache Tika](https://tika.apache.org/) - Content detection and analysis toolkit extracting text and metadata from documents
 
 ## Structured Formats
 
 *Libraries for parsing and manipulating specific text formats.*
 
-### Structured Formats : General
+### Structured Formats : File Type Detection
 * [Apache Tika](https://tika.apache.org/) - Content detection and analysis toolkit extracting text and metadata from documents
 
 ## Concurrency
