@@ -361,7 +361,6 @@ Libraries for working with human languages.
 * [camelot](https://github.com/camelot-dev/camelot) - Extracts tabular data from PDFs with lattice and stream parsing modes.
 * [pdfmux](https://github.com/NameetP/pdfmux) - Audits and extracts PDF content.
 * [borb](https://github.com/borb-pdf/borb) - Library for reading, creating and manipulating PDF files.
-* [pdf.tocgen](https://github.com/Krasjet/pdf.tocgen) - Generates a table of contents for PDFs from their heading styles.
 
 ### Structured Formats : Markdown
 * [Python-Markdown](https://github.com/waylan/Python-Markdown) - A Python implementation of John Gruber’s Markdown.

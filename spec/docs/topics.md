@@ -34,11 +34,20 @@ many were new to this repository after deduplication and the content filters
 The Python sweep covered ten topics in one pass: 347 repositories were new
 after filtering, 38 were shortlisted and 309 rejected with reasons.
 
+The first run selected on `pushed_at`; it was rechecked against the last
+commit on the default branch on 2026-12-05. That removed pdf.tocgen
+from the Python list and flashtext from the review queue.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
   sorted by stars, one page of 100.
 - Filters: not archived, not a fork, created at least two months ago, absent
   from the lists, absent from earlier reject logs, no AI or agent automation.
+- Currency is judged by the last commit on the default branch, which must
+  be at most two years old. `pushed_at` is not reliable: it moves with any
+  branch push, and differs from the default-branch commit by up to years
+  (flashtext: pushed 2025-04, last commit 2022-05). Use the `pushed:` search
+  qualifier only as a first pass, then check `/repos/:owner/:repo/commits`.
 - Append a line per topic and language above, and keep the shortlist and
   reject files outside the repository until entries are accepted.
