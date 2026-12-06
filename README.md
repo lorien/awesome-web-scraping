@@ -15,7 +15,8 @@ List of packages, services, and manuals related to web scraping.
 * [dhamaniasad / HeadlessBrowsers](https://github.com/dhamaniasad/HeadlessBrowsers) - list of (almost) all headless web browsers in existence
 * [DNS over HTTPS providers](https://github.com/curl/curl/wiki/DNS-over-HTTPS) - list of DNS over HTTPS providers
 * [Awesome Pastebins](https://github.com/lorien/awesome-pastebins) - list of pastebin sites
-* [Awesome Tunneling](https://github.com/anderspitman/awesome-tunneling) - List of tunneling software and services. Focus on self-hosting.
+* [Awesome Tunneling](https://github.com/anderspitman/awesome-tunneling) - List of tunneling software and services
+* [Wikidata Entity Knowledge Graph MCP](https://www.mcpstamp.com/free-servers/wikidata-entity-knowledge-graph-mcp/) - Free MCP server for querying structured Wikidata entities and knowledge graph facts without API keys. Focus on self-hosting.
 
 ## Captcha Solving Services
 
