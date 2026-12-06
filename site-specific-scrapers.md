@@ -56,3 +56,14 @@ named set of websites, regardless of the implementation language.
 * [Telethon](https://codeberg.org/Lonami/Telethon) - (Python) Client for Telegram's MTProto API.
 * [discord.py](https://github.com/Rapptz/discord.py) - (Python) Client library for the Discord API, with asyncio support.
 * [jira](https://github.com/pycontribs/jira) - (Python) Client for the Jira REST API.
+* [linkedin_scraper](https://github.com/joeyism/linkedin_scraper) - (Python) Scrapes LinkedIn profiles, jobs and companies.
+* [twscrape](https://github.com/vladkens/twscrape) - (Python) Scrapes X/Twitter with a pool of accounts.
+* [recipe-scrapers](https://github.com/hhursev/recipe-scrapers) - (Python) Scrapers for recipe sites, returning structured ingredients and steps.
+* [google-play-scraper](https://github.com/oxylabs/google-play-scraper) - (Python) Collects app details, reviews and search results from Google Play.
+* [Scweet](https://github.com/Altimis/Scweet) - (Python) Scrapes tweets, profiles and followers from X/Twitter.
+* [cinemagoer](https://github.com/cinemagoer/cinemagoer) - (Python) Retrieves movie, person and character data from IMDb.
+* [OF-Scraper](https://github.com/datawhores/OF-Scraper) - (Python) Scrapes OnlyFans and Fansly content.
+* [tumblr-crawler](https://github.com/dixudx/tumblr-crawler) - (Python) Downloads photos and videos from Tumblr blogs.
+* [URS](https://github.com/JosephLai241/URS) - (Python) Universal Reddit Scraper for posts, comments and media.
+* [PyPtt](https://github.com/PyPtt/PyPtt) - (Python) Client for the PTT bulletin board system.
+* [AutoCrawler](https://github.com/YoongiKim/AutoCrawler) - (Python) Selenium image crawler for Google and Naver image search.

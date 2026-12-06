@@ -98,6 +98,9 @@ Libraries for working with WebSocket.
 * [scrapling](https://github.com/D4Vinci/Scrapling) - An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders.
 * [gain](https://github.com/elliotgao2/gain) - Async crawling framework built on asyncio.
 * [feapder](https://github.com/Boris-code/feapder) - Crawler framework with scheduling, pipelines and distributed support.
+* [grab](https://github.com/lorien/grab) - Web scraping framework with a network layer, lxml parsing and an async API.
+* [OpenWPM](https://github.com/openwpm/OpenWPM) - Browser-based crawler for web privacy measurement, driven by a command-line tool.
+* [icrawler](https://github.com/hellock/icrawler) - Multithreaded image crawler framework with built-in search-engine crawlers.
 
 ### Web Scraping : Tools
 * [portia](https://github.com/scrapinghub/portia) - Visual scraping for Scrapy.
@@ -112,6 +115,8 @@ Libraries for working with WebSocket.
 * [vcrpy](https://github.com/kevin1024/vcrpy) - Records HTTP interactions to cassettes and replays them in tests.
 * [tenacity](https://github.com/jd/tenacity) - Retry library with configurable backoff and stop policies.
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
+* [scrapy-redis](https://github.com/rmax/scrapy-redis) - Redis-backed scheduler and queues for distributed Scrapy crawls.
+* [scrapyrt](https://github.com/scrapinghub/scrapyrt) - HTTP API that runs Scrapy spiders on demand.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
@@ -197,6 +202,9 @@ Libraries for working with WebSocket.
 * [newspaper4k](https://github.com/AndyTheFactory/newspaper4k) - Article scraping and curation, maintained fork of newspaper3k.
 * [html-text](https://github.com/TeamHG-Memex/html-text) - Extracts text from HTML with the layout preserved.
 * [dragnet](https://github.com/dragnet-org/dragnet) - Content extraction and boilerplate removal for article pages.
+* [grab-site](https://github.com/ArchiveTeam/grab-site) - Archivist crawler that writes WARC files, with a crawl dashboard.
+* [socid-extractor](https://github.com/soxoj/socid-extractor) - Extracts social identifiers from profile pages.
+* [zimit](https://github.com/openzim/zimit) - Turns any website into a ZIM archive for offline reading.
 
 ## Browser Automation
 
@@ -251,6 +259,7 @@ Libraries for working with WebSocket.
 * [pangu.py](https://github.com/vinta/pangu.py) - Spacing texts for CJK and alphanumerics.
 * [ftfy](https://github.com/LuminosoInsight/python-ftfy) - Makes Unicode text less broken and more consistent automagically.
 * [emoji](https://github.com/carpedm20/emoji) - Emoji handling for Python strings: detection, removal and aliases.
+* [clean-text](https://github.com/jfilter/clean-text) - Cleans text: unicode normalisation, HTML unescaping and whitespace.
 
 ### Text Processing : Transliteration
 * [unidecode](https://pypi.python.org/pypi/Unidecode) - ASCII transliterations of Unicode text.
@@ -352,6 +361,7 @@ Libraries for working with human languages.
 * [camelot](https://github.com/camelot-dev/camelot) - Extracts tabular data from PDFs with lattice and stream parsing modes.
 * [pdfmux](https://github.com/NameetP/pdfmux) - Audits and extracts PDF content.
 * [borb](https://github.com/borb-pdf/borb) - Library for reading, creating and manipulating PDF files.
+* [pdf.tocgen](https://github.com/Krasjet/pdf.tocgen) - Generates a table of contents for PDFs from their heading styles.
 
 ### Structured Formats : Markdown
 * [Python-Markdown](https://github.com/waylan/Python-Markdown) - A Python implementation of John Gruber’s Markdown.
