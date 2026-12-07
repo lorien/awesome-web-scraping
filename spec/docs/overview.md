@@ -24,8 +24,8 @@ of the relevant list; they are never inserted into the middle of a list.
 ## Repository Layout
 
 - `README.md` — Index of the list. Links to every language/domain list, plus
-  Captcha Solving Services, Proxy Server Marketplaces, Telegram Discussion
-  Groups, and contribution instructions
+  More Awesome Lists, Captcha Solving Services, Proxy Server Marketplaces,
+  Telegram Discussion Groups, and contribution instructions
 - `AGENTS.md` — Entry point for coding agents; points to the spec docs
 - `spec/docs/` — Specifications: overview, conventions, categories, tooling,
   agent workflow, contribution workflow
@@ -51,6 +51,9 @@ of the relevant list; they are never inserted into the middle of a list.
 ## How the List Is Organized
 
 - The README's Topics section links to each language/domain list file.
+- The README's More Awesome Lists section links to curated lists maintained
+  outside this repository: headless browsers, DNS over HTTPS providers,
+  pastebins, tunneling, web archiving, data engineering and Playwright.
 - Every list file is self-contained: its own title, introduction, table of
   contents, and sections.
 - The Python list is the largest and most granular; other language lists follow
