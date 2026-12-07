@@ -115,9 +115,6 @@ Libraries for working with WebSocket.
 * [vcrpy](https://github.com/kevin1024/vcrpy) - Records HTTP interactions to cassettes and replays them in tests.
 * [tenacity](https://github.com/jd/tenacity) - Retry library with configurable backoff and stop policies.
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
-* [scrapy-redis](https://github.com/rmax/scrapy-redis) - Redis-backed scheduler and queues for distributed Scrapy crawls.
-* [scrapyrt](https://github.com/scrapinghub/scrapyrt) - HTTP API that runs Scrapy spiders on demand.
-* [spidermon](https://github.com/scrapinghub/spidermon) - Scrapy extension for monitoring spider execution.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
@@ -233,7 +230,6 @@ Libraries for working with WebSocket.
 * [DrissionPage](https://github.com/g1879/DrissionPage) - Controls a browser and HTTP sessions through one API, without a WebDriver.
 * [pydoll](https://github.com/autoscrape-labs/pydoll) - Automates Chromium over the DevTools Protocol without a WebDriver.
 * [helium](https://github.com/mherrmann/helium) - Thin wrapper that simplifies browser automation with Selenium.
-* [scrapy-playwright](https://github.com/scrapy-plugins/scrapy-playwright) - Playwright integration for Scrapy, adding a browser download handler.
 
 ### Browser Automation : Tools
 * [xvfbwrapper](https://github.com/cgoldberg/xvfbwrapper) - Python wrapper for running a display inside X virtual framebuffer (Xvfb)
@@ -498,7 +494,6 @@ event loops.*
 * [sshtunnel](https://github.com/pahaz/sshtunnel) - SSH tunnels to a remote server, for routing traffic through it.
 * [ProxyPool](https://github.com/Python3WebSpider/ProxyPool) - Proxy pool with fetchers, validators and an API server.
 * [cloudproxy](https://github.com/claffin/cloudproxy) - Provisions cloud instances as rotating proxies for scrapers.
-* [scrapy-rotating-proxies](https://github.com/TeamHG-Memex/scrapy-rotating-proxies) - Scrapy middleware that rotates proxies and bans failing ones.
 
 ## Proxy Server
 * [shadowsocks](https://github.com/shadowsocks/shadowsocks) - A fast tunnel proxy that helps you bypass firewalls (TCP & UDP support, User management API, TCP Fast Open, Workers and graceful restart, Destination IP blacklist)
