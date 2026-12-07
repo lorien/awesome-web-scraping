@@ -24,7 +24,7 @@ List of packages, services, and manuals related to web scraping.
 ## Proxy Server Marketplaces
 
 * https://www.blackhatworld.com/forums/proxies-for-sale.112/
-* https://forum.antichat.com/forums/147/
+* https://forum.antichat.io/forum147
 
 ## Telegram Discussion Groups
 * [@grablab_ru](https://t.me/grablab_ru) - web-scraping talks in Russian
