@@ -16,6 +16,9 @@ List of packages, services, and manuals related to web scraping.
 * [DNS over HTTPS providers](https://github.com/curl/curl/wiki/DNS-over-HTTPS) - list of DNS over HTTPS providers
 * [Awesome Pastebins](https://github.com/lorien/awesome-pastebins) - list of pastebin sites
 * [Awesome Tunneling](https://github.com/anderspitman/awesome-tunneling) - List of tunneling software and services. Focus on self-hosting.
+* [Awesome Web Archiving](https://github.com/iipc/awesome-web-archiving) - list of crawlers and tools for archiving web pages
+* [Awesome Data Engineering](https://github.com/igorbarinov/awesome-data-engineering) - list of data engineering tools for ingestion, storage and orchestration
+* [Awesome Playwright](https://github.com/mxschmitt/awesome-playwright) - list of tools, utilities and projects built on Playwright
 
 ## Captcha Solving Services
 

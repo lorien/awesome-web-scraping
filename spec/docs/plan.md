@@ -37,6 +37,11 @@ explicitly planned feature or a decision flagged during earlier work.
 - Add a check that flags a site-specific project added to a language list
   instead of `site-specific-scrapers.md`; currently only manual review catches
   it.
+- Decide whether external-list links in `README.md` (HeadlessBrowsers, DNS over
+  HTTPS, Pastebins, Tunneling, Web Archiving, Data Engineering, Playwright)
+  follow the same AI/MCP and currency rules as list entries. Today only manual
+  review checks them; `dhamaniasad/HeadlessBrowsers` has no commit since
+  2025-10-12, and `mxschmitt/awesome-playwright` links MCP/LLM tooling.
 
 ## Documents Not Aligned Yet
 
