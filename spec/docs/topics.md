@@ -8,6 +8,35 @@ Each line records the filters, how many repositories were scanned, and how
 many were new to this repository after deduplication and the content filters
 (freshness, age, archived, forks, AI projects).
 
+## Topic Set
+
+The same topics are swept for every language. The ten used so far, in the order
+they were run:
+
+* `web-scraping`, `scraper`, `scraping`, `crawler` — the general scraping
+  vocabulary.
+* `data-extraction`, `html-parsing` — parsing and extraction libraries.
+* `captcha`, `anti-bot` — the Anti-Detection category.
+* `browser-automation` — browser drivers and automation frameworks.
+* `proxy` — proxy pools and servers.
+
+Two more were considered and left for a second pass, because they mostly return
+the same repositories as `crawler` and `browser-automation`:
+
+* `web-crawler`
+* `headless-browser`
+
+## Languages
+
+Every language gets its own `##` section below, and its own set of pairs. A
+topic is processed once per language: `topic:web-scraping` with
+`language:python` says nothing about `language:php`, so a new language starts
+with all ten topics unprocessed and the same topic set applies.
+
+Add a `## <Language>` heading when a language is first swept, and append one
+line per topic beneath it. A language may also be run in several passes, each
+recording only the topics it covered.
+
 ## Python
 
 * `topic:web-scraping`, `language:python` — 2026-12-05: 100 of
