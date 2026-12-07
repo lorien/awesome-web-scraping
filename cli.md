@@ -22,6 +22,7 @@ This list contains network and data processing tools with command line interface
 * [spider_cli](https://github.com/spider-rs/spider/tree/main/spider_cli) - Command line web crawler written in Rust that crawls a site and downloads or prints its pages
 * [SpyWeb](https://github.com/spyweb-app/spyweb) - Self-hosted scraping/monitoring engine with Lua hooks, scheduler, dedupe, embedded storage, dashboard/API server, Lua test runner, browser automation (CDP), and a ~8MB cross-platform self-contained binary
 * [shot-scraper](https://github.com/simonw/shot-scraper) - Command-line tool for screenshots and PDFs of pages, scriptable with JavaScript.
+* [TorCrawl.py](https://github.com/MikeMeliz/TorCrawl.py) - Crawls and extracts regular or onion pages through the Tor network.
 
 ## Data
 

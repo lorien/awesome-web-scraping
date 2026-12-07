@@ -135,6 +135,7 @@ Libraries for working with WebSocket.
 * [cloudscraper](https://github.com/venomous/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
 * [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - Proxy server that solves Cloudflare challenges on behalf of the client.
 * [Turnstile-Solver](https://github.com/Theyka/Turnstile-Solver) - Solves Cloudflare Turnstile locally with a patched browser.
+* [CF-Clearance-Scraper](https://github.com/Xewdy444/CF-Clearance-Scraper) - Scrapes the cf_clearance cookie from sites that issue Cloudflare challenges.
 
 ### Anti-Detection : Stealth Browsers
 * [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium with source-level fingerprint patches, shipped as a Playwright drop-in.
@@ -208,6 +209,7 @@ Libraries for working with WebSocket.
 * [grab-site](https://github.com/ArchiveTeam/grab-site) - Archivist crawler that writes WARC files, with a crawl dashboard.
 * [socid-extractor](https://github.com/soxoj/socid-extractor) - Extracts social identifiers from profile pages.
 * [zimit](https://github.com/openzim/zimit) - Turns any website into a ZIM archive for offline reading.
+* [Pinkerton](https://github.com/dsssssssm/Pinkerton) - Crawls a site's JavaScript files and searches them for secrets such as API keys.
 
 ## Browser Automation
 
@@ -507,6 +509,7 @@ event loops.*
 * [ProxyCat](https://github.com/honmashironeko/ProxyCat) - Turns static proxy lists into a rotating tunnel pool behind one endpoint.
 * [ssh-mitm](https://github.com/ssh-mitm/ssh-mitm) - SSH man-in-the-middle server for auditing SSH clients.
 * [XX-Net](https://github.com/XX-net/XX-Net) - A proxy tool to bypass GFW.
+* [TREVORproxy](https://github.com/blacklanternsecurity/TREVORproxy) - SOCKS proxy that randomises the source IP address.
 
 ## Whois
 * [python-whois](https://github.com/joepie91/python-whois) - A python module for retrieving and parsing WHOIS data

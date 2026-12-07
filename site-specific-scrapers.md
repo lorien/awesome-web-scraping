@@ -69,3 +69,6 @@ named set of websites, regardless of the implementation language.
 * [AutoCrawler](https://github.com/YoongiKim/AutoCrawler) - (Python) Selenium image crawler for Google and Naver image search.
 * [boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper) - (Python) Chrome-CDP based crawler for BOSS Zhipin job listings, reusing a real login session and defeating font obfuscation.
 * [social-media-profile-scrapers](https://github.com/shaikhsajid1111/social-media-profile-scrapers) - (Python) Fetches a user's profile data across social media.
+* [googlemaps-scraper](https://github.com/gaspa93/googlemaps-scraper) - (Python) Scrapes Google Maps reviews.
+* [fundus](https://github.com/flairNLP/fundus) - (Python) Crawls news sites and extracts articles.
+* [letterboxd_recommendations](https://github.com/sdl60660/letterboxd_recommendations) - (Python) Scrapes public Letterboxd data for movie recommendations.
