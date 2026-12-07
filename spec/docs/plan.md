@@ -26,9 +26,13 @@ explicitly planned feature or a decision flagged during earlier work.
 - `node-ytdl-core` was replaced by the DisTube fork (`distubejs/ytdl-core`) in
   `site-specific-scrapers.md`; the original repo carries a deprecation notice
   and its npm package has been frozen since 2023.
-- `site-specific-scrapers.md` is split into per-site sections, starting with
-  `## Video Platforms` and `## Other Sites`. Carve further per-site sections
-  out of `## Other Sites` as groups reach a few entries.
+- `site-specific-scrapers.md` is split by subject: `## Video Platforms`,
+  `## Social Media and Messengers`, `## Search Engines and Maps`, `## Media and
+  Entertainment`, `## Developer and Productivity`, `## Finance and Markets`,
+  `## E-commerce and App Stores`, and the catch-all `## Other Sites` (13
+  entries). Carve a new section out of `## Other Sites` when a subject reaches
+  about three entries; the two-entry candidates are jobs and careers, gaming,
+  government and public records, and reference and research.
 - The repo age minimum is two months and the CI check closes a PR that adds a
   younger repo. The rule applies to new contributions only; shipped entries
   are not re-validated, so `axmaier/tme-s` (54 days) and
