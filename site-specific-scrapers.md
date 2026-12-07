@@ -72,3 +72,7 @@ named set of websites, regardless of the implementation language.
 * [googlemaps-scraper](https://github.com/gaspa93/googlemaps-scraper) - (Python) Scrapes Google Maps reviews.
 * [fundus](https://github.com/flairNLP/fundus) - (Python) Crawls news sites and extracts articles.
 * [letterboxd_recommendations](https://github.com/sdl60660/letterboxd_recommendations) - (Python) Scrapes public Letterboxd data for movie recommendations.
+* [magic_google](https://github.com/howie6879/magic_google) - (Python) Crawls Google search results.
+* [google-reviews-scraper-pro](https://github.com/georgekhananaev/google-reviews-scraper-pro) - (Python) Scrapes Google Maps reviews with images and multi-language support.
+* [arxivscraper](https://github.com/Mahdisadjadi/arxivscraper) - (Python) Scrapes arXiv metadata for a date range and category.
+* [SpotifyScraper](https://github.com/AliAkhtari78/SpotifyScraper) - (Python) Extracts public Spotify data without the official API.

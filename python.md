@@ -127,12 +127,15 @@ Libraries for working with WebSocket.
 * [unicaps](https://github.com/sergey-scat/unicaps) - a unified Python API for CAPTCHA solving services
 * [ddddocr](https://github.com/sml2h3/ddddocr) - OCR captcha recognition, including slide puzzles.
 * [captcha-recognizer](https://github.com/chenwei-zhao/captcha-recognizer) - Recognises slider captchas locally and serves recognition over an API.
+* [playwright-captcha](https://github.com/techinz/playwright-captcha) - Captcha solving for Playwright, covering Turnstile, IUAM and reCAPTCHA through clicks or a solving API.
+* [cnn_for_captcha](https://github.com/anexplore/cnn_for_captcha) - Deep-learning recognition for image captchas: text, slider, rotation and object variants.
 
 ### Anti-Detection : Challenge Solving
 * [cloudscraper](https://github.com/venomous/cloudscraper) - A Python module to bypass Cloudflare's anti-bot page.
 * [FlareSolverr](https://github.com/FlareSolverr/FlareSolverr) - Proxy server that solves Cloudflare challenges on behalf of the client.
 * [Turnstile-Solver](https://github.com/Theyka/Turnstile-Solver) - Solves Cloudflare Turnstile locally with a patched browser.
 * [CF-Clearance-Scraper](https://github.com/Xewdy444/CF-Clearance-Scraper) - Scrapes the cf_clearance cookie from sites that issue Cloudflare challenges.
+* [Turnstile-Solver-NEW](https://github.com/D3-vin/Turnstile-Solver-NEW) - Local REST API that drives a real browser through Turnstile and IUAM challenges, returning tokens and cf_clearance cookies.
 
 ### Anti-Detection : Stealth Browsers
 * [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - Stealth Chromium with source-level fingerprint patches, shipped as a Playwright drop-in.
@@ -207,6 +210,7 @@ Libraries for working with WebSocket.
 * [socid-extractor](https://github.com/soxoj/socid-extractor) - Extracts social identifiers from profile pages.
 * [zimit](https://github.com/openzim/zimit) - Turns any website into a ZIM archive for offline reading.
 * [Pinkerton](https://github.com/dsssssssm/Pinkerton) - Crawls a site's JavaScript files and searches them for secrets such as API keys.
+* [TheScrapper](https://github.com/champmq/TheScrapper) - Scrapes emails, phone numbers and social media accounts from a website.
 
 ## Browser Automation
 
@@ -494,6 +498,7 @@ event loops.*
 * [sshtunnel](https://github.com/pahaz/sshtunnel) - SSH tunnels to a remote server, for routing traffic through it.
 * [ProxyPool](https://github.com/Python3WebSpider/ProxyPool) - Proxy pool with fetchers, validators and an API server.
 * [cloudproxy](https://github.com/claffin/cloudproxy) - Provisions cloud instances as rotating proxies for scrapers.
+* [swiftshadow](https://github.com/sachin-sankar/swiftshadow) - Retrieves and rotates free public proxies, with country and protocol filters and a cached pool.
 
 ## Proxy Server
 * [shadowsocks](https://github.com/shadowsocks/shadowsocks) - A fast tunnel proxy that helps you bypass firewalls (TCP & UDP support, User management API, TCP Fast Open, Workers and graceful restart, Destination IP blacklist)
