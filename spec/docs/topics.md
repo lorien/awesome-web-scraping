@@ -73,10 +73,33 @@ from the Python list and flashtext from the review queue.
   sorted by stars, one page of 100.
 - Filters: not archived, not a fork, created at least two months ago, absent
   from the lists, absent from earlier reject logs, no AI or agent automation.
-- Currency is judged by the last commit on the default branch, which must
-  be at most two years old. `pushed_at` is not reliable: it moves with any
-  branch push, and differs from the default-branch commit by up to years
-  (flashtext: pushed 2025-04, last commit 2022-05). Use the `pushed:` search
-  qualifier only as a first pass, then check `/repos/:owner/:repo/commits`.
+- Currency is judged by the last commit on the default branch, which must be
+  no older than one year: on 2026-12-08 the cutoff is 2025-12-08.
+  `pushed_at` is not reliable: it moves with any branch push, and differs
+  from the default-branch commit by up to years (flashtext: pushed 2025-04,
+  last commit 2022-05). Use the `pushed:` search qualifier only as a first
+  pass, then check `/repos/:owner/:repo/commits`.
 - Append a line per topic and language above, and keep the shortlist and
   reject files outside the repository until entries are accepted.
+
+## Review Format
+
+Candidates are reviewed in batches kept outside the repository, one file per
+batch: `var/<language>-<n>.md` with `-1`, `-2` and so on, without zero padding.
+
+A batch file opens with a title naming the batch and the date, then a `#`
+comment block recording the sweep, the filters and the currency rule in force.
+
+Candidates sit under `## Proposed additions`, one entry per line in the shape
+of the final list entry. The line below each entry is a `# proposed:` comment
+carrying the target section, the star count and the last commit on the default
+branch. An optional `# note:` comment follows when a decision is still open.
+
+Rejected candidates sit under `## Proposed rejects`, the line below each entry
+being a `# why:` comment with the reason, the star count and the last commit.
+
+The reviewer writes decisions as `^^` comments on the line after the line they
+address. Processing a batch applies each comment to the line above it, deletes
+the comment line, moves entries between the two sections, and rewrites the
+comment block when the rules changed. The batch file is edited in place; it is
+never renumbered or split.
