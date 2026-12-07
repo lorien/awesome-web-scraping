@@ -67,6 +67,37 @@ The first run selected on `pushed_at`; it was rechecked against the last
 commit on the default branch on 2026-12-05. That removed pdf.tocgen
 from the Python list and flashtext from the review queue.
 
+## Rust
+
+* `topic:web-scraping`, `language:rust` — 2026-12-07: 100 of
+  262 matching repositories scanned.
+* `topic:scraper`, `language:rust` — 2026-12-07: 100 of
+  117 matching repositories scanned.
+* `topic:scraping`, `language:rust` — 2026-12-07: 67 of
+  67 matching repositories scanned.
+* `topic:crawler`, `language:rust` — 2026-12-07: 100 of
+  127 matching repositories scanned.
+* `topic:data-extraction`, `language:rust` — 2026-12-07: 36 of
+  36 matching repositories scanned.
+* `topic:html-parsing`, `language:rust` — 2026-12-07: 4 of
+  4 matching repositories scanned.
+* `topic:captcha`, `language:rust` — 2026-12-07: 40 of
+  40 matching repositories scanned.
+* `topic:anti-bot`, `language:rust` — 2026-12-07: 41 of
+  41 matching repositories scanned.
+* `topic:browser-automation`, `language:rust` — 2026-12-07: 100 of
+  227 matching repositories scanned.
+* `topic:proxy`, `language:rust` — 2026-12-07: 100 of
+  1124 matching repositories scanned.
+
+The Rust sweep covered the ten topics on 2026-12-07: 559 unique repositories
+remained after deduplication and 289 passed the fork, archived and age
+filters. The topic tags miss the library layer, so six keyword searches
+(`language:rust` with http client, html parser, web crawler, headless browser,
+tls fingerprint and robots.txt) were merged in, raising the pool to 798
+repositories. Batch 1 shortlisted 15, of which 14 were merged; the remaining
+verified candidates are held for later batches.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

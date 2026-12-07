@@ -28,6 +28,7 @@ Each language and domain has its own list file. Target files by language:
 - `javascript.md` — JavaScript / Node.js packages
 - `golang.md` — Go packages
 - `java.md` — Java packages
+- `rust.md` — Rust crates
 - `site-specific-scrapers.md` — scrapers built for one specific website or a
   small named set of websites, in any language
 - `cli.md` — command-line tools

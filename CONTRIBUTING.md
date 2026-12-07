@@ -21,7 +21,7 @@ The following content is restricted in this repo:
 * Fork and clone the awesome-web-scraping repo
 * Search previous suggestions before making a new one, as yours may be a duplicate
 * Choose the relevant language list for your entry: `python.md`, `php.md`,
-  `ruby.md`, `javascript.md`, `golang.md`, `java.md`, `cli.md`, or
+  `ruby.md`, `javascript.md`, `golang.md`, `java.md`, `rust.md`, `cli.md`, or
   `manuals.md`
 * A project built for one specific website, or a small named set of websites,
   goes to `site-specific-scrapers.md` instead and is moved out of the language

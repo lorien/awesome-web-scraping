@@ -15,7 +15,8 @@ const isResourceList = (f) => RESOURCE_LISTS.includes(f)
 const isInternalDoc = (f) => INTERNAL_DOCS.includes(f)
 // category-style lists (enforce "Parent : Child" subcategory naming)
 const isCategoryList = (f) =>
-  ["python.md", "php.md", "ruby.md", "javascript.md", "golang.md", "java.md"].includes(f)
+  ["python.md", "php.md", "ruby.md", "javascript.md", "golang.md", "java.md",
+   "rust.md"].includes(f)
 
 function lintMarkdown(file, src) {
   const lines = src.split("\n")

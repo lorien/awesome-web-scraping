@@ -9,6 +9,7 @@ List of packages, services, and manuals related to web scraping.
 * [Ruby](https://github.com/lorien/awesome-web-scraping/blob/master/ruby.md) - Ruby packages
 * [JavaScript](https://github.com/lorien/awesome-web-scraping/blob/master/javascript.md) - JavaScript packages
 * [Go](https://github.com/lorien/awesome-web-scraping/blob/master/golang.md) - Go packages
+* [Rust](https://github.com/lorien/awesome-web-scraping/blob/master/rust.md) - Rust packages
 * [Site-Specific Scrapers](https://github.com/lorien/awesome-web-scraping/blob/master/site-specific-scrapers.md) - scrapers built for one specific website
 * [Command Line Tools](https://github.com/lorien/web-scraping/blob/master/cli.md) - tools with a command line interface
 * [Web-Scraping Manuals](https://github.com/lorien/awesome-web-scraping/blob/master/manuals.md) - list of articles and books teaching web scraping

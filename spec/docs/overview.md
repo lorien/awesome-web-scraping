@@ -39,6 +39,7 @@ of the relevant list; they are never inserted into the middle of a list.
 - `javascript.md` — JavaScript / Node.js packages
 - `golang.md` — Go packages
 - `java.md` — Java packages
+- `rust.md` — Rust crates
 - `site-specific-scrapers.md` — Scrapers built for one specific website or a
   small named set of websites, in any language
 - `cli.md` — Command-line tools
