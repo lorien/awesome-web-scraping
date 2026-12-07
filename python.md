@@ -117,6 +117,7 @@ Libraries for working with WebSocket.
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
 * [scrapy-redis](https://github.com/rmax/scrapy-redis) - Redis-backed scheduler and queues for distributed Scrapy crawls.
 * [scrapyrt](https://github.com/scrapinghub/scrapyrt) - HTTP API that runs Scrapy spiders on demand.
+* [spidermon](https://github.com/scrapinghub/spidermon) - Scrapy extension for monitoring spider execution.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
@@ -141,12 +142,14 @@ Libraries for working with WebSocket.
 * [undetected-chromedriver](https://github.com/ultrafunkamsterdam/undetected-chromedriver) - Selenium ChromeDriver patched to avoid detection.
 * [patchright-python](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright-python) - Stealth fork of Playwright for Python with patched fingerprints.
 * [zendriver](https://github.com/cdpdriver/zendriver) - Undetectable async browser automation over CDP, a fork of nodriver.
+* [CloakBrowser-Manager](https://github.com/CloakHQ/CloakBrowser-Manager) - Web-based browser profile manager for CloakBrowser, with isolated profiles and unique fingerprints.
 
 ### Anti-Detection : Fingerprint Impersonation
 * [browserforge](https://github.com/daijro/browserforge) - Generates browser headers and fingerprints that match real browsers.
 * [primp](https://github.com/deedy5/primp) - Rust-backed HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
 * [tls-client](https://github.com/FlorianREGAZ/Python-Tls-Client) - Python bindings to a TLS client that mimics browser fingerprints.
 * [wreq-python](https://github.com/0x676e67/wreq-python) - HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
+* [Stealth-Requests](https://github.com/jpjacobpadilla/Stealth-Requests) - Undetected web-scraping library with seamless HTML parsing.
 
 ## HTML/XML Parsing
 
@@ -503,6 +506,7 @@ event loops.*
 * [proxy.py](https://github.com/abhinavsingh/proxy.py) - Lightweight proxy server written in Python, with pluggable HTTP, HTTPS and SOCKS handling.
 * [ProxyCat](https://github.com/honmashironeko/ProxyCat) - Turns static proxy lists into a rotating tunnel pool behind one endpoint.
 * [ssh-mitm](https://github.com/ssh-mitm/ssh-mitm) - SSH man-in-the-middle server for auditing SSH clients.
+* [XX-Net](https://github.com/XX-net/XX-Net) - A proxy tool to bypass GFW.
 
 ## Whois
 * [python-whois](https://github.com/joepie91/python-whois) - A python module for retrieving and parsing WHOIS data

@@ -67,3 +67,5 @@ named set of websites, regardless of the implementation language.
 * [URS](https://github.com/JosephLai241/URS) - (Python) Universal Reddit Scraper for posts, comments and media.
 * [PyPtt](https://github.com/PyPtt/PyPtt) - (Python) Client for the PTT bulletin board system.
 * [AutoCrawler](https://github.com/YoongiKim/AutoCrawler) - (Python) Selenium image crawler for Google and Naver image search.
+* [boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper) - (Python) Chrome-CDP based crawler for BOSS Zhipin job listings, reusing a real login session and defeating font obfuscation.
+* [social-media-profile-scrapers](https://github.com/shaikhsajid1111/social-media-profile-scrapers) - (Python) Fetches a user's profile data across social media.
