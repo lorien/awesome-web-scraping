@@ -49,8 +49,6 @@ This list contains python libraries related to web scraping and data processing
 * [python-zeep](https://github.com/mvantellingen/python-zeep) - SOAP client that builds Python bindings from a WSDL definition.
 * [requests-futures](https://github.com/ross/requests-futures) - Threaded adapter that runs request sets through a thread pool and returns futures.
 * [niquests](https://github.com/jawah/niquests) - Requests-compatible HTTP client with HTTP/2, HTTP/3 and async support.
-
-### Network : Asynchronous
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
 * [aiohttp](https://github.com/KeepSafe/aiohttp) - http client/server for asyncio (PEP-3156)
 * [aiofiles](https://github.com/Tinche/aiofiles) - File I/O with asyncio, moving blocking reads and writes off the event loop.

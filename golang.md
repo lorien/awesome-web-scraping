@@ -21,9 +21,6 @@ This list contains Golang libraries related to web scraping and data processing
 * [net](https://golang.org/pkg/net/) - built-in package manipulating networking
 * [net/http](https://golang.org/pkg/net/http/) - build-in package capable of HTTP programming
 
-### Network : Asynchronous
-* [goroutine](https://tour.golang.org/concurrency/1) - primitive green thread in Golang
-
 ### Network : WebSocket
 * [gorilla/websocket](https://github.com/gorilla/websocket) - WebSocket protocol implementation for Go
 
@@ -143,7 +140,7 @@ This list contains Golang libraries related to web scraping and data processing
 
 ## Concurrency
 
-* TODO
+* [goroutine](https://tour.golang.org/concurrency/1) - primitive green thread in Golang
 
 ## URL and Network Address
 

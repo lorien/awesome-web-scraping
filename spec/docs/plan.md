@@ -17,8 +17,6 @@ explicitly planned feature or a decision flagged during earlier work.
 
 - Expand the `Proxy Tools` category definition in `spec/docs/categories.md`
   and its canon entry.
-- Decide whether golang `goroutine` belongs in `Network : Asynchronous` or
-  `Concurrency` (canon placement rule points to `Concurrency`).
 - Fix the `Text Processing : Unites of measure` heading typo in `php.md`
   (should read "Units of measure").
 - `youtube-dl` was replaced by `yt-dlp` in `site-specific-scrapers.md`; the

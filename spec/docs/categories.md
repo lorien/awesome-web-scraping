@@ -10,9 +10,7 @@ Categories are listed in pipeline reading order; indentation marks
 subcategories.
 
 1. **Network** — making requests: fetching URLs over HTTP(S).
-   - `Network : General` — synchronous HTTP clients and session APIs.
-   - `Network : Asynchronous` — async HTTP clients only, not general async
-     frameworks.
+   - `Network : General` — HTTP clients and session APIs.
    - `Network : Low Level` — sockets, TLS, packet crafting and sniffing.
    - `Network : WebSocket` — WebSocket protocol client and server libraries.
    - `Network : DNS` — DNS resolution toolkits.
@@ -74,7 +72,7 @@ consistent across languages.
   Serialization` covers encoding your own application objects.
 - Extracting content from fetched pages belongs to `Content Extraction`,
   even when implemented with an HTML parser.
-- Asynchronous HTTP clients go to `Network : Asynchronous`; event loop and
+- Asynchronous HTTP clients go to `Network : General`; event loop and
   coroutine machinery goes to `Concurrency`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
 - Every project appears exactly once: if two categories fit, pick the one
