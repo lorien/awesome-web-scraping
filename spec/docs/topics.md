@@ -108,6 +108,11 @@ the empty Structured Formats subsections and the Proxy Tools category: 12
 merged and 1 rejected. `strsim` and `warc` were added on review instruction
 even though their last commits fall outside the one-year cutoff.
 
+Batch 7, reviewed on 2026-12-08, targeted the subsections still empty: 13
+merged and 4 rejected. `deunicode` was added outside the cutoff on review
+instruction; `feroxbuster` moved to `cli.md` as a new Content Discovery
+section, because it is a command-line application rather than a crate.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

@@ -6,6 +6,7 @@ This list contains network and data processing tools with command line interface
 
 * [Network](#network)
 * [Web Scraping](#web-scraping)
+* [Content Discovery](#content-discovery)
 * [Data](#data)
 * [URLs](#urls)
 
@@ -23,6 +24,10 @@ This list contains network and data processing tools with command line interface
 * [SpyWeb](https://github.com/spyweb-app/spyweb) - Self-hosted scraping/monitoring engine with Lua hooks, scheduler, dedupe, embedded storage, dashboard/API server, Lua test runner, browser automation (CDP), and a ~8MB cross-platform self-contained binary
 * [shot-scraper](https://github.com/simonw/shot-scraper) - Command-line tool for screenshots and PDFs of pages, scriptable with JavaScript.
 * [TorCrawl.py](https://github.com/MikeMeliz/TorCrawl.py) - Crawls and extracts regular or onion pages through the Tor network.
+
+## Content Discovery
+
+* [feroxbuster](https://github.com/epi052/feroxbuster) - A fast, simple, recursive content discovery tool written in Rust.
 
 ## Data
 

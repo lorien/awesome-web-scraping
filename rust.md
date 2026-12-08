@@ -92,6 +92,14 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [Skyscraper](https://github.com/James-LG/Skyscraper) - Rust library for scraping HTML using XPath expressions.
 * [markupever](https://github.com/awolverp/markupever) - The fast, most optimal, and correct HTML & XML parsing library.
 
+### HTML/XML Parsing : Sanitizing
+
+* [ammonia](https://github.com/rust-ammonia/ammonia) - Repair and secure untrusted HTML.
+
+### HTML/XML Parsing : Metadata
+
+* [webpage](https://github.com/orottier/webpage-rs) - Small Rust library to fetch info about a web page: title, description, favicon and language.
+
 ## Content Extraction
 
 * [siteone-crawler](https://github.com/janreges/siteone-crawler) - SiteOne Crawler is a cross-platform website crawler and analyzer for SEO, security, accessibility and performance.
@@ -127,6 +135,22 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [strsim](https://github.com/rapidfuzz/strsim-rs) - Rust implementations of string similarity metrics.
 
+### Text Processing : Format Validation
+
+* [email_address](https://github.com/johnstonskj/rust-email_address) - A Rust crate providing an implementation of an RFC-compliant EmailAddress type.
+
+### Text Processing : Normalization
+
+* [unicode-normalization](https://github.com/unicode-rs/unicode-normalization) - Unicode Normalization forms according to UAX#15 rules.
+
+### Text Processing : Transliteration
+
+* [deunicode](https://github.com/kornelski/deunicode) - Convert unicode text to ASCII equivalents.
+
+### Text Processing : General Parser
+
+* [nom](https://github.com/rust-bakery/nom) - Rust parser combinator framework.
+
 ### Text Processing : Character Encoding
 
 * [encoding_rs](https://github.com/hsivonen/encoding_rs) - A Gecko-oriented implementation of the Encoding Standard in Rust.
@@ -134,6 +158,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : User-Agent Strings
 
 * [woothee](https://github.com/woothee/woothee-rust) - Rust user-agent strings parser.
+
+### Text Processing : Date and Time
+
+* [jiff](https://github.com/BurntSushi/jiff) - A datetime library for Rust.
 
 ## Natural Language Processing
 
@@ -169,6 +197,16 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : TOML
 
 * [toml](https://github.com/toml-rs/toml) - Rust TOML parser.
+
+### Structured Formats : RDF
+
+* [oxrdfio](https://github.com/oxigraph/oxigraph/tree/main/lib/oxrdfio) - Parser and serializer for various RDF formats.
+* [oxttl](https://github.com/oxigraph/oxigraph/tree/main/lib/oxttl) - Parser and serializer for the Turtle family of RDF formats.
+* [oxrdfxml](https://github.com/oxigraph/oxigraph/tree/main/lib/oxrdfxml) - Parser and serializer for the RDF/XML format.
+
+### Structured Formats : HDF5
+
+* [hdf5](https://github.com/metno/hdf5-rust) - HDF5 for Rust.
 
 ### Structured Formats : JSON
 
@@ -214,6 +252,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [ipnet](https://github.com/krisprice/ipnet) - IpNet, Ipv4Net, and Ipv6Net types and methods for Rust.
 
+### URL and Network Address : Domain Names
+
+* [psl](https://github.com/addr-rs/psl) - A native Rust library for Mozilla's Public Suffix List.
+
 ## Proxy Tools
 
 * [proxy-scraper-checker](https://github.com/monosans/proxy-scraper-checker) - Fast proxy scraper and checker written in Rust. Collects HTTP, SOCKS4 and SOCKS5 proxies and verifies them.
@@ -242,6 +284,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ## Storage
 
 * [opendal](https://github.com/apache/opendal) - Apache OpenDAL: One Layer, All Storage.
+* [object_store](https://github.com/apache/arrow-rs-object-store) - Abstraction over object storage backends such as S3, GCS and Azure.
 
 ## Data Structure Validation
 
