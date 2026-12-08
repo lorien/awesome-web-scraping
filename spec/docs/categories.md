@@ -20,7 +20,7 @@ subcategories.
    - `Network : DNS` — DNS resolution toolkits.
    - `Network : SSH` — SSH clients for shell sessions and device management.
    - `Network : Other` — networking that is not a generic HTTP client:
-     transport layers, adapters, session machines, protocol-specific clients.
+     transport layers, adapters, protocol-specific clients.
 2. **Web Scraping** — crawl orchestration.
    - `Web Scraping : Frameworks` — full featured crawling frameworks.
    - `Web Scraping : Tools` — management UI, schedulers, crawler utilities.
@@ -83,6 +83,8 @@ consistent across languages.
   coroutine machinery goes to `Concurrency`.
 - Anything networking that is not a generic HTTP client goes to
   `Network : Other`.
+- Stateful session and form-automation libraries that wrap a client count as
+  `Network : HTTP Client`.
 - SSH clients go to `Network : SSH`, not to `Network : Low Level`.
 - Packet-level libraries go to `Network : Packets`; plain sockets stay in
   `Network : Low Level`.

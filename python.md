@@ -42,6 +42,8 @@ This list contains python libraries related to web scraping and data processing
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
 * [aiohttp](https://github.com/KeepSafe/aiohttp) - http client/server for asyncio (PEP-3156)
 * [httpcore](https://github.com/encode/httpcore) - Low-level HTTP transport with sync and async connection pools, the layer HTTPX is built on.
+* [MechanicalSoup](https://github.com/hickford/MechanicalSoup) - A Python library for automating interaction with websites.
+* [mechanize](https://github.com/python-mechanize/mechanize) - Stateful programmatic web browsing.
 
 ### Network : HTTP/2
 * [h2](https://github.com/python-hyper/h2) - Pure-Python HTTP/2 protocol implementation
@@ -78,8 +80,6 @@ Libraries for working with WebSocket.
 * [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
 
 ### Network : Other
-* [MechanicalSoup](https://github.com/hickford/MechanicalSoup) - A Python library for automating interaction with websites.
-* [mechanize](https://github.com/python-mechanize/mechanize) - Stateful programmatic web browsing.
 * [python-zeep](https://github.com/mvantellingen/python-zeep) - SOAP client that builds Python bindings from a WSDL definition.
 
 ## Web Scraping
