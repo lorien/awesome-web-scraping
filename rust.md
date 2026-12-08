@@ -60,6 +60,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Network : WebSocket
 
 * [tungstenite](https://github.com/snapview/tungstenite-rs) - Lightweight stream-based WebSocket implementation.
+* [tokio-tungstenite](https://github.com/snapview/tokio-tungstenite) - Future-based Tungstenite for Tokio.
 
 ### Network : DNS
 
@@ -70,6 +71,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [hyper](https://github.com/hyperium/hyper) - An HTTP library for Rust.
 * [reqwest-middleware](https://github.com/TrueLayer/reqwest-middleware) - Wrapper around reqwest to allow for client middleware chains.
 * [cookie_store](https://github.com/pfernie/cookie_store) - An implementation of RFC6265.
+* [cookie](https://github.com/rwf2/cookie-rs) - HTTP cookie parsing and cookie jar management for Rust.
+* [http](https://github.com/hyperium/http) - Rust HTTP types.
+* [hyper-util](https://github.com/hyperium/hyper-util) - Common utilities used with hyper.
 
 ## Web Scraping
 
@@ -152,6 +156,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : Text Similarity
 
 * [strsim](https://github.com/rapidfuzz/strsim-rs) - Rust implementations of string similarity metrics.
+* [aho-corasick](https://github.com/BurntSushi/aho-corasick) - A fast implementation of Aho-Corasick in Rust.
 
 ### Text Processing : Format Validation
 
@@ -172,6 +177,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : Character Encoding
 
 * [encoding_rs](https://github.com/hsivonen/encoding_rs) - A Gecko-oriented implementation of the Encoding Standard in Rust.
+* [chardetng](https://github.com/hsivonen/chardetng) - A character encoding detector for legacy Web content.
 
 ### Text Processing : Phone Number
 
@@ -188,6 +194,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : Date and Time
 
 * [jiff](https://github.com/BurntSushi/jiff) - A datetime library for Rust.
+
+### Text Processing : Price and Currency
+
+* [rusty-money](https://github.com/varunsrin/rusty_money) - Money library for Rust: parse, format and calculate with currencies.
 
 ## Natural Language Processing
 
@@ -282,12 +292,14 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [serde_json](https://github.com/serde-rs/json) - Strongly typed JSON library for Rust.
 * [postcard](https://github.com/jamesmunns/postcard) - A no_std + serde compatible message library for Rust.
 * [rmp-serde](https://github.com/3Hren/msgpack-rust) - MessagePack implementation for Rust.
+* [ron](https://github.com/ron-rs/ron) - Rusty Object Notation.
 
 ## Concurrency
 
 * [tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust.
 * [governor](https://github.com/boinkor-net/governor) - A rate-limiting library for Rust.
 * [rayon](https://github.com/rayon-rs/rayon) - Rayon: a data parallelism library for Rust.
+* [crossbeam](https://github.com/crossbeam-rs/crossbeam) - Tools for concurrent programming in Rust.
 
 ## URL and Network Address
 
@@ -345,3 +357,4 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [pingora](https://github.com/cloudflare/pingora) - A library for building fast, reliable and evolvable network services and proxies.
 * [tower](https://github.com/tower-rs/tower) - async fn(Request) -> Result<Response, Error>.
+* [tower-http](https://github.com/tower-rs/tower-http) - HTTP specific Tower utilities.

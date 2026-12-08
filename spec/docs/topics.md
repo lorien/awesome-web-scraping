@@ -123,6 +123,10 @@ Names: 12 merged and 3 rejected. `human-name` was added outside the cutoff on
 review instruction, and Protobuf was added to the canon's Structured Formats
 list, where ruby.md already used it.
 
+Batch 10, reviewed on 2026-12-08, merged 10 and rejected 8. The rejects leave
+six canon subsections without a maintained Rust project: Captcha Solving,
+Challenge Solving, Path Discovery, Slugify, robots.txt and Bookmarks File.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
