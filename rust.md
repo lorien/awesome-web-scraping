@@ -26,6 +26,8 @@ This list contains Rust crates related to web scraping and data processing
 
 ### Network : HTTP Client
 
+*See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-impersonation).*
+
 * [reqwest](https://github.com/seanmonstar/reqwest) - An easy and powerful Rust HTTP Client.
 * [ureq](https://github.com/algesten/ureq) - A simple, safe HTTP client.
 * [isahc](https://github.com/sagebind/isahc) - The practical HTTP client that is fun to use.

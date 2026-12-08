@@ -29,6 +29,9 @@ This list contains python libraries related to web scraping and data processing
 ## Network
 
 ### Network : HTTP Client
+
+*See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-impersonation).*
+
 * [requests](https://github.com/kennethreitz/requests) - network library
 * [pycurl](https://github.com/pycurl/pycurl) - network library (binding to [libcurl](http://curl.haxx.se/libcurl/))
 * [urllib3](https://github.com/shazow/urllib3) - Python HTTP library with thread-safe connection pooling, file post support, sanity friendly, and more.
