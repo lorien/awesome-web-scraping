@@ -95,8 +95,9 @@ remained after deduplication and 289 passed the fork, archived and age
 filters. The topic tags miss the library layer, so six keyword searches
 (`language:rust` with http client, html parser, web crawler, headless browser,
 tls fingerprint and robots.txt) were merged in, raising the pool to 798
-repositories. Batch 1 shortlisted 15, of which 14 were merged; the remaining
-verified candidates are held for later batches.
+repositories. Batch 1 shortlisted 15 and merged 14; batch 2, reviewed on
+2026-12-08, shortlisted 15 and merged all 15. The remaining verified
+candidates are held for later batches.
 
 ## Running a sweep
 
