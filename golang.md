@@ -13,6 +13,7 @@ This list contains Golang libraries related to web scraping and data processing
    * [Structured Formats](#structured-formats)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
+   * [Proxy Tools](#proxy-tools)
    * [Other Golang Lists](#other-golang-lists)
 
 ## Network
@@ -153,6 +154,12 @@ This list contains Golang libraries related to web scraping and data processing
 
 ### URL and Network Address : Network Address
 * TODO
+
+## Proxy Tools
+
+*Tools for collecting, checking, and rotating proxies.*
+
+* [Maglane](https://github.com/maglane-io/maglane) - Self-hosted proxy pool manager that scrapes and imports HTTP/HTTPS/SOCKS proxies, continuously checks health, and serves rotating endpoints.
 
 ## Other Golang Lists
 
