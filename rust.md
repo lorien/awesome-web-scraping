@@ -34,6 +34,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [attohttpc](https://github.com/sbstp/attohttpc) - Rust lightweight HTTP 1.1 client.
 * [minreq](https://github.com/neonmoe/minreq) - Simple, minimal-dependency HTTP client.
 * [netty](https://github.com/0x676e67/netty) - Async network clients, down to the wire.
+* [leyline-http](https://github.com/manaforged/leyline-http) - Leyline is a fast async HTTP/1.1, HTTP/2, and HTTP/3 client for Rust.
 
 ### Network : HTTP/2
 
@@ -59,10 +60,21 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [crabler](https://github.com/Gonzih/crabler) - Web Crawler for Crabs.
 * [crawler-rs](https://github.com/raydroplet/crawler-rs) - Asynchronous web crawler built in Rust, featuring dynamic graph visualization.
 
+### Web Scraping : Tools
+
+* [spyweb](https://github.com/spyweb-app/spyweb) - Tiny web monitoring, scraping and browser automation engine with Lua scripting.
+
 ## Anti-Detection
 
 ### Anti-Detection : HTTP Client with Impersonation
 * [wreq](https://github.com/0x676e67/wreq) - An ergonomic, privacy-aware Rust HTTP Client.
+* [primp](https://github.com/deedy5/primp) - HTTP client that can impersonate web browsers.
+
+### Anti-Detection : Stealth Browsers
+
+* [zendriver-rs](https://github.com/TurtIeSocks/zendriver-rs) - Async-first, undetectable browser automation in Rust via the Chrome DevTools Protocol.
+* [eoka](https://github.com/shrimp-software/eoka) - Stealth browser automation for Rust.
+* [drission-rs](https://github.com/MageGojo/drission-rs) - Rust anti-detection browser automation with built-in captcha OCR and slider gap detection.
 
 ## HTML/XML Parsing
 
@@ -75,6 +87,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [roxmltree](https://github.com/RazrFalcon/roxmltree) - Represent an XML document as a read-only tree.
 * [html5gum](https://github.com/untitaker/html5gum) - A WHATWG-compliant HTML5 tokenizer and tag soup parser.
 * [dom_query](https://github.com/niklak/dom_query) - A Flexible Rust Crate for DOM Querying and Manipulation.
+* [scrape-rs](https://github.com/bug-ops/scrape-rs) - High-performance HTML parsing library. Rust core with native bindings.
+* [Skyscraper](https://github.com/James-LG/Skyscraper) - Rust library for scraping HTML using XPath expressions.
+* [markupever](https://github.com/awolverp/markupever) - The fast, most optimal, and correct HTML & XML parsing library.
 
 ## Content Extraction
 
@@ -94,6 +109,8 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [chromiumoxide](https://github.com/mattsse/chromiumoxide) - Chrome Devtools Protocol rust API.
 * [thirtyfour](https://github.com/stevepryde/thirtyfour) - Selenium WebDriver client for Rust, for automated testing of websites.
 * [playwright-rust](https://github.com/padamson/playwright-rust) - Rust language bindings for Microsoft Playwright.
+* [chromey](https://github.com/spider-rs/chromey) - Fast Chrome DevTools Protocol automation for Rust. Does the job Puppeteer does.
+* [webdriverbidi](https://github.com/TahaHachana/webdriverbidi) - WebDriver BiDi client implementation in Rust.
 
 ### Browser Automation : Tools
 
@@ -127,6 +144,11 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [calamine](https://github.com/tafia/calamine) - A pure Rust Excel/OpenDocument SpreadSheets file reader.
 
+### Structured Formats : PDF
+
+* [pdf_oxide](https://github.com/yfedoseev/pdf_oxide) - The fastest PDF library for Python and Rust. Text extraction.
+* [pdf-inspector](https://github.com/firecrawl/pdf-inspector) - Fast Rust library for PDF inspection, classification, and text extraction.
+
 ### Structured Formats : ATOM/RSS
 
 * [feed-rs](https://github.com/feed-rs/feed-rs) - A simple feed parser (RSS, Atom, JSON Feed).
@@ -142,6 +164,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ## Concurrency
 
 * [tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust.
+* [governor](https://github.com/boinkor-net/governor) - A rate-limiting library for Rust.
 
 ## URL and Network Address
 
@@ -154,6 +177,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [hudsucker](https://github.com/omjadas/hudsucker) - Intercepting HTTP/S proxy.
 * [shoes](https://github.com/cfal/shoes) - A multi-protocol proxy server written in Rust (HTTP, SOCKS5, Vmess, Vless, Shadowsocks, Trojan).
 * [vproxy](https://github.com/0x676e67/vproxy) - A high-performance HTTP/HTTPS/SOCKS5/MASQUE proxy server.
+* [mitm-proxy-ja3-ja4](https://github.com/3Radiance/mitm-proxy-ja3-ja4) - Configurable Rust HTTP MITM proxy with TLS, HTTP/2 and TCP fingerprint spoofing.
 
 ## Whois
 

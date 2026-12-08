@@ -98,8 +98,10 @@ tls fingerprint and robots.txt) were merged in, raising the pool to 798
 repositories. Batch 1 shortlisted 15 and merged 14; batch 2, reviewed on
 2026-12-08, shortlisted 15 and merged all 15; batch 3, reviewed on
 2026-12-08, shortlisted 15 and merged 13; batch 4, reviewed on 2026-12-08,
-shortlisted 15 and merged all 15. The remaining verified candidates are held
-for later batches.
+shortlisted 15 and merged all 15; batch 5, reviewed on 2026-12-08, drained
+the leftover pool and merged all 15. Nothing from the sweep is left queued:
+the 278 repositories that passed the automated filters but were never
+shortlisted are proxy servers, VPN tools, miners and desktop apps.
 
 ## Running a sweep
 
