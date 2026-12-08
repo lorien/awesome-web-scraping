@@ -11,7 +11,8 @@ subcategories.
 
 1. **Network** — making requests: fetching URLs over HTTP(S).
    - `Network : HTTP Client` — generic HTTP(S) request libraries.
-   - `Network : Low Level` — sockets, TLS, packet crafting and sniffing.
+   - `Network : Low Level` — sockets and TLS stacks.
+   - `Network : Packets` — packet crafting, parsing and sniffing libraries.
    - `Network : WebSocket` — WebSocket protocol client and server libraries.
    - `Network : DNS` — DNS resolution toolkits.
    - `Network : SSH` — SSH clients for shell sessions and device management.
@@ -82,6 +83,8 @@ consistent across languages.
 - Anything networking that is not a generic HTTP client goes to
   `Network : Other`.
 - SSH clients go to `Network : SSH`, not to `Network : Low Level`.
+- Packet-level libraries go to `Network : Packets`; socket and TLS stacks
+  stay in `Network : Low Level`.
 - Certificate bundles go to `Network : Certificates`, even though they carry
   no client code; TLS implementations stay in `Network : Low Level`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.

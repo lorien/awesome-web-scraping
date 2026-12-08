@@ -44,15 +44,17 @@ This list contains python libraries related to web scraping and data processing
 * [aiohttp](https://github.com/KeepSafe/aiohttp) - http client/server for asyncio (PEP-3156)
 
 ### Network : Low Level
-* [dpkt](https://github.com/kbandla/dpkt) - fast, simple packet creation / parsing, with definitions for the basic TCP/IP protocols
 * [pyOpenSSL](https://github.com/pyca/pyopenssl) - A Python wrapper around the OpenSSL library
 * [tlslite-ng](https://github.com/tomato42/tlslite-ng) - TLS implementation in pure python
-* [scapy](https://github.com/secdev/scapy) - powerful Python-based interactive packet manipulation program and library
-* [impacket](https://github.com/SecureAuthCorp/impacket/) - low-level programmatic access to the packets of network protocols
 * [h2](https://github.com/python-hyper/h2) - Pure-Python HTTP/2 protocol implementation
 * [socket](https://docs.python.org/3/library/socket.html) - low-level networking interface (stdlib)
 * [PySocks](https://github.com/Anorov/PySocks) - Updated and actively maintained version of SocksiPy, with bug fixes and extra features. Acts as a drop-in replacement to the socket module.
 * [httpcore](https://github.com/encode/httpcore) - Low-level HTTP transport with sync and async connection pools, the layer HTTPX is built on.
+
+### Network : Packets
+* [dpkt](https://github.com/kbandla/dpkt) - fast, simple packet creation / parsing, with definitions for the basic TCP/IP protocols
+* [scapy](https://github.com/secdev/scapy) - powerful Python-based interactive packet manipulation program and library
+* [impacket](https://github.com/SecureAuthCorp/impacket/) - low-level programmatic access to the packets of network protocols
 
 ### Network : WebSocket
 Libraries for working with WebSocket.
