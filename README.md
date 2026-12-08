@@ -23,6 +23,7 @@ List of packages, services, and manuals related to web scraping.
 * [Awesome Web Archiving](https://github.com/iipc/awesome-web-archiving) - list of crawlers and tools for archiving web pages
 * [Awesome Data Engineering](https://github.com/igorbarinov/awesome-data-engineering) - list of data engineering tools for ingestion, storage and orchestration
 * [Awesome Playwright](https://github.com/mxschmitt/awesome-playwright) - list of tools, utilities and projects built on Playwright
+* [Awesome E-Commerce & Social APIs](https://github.com/jistudiodev/awesome-ecommerce-social-apis) - curated index of lightweight zero-proxy marketplace APIs, MCP servers, and public sample datasets
 
 ## Captcha Solving Services
 
