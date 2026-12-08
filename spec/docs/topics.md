@@ -113,6 +113,10 @@ merged and 4 rejected. `deunicode` was added outside the cutoff on review
 instruction; `feroxbuster` moved to `cli.md` as a new Content Discovery
 section, because it is a command-line application rather than a crate.
 
+Batch 8, reviewed on 2026-12-08, filled the Network subsections the list never
+had (WebSocket, DNS, SOCKS, TLS/SSL) and the Network Server Framework
+category: 9 merged and `rust_decimal` removed on review instruction.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

@@ -22,6 +22,7 @@ This list contains Rust crates related to web scraping and data processing
    * [Geolocation](#geolocation)
    * [Storage](#storage)
    * [Data Structure Validation](#data-structure-validation)
+   * [Network Server Framework](#network-server-framework)
 
 ## Network
 
@@ -41,11 +42,27 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [h2](https://github.com/hyperium/h2) - HTTP 2.0 client & server implementation for Rust.
 
+### Network : TLS/SSL
+
+* [rustls](https://github.com/rustls/rustls) - A modern TLS library in Rust.
+
+### Network : SOCKS
+
+* [tokio-socks](https://github.com/sticnarf/tokio-socks) - Asynchronous SOCKS proxy support for Rust.
+
 ### Network : Low Level
 
 * [httparse](https://github.com/seanmonstar/httparse) - A push parser for the HTTP 1.x protocol in Rust.
 * [huginn-net](https://github.com/biandratti/huginn-net) - Multi-protocol passive fingerprinting library: TCP/HTTP (p0f-style) and TLS (JA4-style).
 * [pingly](https://github.com/0x676e67/pingly) - Analysis server for TLS and HTTP/1/2/3.
+
+### Network : WebSocket
+
+* [tungstenite](https://github.com/snapview/tungstenite-rs) - Lightweight stream-based WebSocket implementation.
+
+### Network : DNS
+
+* [hickory-dns](https://github.com/hickory-dns/hickory-dns) - A Rust based DNS client, server, and resolver.
 
 ### Network : Other
 
@@ -166,6 +183,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ## Natural Language Processing
 
 * [whatlang](https://github.com/greyblake/whatlang-rs) - Natural language detection library for Rust.
+* [lingua](https://github.com/pemistahl/lingua-rs) - The most accurate natural language detection library for Rust.
 
 ## Structured Formats
 
@@ -241,6 +259,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [tokio](https://github.com/tokio-rs/tokio) - A runtime for writing reliable asynchronous applications with Rust.
 * [governor](https://github.com/boinkor-net/governor) - A rate-limiting library for Rust.
+* [rayon](https://github.com/rayon-rs/rayon) - Rayon: a data parallelism library for Rust.
 
 ## URL and Network Address
 
@@ -275,11 +294,13 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [boa](https://github.com/boa-dev/boa) - Boa is an embeddable Javascript engine written in Rust.
 * [rusty_v8](https://github.com/denoland/rusty_v8) - Rust bindings for the V8 JavaScript engine.
+* [rquickjs](https://github.com/DelSkayn/rquickjs) - High level bindings to the quickjs javascript engine.
 
 ## Geolocation
 
 * [geocoding](https://github.com/georust/geocoding) - Geocoding library for Rust.
 * [open-geocode](https://github.com/open-geocode-rs/open-geocode) - Fast, lightweight, self-hosted geocoding engine in pure Rust.
+* [rrgeo](https://github.com/gx0r/rrgeo) - A blazing fast, offline, reverse geocoder.
 
 ## Storage
 
@@ -290,3 +311,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [validator](https://github.com/Keats/validator) - Simple validation for Rust structs.
 * [garde](https://github.com/jprochazk/garde) - A powerful validation library for Rust.
+
+## Network Server Framework
+
+* [pingora](https://github.com/cloudflare/pingora) - A library for building fast, reliable and evolvable network services and proxies.
