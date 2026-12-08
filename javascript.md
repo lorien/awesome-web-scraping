@@ -21,7 +21,7 @@ This list contains JavaScript libraries related to web scraping and data process
 
 ### Network : HTTP Client
 
-*See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-impersonation).*
+See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-impersonation).
 
 * [request](https://github.com/request/request) - Simplified HTTP request client.
 * [socks5-http-client](https://github.com/mattcg/socks5-http-client) - SOCKS v5 HTTP client implementation in JavaScript for Node.js

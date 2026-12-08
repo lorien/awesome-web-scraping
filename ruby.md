@@ -20,7 +20,7 @@ This list contains ruby libraries related to web scraping and data processing
 
 ### Network : HTTP Client
 
-*See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-impersonation).*
+See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-impersonation).
 
 * [httparty](https://github.com/jnunemaker/httparty) - Makes http fun again!
 * [http](https://github.com/tarcieri/http) - A simple Ruby DSL for making HTTP requests
