@@ -9,11 +9,17 @@ This list contains Rust crates related to web scraping and data processing
    * [Content Extraction](#content-extraction)
    * [Browser Automation](#browser-automation)
    * [Text Processing](#text-processing)
+   * [Natural Language Processing](#natural-language-processing)
    * [Structured Formats](#structured-formats)
    * [Data Serialization](#data-serialization)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Proxy Server](#proxy-server)
+   * [Whois](#whois)
+   * [JavaScript Engine](#javascript-engine)
+   * [Geolocation](#geolocation)
+   * [Storage](#storage)
+   * [Data Structure Validation](#data-structure-validation)
 
 ## Network
 
@@ -28,11 +34,14 @@ This list contains Rust crates related to web scraping and data processing
 * [wreq](https://github.com/0x676e67/wreq) - An ergonomic, privacy-aware Rust HTTP Client.
 * [rquest](https://github.com/0x676e67/rquest) - Async network clients, down to the wire.
 * [reqwest-middleware](https://github.com/TrueLayer/reqwest-middleware) - Wrapper around reqwest to allow for client middleware chains.
+* [cookie_store](https://github.com/pfernie/cookie_store) - An implementation of RFC6265.
 
 ### Network : Low Level
 
 * [h2](https://github.com/hyperium/h2) - HTTP 2.0 client & server implementation for Rust.
 * [httparse](https://github.com/seanmonstar/httparse) - A push parser for the HTTP 1.x protocol in Rust.
+* [huginn-net](https://github.com/biandratti/huginn-net) - Multi-protocol passive fingerprinting library: TCP/HTTP (p0f-style) and TLS (JA4-style).
+* [pingly](https://github.com/0x676e67/pingly) - Analysis server for TLS and HTTP/1/2/3.
 
 ## Web Scraping
 
@@ -60,6 +69,7 @@ This list contains Rust crates related to web scraping and data processing
 * [dom_smoothie](https://github.com/niklak/dom_smoothie) - A Rust crate for extracting readable content from web pages.
 * [rust-html2text](https://github.com/jugglerchris/rust-html2text) - Rust library to render HTML as text.
 * [readabilityrs](https://github.com/theiskaa/readabilityrs) - Rust port of Mozilla's standalone readability library.
+* [readability](https://github.com/spider-rs/readability) - The readability library for Rust.
 
 ## Browser Automation
 
@@ -71,6 +81,10 @@ This list contains Rust crates related to web scraping and data processing
 * [thirtyfour](https://github.com/stevepryde/thirtyfour) - Selenium WebDriver client for Rust, for automated testing of websites.
 * [playwright-rust](https://github.com/padamson/playwright-rust) - Rust language bindings for Microsoft Playwright.
 
+### Browser Automation : Tools
+
+* [headless-browser](https://github.com/spider-rs/headless-browser) - Headless browser, a reliable high performance setup for cloud providers like Fargate and CloudRun.
+
 ## Text Processing
 
 ### Text Processing : Regular Expressions
@@ -80,6 +94,14 @@ This list contains Rust crates related to web scraping and data processing
 ### Text Processing : Character Encoding
 
 * [encoding_rs](https://github.com/hsivonen/encoding_rs) - A Gecko-oriented implementation of the Encoding Standard in Rust.
+
+### Text Processing : User-Agent Strings
+
+* [woothee](https://github.com/woothee/woothee-rust) - Rust user-agent strings parser.
+
+## Natural Language Processing
+
+* [whatlang](https://github.com/greyblake/whatlang-rs) - Natural language detection library for Rust.
 
 ## Structured Formats
 
@@ -118,3 +140,26 @@ This list contains Rust crates related to web scraping and data processing
 * [hudsucker](https://github.com/omjadas/hudsucker) - Intercepting HTTP/S proxy.
 * [shoes](https://github.com/cfal/shoes) - A multi-protocol proxy server written in Rust (HTTP, SOCKS5, Vmess, Vless, Shadowsocks, Trojan).
 * [vproxy](https://github.com/0x676e67/vproxy) - A high-performance HTTP/HTTPS/SOCKS5/MASQUE proxy server.
+
+## Whois
+
+* [whois-rust](https://github.com/magiclen/whois-rust) - A WHOIS client library for Rust.
+
+## JavaScript Engine
+
+* [boa](https://github.com/boa-dev/boa) - Boa is an embeddable Javascript engine written in Rust.
+* [rusty_v8](https://github.com/denoland/rusty_v8) - Rust bindings for the V8 JavaScript engine.
+
+## Geolocation
+
+* [geocoding](https://github.com/georust/geocoding) - Geocoding library for Rust.
+* [open-geocode](https://github.com/open-geocode-rs/open-geocode) - Fast, lightweight, self-hosted geocoding engine in pure Rust.
+
+## Storage
+
+* [opendal](https://github.com/apache/opendal) - Apache OpenDAL: One Layer, All Storage.
+
+## Data Structure Validation
+
+* [validator](https://github.com/Keats/validator) - Simple validation for Rust structs.
+* [garde](https://github.com/jprochazk/garde) - A powerful validation library for Rust.
