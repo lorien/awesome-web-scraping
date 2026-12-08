@@ -96,8 +96,9 @@ filters. The topic tags miss the library layer, so six keyword searches
 (`language:rust` with http client, html parser, web crawler, headless browser,
 tls fingerprint and robots.txt) were merged in, raising the pool to 798
 repositories. Batch 1 shortlisted 15 and merged 14; batch 2, reviewed on
-2026-12-08, shortlisted 15 and merged all 15. The remaining verified
-candidates are held for later batches.
+2026-12-08, shortlisted 15 and merged all 15; batch 3, reviewed on
+2026-12-08, shortlisted 15 and merged 13. The remaining verified candidates
+are held for later batches.
 
 ## Running a sweep
 
