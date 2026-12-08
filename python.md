@@ -49,8 +49,6 @@ This list contains python libraries related to web scraping and data processing
 * [tlslite-ng](https://github.com/tomato42/tlslite-ng) - TLS implementation in pure python
 * [scapy](https://github.com/secdev/scapy) - powerful Python-based interactive packet manipulation program and library
 * [impacket](https://github.com/SecureAuthCorp/impacket/) - low-level programmatic access to the packets of network protocols
-* [paramiko](https://github.com/paramiko/paramiko) - Native Python SSHv2 protocol library.
-* [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
 * [h2](https://github.com/python-hyper/h2) - Pure-Python HTTP/2 protocol implementation
 * [socket](https://docs.python.org/3/library/socket.html) - low-level networking interface (stdlib)
 * [PySocks](https://github.com/Anorov/PySocks) - Updated and actively maintained version of SocksiPy, with bug fixes and extra features. Acts as a drop-in replacement to the socket module.
@@ -69,6 +67,10 @@ Libraries for working with WebSocket.
 ### Network : DNS
 * [dnspython](https://github.com/rthalley/dnspython) - a powerful DNS toolkit for python
 * [pycares](https://github.com/saghul/pycares) -  interface to c-ares. c-ares is a C library that performs DNS requests and name resolutions asynchronously
+
+### Network : SSH
+* [paramiko](https://github.com/paramiko/paramiko) - Native Python SSHv2 protocol library.
+* [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
 
 ### Network : Certificates
 * [certifi](https://github.com/certifi/python-certifi) - Curated collection of root certificates for validating TLS connections.

@@ -14,6 +14,7 @@ subcategories.
    - `Network : Low Level` — sockets, TLS, packet crafting and sniffing.
    - `Network : WebSocket` — WebSocket protocol client and server libraries.
    - `Network : DNS` — DNS resolution toolkits.
+   - `Network : SSH` — SSH clients for shell sessions and device management.
    - `Network : Certificates` — CA bundles and trust stores used by TLS
      clients.
    - `Network : Other` — networking that is not a generic HTTP client:
@@ -80,6 +81,7 @@ consistent across languages.
   coroutine machinery goes to `Concurrency`.
 - Anything networking that is not a generic HTTP client goes to
   `Network : Other`.
+- SSH clients go to `Network : SSH`, not to `Network : Low Level`.
 - Certificate bundles go to `Network : Certificates`, even though they carry
   no client code; TLS implementations stay in `Network : Low Level`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
