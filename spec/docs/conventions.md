@@ -65,7 +65,7 @@ a small named set of websites, regardless of the implementation language.
 - `##` marks a top-level category.
 - `###` marks a subcategory within a category.
 - Subcategory headings follow the pattern `Category : Subcategory`, e.g.
-  `### Network : General` or `### Web Scraping : Frameworks`.
+  `### Network : HTTP Client` or `### Web Scraping : Frameworks`.
 - The single-colon style is the standard; the double-colon variant is not used.
 - Section headings use Title Case, e.g. `## Web Scraping` rather than `## Web scraping`.
 

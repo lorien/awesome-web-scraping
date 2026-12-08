@@ -17,12 +17,11 @@ This list contains PHP libraries related to web scraping and data processing
 
 ## Network
 
+### Network : HTTP Client
 * [Guzzle](https://github.com/guzzle/guzzle) - A comprehensive HTTP client.
 * [Buzz](https://github.com/kriswallsmith/Buzz) - Another HTTP client.
 * [Requests](https://github.com/rmccue/Requests) - A simple HTTP library.
 * [HTTPFul](https://github.com/nategood/httpful) - A chainable HTTP client.
-* [Goutte](https://github.com/fabpot/Goutte) - A simple web scraper.
-* [PHP Spider](https://github.com/mvdbos/php-spider) - A comprehensive web spider.
 
 ### Network : WebSocket
 * [Ratchet](https://github.com/cboden/Ratchet) - A web socket library.
@@ -31,6 +30,10 @@ This list contains PHP libraries related to web scraping and data processing
 
 ### Network : DNS
 * [Net_DNS2](https://github.com/mikepultz/netdns2) - Native PHP DNS Resolver and Updater
+
+### Network : Other
+* [Goutte](https://github.com/fabpot/Goutte) - A simple web scraper.
+* [PHP Spider](https://github.com/mvdbos/php-spider) - A comprehensive web spider.
 
 ## Web Scraping
 

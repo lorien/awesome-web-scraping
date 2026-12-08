@@ -17,7 +17,7 @@ This list contains Java libraries related to web scraping and data processing
 
 ## Network
 
-### Network : General
+### Network : HTTP Client
 * [Apache HttpClient](https://hc.apache.org/) - HTTP client library from the Apache HttpComponents project
 * [Apache Async HttpClient](https://hc.apache.org/) - Asynchronous HTTP client built on HttpComponents Core
 * [AsyncHttpClient](https://github.com/AsyncHttpClient/async-http-client) - Async HTTP and WebSocket client library

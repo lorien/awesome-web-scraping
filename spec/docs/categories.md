@@ -10,12 +10,14 @@ Categories are listed in pipeline reading order; indentation marks
 subcategories.
 
 1. **Network** — making requests: fetching URLs over HTTP(S).
-   - `Network : General` — HTTP clients and session APIs.
+   - `Network : HTTP Client` — generic HTTP(S) request libraries.
    - `Network : Low Level` — sockets, TLS, packet crafting and sniffing.
    - `Network : WebSocket` — WebSocket protocol client and server libraries.
    - `Network : DNS` — DNS resolution toolkits.
    - `Network : Certificates` — CA bundles and trust stores used by TLS
      clients.
+   - `Network : Other` — networking that is not a generic HTTP client:
+     transport layers, adapters, session machines, protocol-specific clients.
 2. **Web Scraping** — crawl orchestration.
    - `Web Scraping : Frameworks` — full featured crawling frameworks.
    - `Web Scraping : Tools` — management UI, schedulers, crawler utilities.
@@ -74,8 +76,10 @@ consistent across languages.
   Serialization` covers encoding your own application objects.
 - Extracting content from fetched pages belongs to `Content Extraction`,
   even when implemented with an HTML parser.
-- Asynchronous HTTP clients go to `Network : General`; event loop and
+- Asynchronous HTTP clients go to `Network : HTTP Client`; event loop and
   coroutine machinery goes to `Concurrency`.
+- Anything networking that is not a generic HTTP client goes to
+  `Network : Other`.
 - Certificate bundles go to `Network : Certificates`, even though they carry
   no client code; TLS implementations stay in `Network : Low Level`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.

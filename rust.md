@@ -23,18 +23,15 @@ This list contains Rust crates related to web scraping and data processing
 
 ## Network
 
-### Network : General
+### Network : HTTP Client
 
 * [reqwest](https://github.com/seanmonstar/reqwest) - An easy and powerful Rust HTTP Client.
-* [hyper](https://github.com/hyperium/hyper) - An HTTP library for Rust.
 * [ureq](https://github.com/algesten/ureq) - A simple, safe HTTP client.
 * [isahc](https://github.com/sagebind/isahc) - The practical HTTP client that is fun to use.
 * [attohttpc](https://github.com/sbstp/attohttpc) - Rust lightweight HTTP 1.1 client.
 * [minreq](https://github.com/neonmoe/minreq) - Simple, minimal-dependency HTTP client.
 * [wreq](https://github.com/0x676e67/wreq) - An ergonomic, privacy-aware Rust HTTP Client.
 * [rquest](https://github.com/0x676e67/rquest) - Async network clients, down to the wire.
-* [reqwest-middleware](https://github.com/TrueLayer/reqwest-middleware) - Wrapper around reqwest to allow for client middleware chains.
-* [cookie_store](https://github.com/pfernie/cookie_store) - An implementation of RFC6265.
 
 ### Network : Low Level
 
@@ -42,6 +39,12 @@ This list contains Rust crates related to web scraping and data processing
 * [httparse](https://github.com/seanmonstar/httparse) - A push parser for the HTTP 1.x protocol in Rust.
 * [huginn-net](https://github.com/biandratti/huginn-net) - Multi-protocol passive fingerprinting library: TCP/HTTP (p0f-style) and TLS (JA4-style).
 * [pingly](https://github.com/0x676e67/pingly) - Analysis server for TLS and HTTP/1/2/3.
+
+### Network : Other
+
+* [hyper](https://github.com/hyperium/hyper) - An HTTP library for Rust.
+* [reqwest-middleware](https://github.com/TrueLayer/reqwest-middleware) - Wrapper around reqwest to allow for client middleware chains.
+* [cookie_store](https://github.com/pfernie/cookie_store) - An implementation of RFC6265.
 
 ## Web Scraping
 

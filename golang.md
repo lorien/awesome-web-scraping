@@ -17,8 +17,7 @@ This list contains Golang libraries related to web scraping and data processing
 
 ## Network
 
-### Network : General
-* [net](https://golang.org/pkg/net/) - built-in package manipulating networking
+### Network : HTTP Client
 * [net/http](https://golang.org/pkg/net/http/) - build-in package capable of HTTP programming
 
 ### Network : WebSocket
@@ -27,6 +26,9 @@ This list contains Golang libraries related to web scraping and data processing
 ### Network : DNS
 * [net](https://golang.org/pkg/net/) - Built-in some DNS related functions.
 * [miekg/dns](https://github.com/miekg/dns) - A DNS library in Go.
+
+### Network : Other
+* [net](https://golang.org/pkg/net/) - built-in package manipulating networking
 
 ## Web Scraping
 

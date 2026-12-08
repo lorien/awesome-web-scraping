@@ -17,6 +17,8 @@ This list contains JavaScript libraries related to web scraping and data process
    * [Other JavaScript Lists](#other-javascript-lists)
 
 ## Network
+
+### Network : HTTP Client
 * [request](https://github.com/request/request) - Simplified HTTP request client.
 * [socks5-http-client](https://github.com/mattcg/socks5-http-client) - SOCKS v5 HTTP client implementation in JavaScript for Node.js
 * [rest](https://github.com/cujojs/rest) - RESTful HTTP client for JavaScript
