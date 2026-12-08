@@ -69,7 +69,8 @@ subcategories.
 13. **Account Management** — automated creation and operation of remote
     accounts.
 14. Standing single purpose categories: Proxy Tools, Proxy Server, Whois,
-    JavaScript Engine, Geolocation, Storage, Data Structure Validation.
+    JavaScript Engine, Geolocation, Storage, Data Structure Validation,
+    Network Server Framework.
 15. **Other Lists** — links to sibling curated lists for the same language.
 
 New categories are added by updating this document first, so the tree stays
@@ -95,6 +96,10 @@ consistent across languages.
   `Network : HTTP Client`.
 - TLS stacks, bindings and CA bundles go to `Network : TLS/SSL`.
 - SOCKS clients and socket shims go to `Network : SOCKS`.
+- Frameworks that provide the skeleton of a network server (proxy, HTTP
+  server or daemon) go to `Network Server Framework`; protocol implementations
+  stay in `Network : Low Level` and `Network : HTTP/2`, runtimes stay in
+  `Concurrency`.
 - SOAP and WSDL clients go to `Network : SOAP`, not `Network : Other`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
 - HTTP clients that emulate browser fingerprints go to

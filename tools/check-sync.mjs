@@ -93,6 +93,7 @@ const standing = [
   "Geolocation",
   "Storage",
   "Data Structure Validation",
+  "Network Server Framework",
 ]
 
 const py = analyze("python.md")
