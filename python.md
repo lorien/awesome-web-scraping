@@ -51,6 +51,7 @@ This list contains python libraries related to web scraping and data processing
 * [impacket](https://github.com/SecureAuthCorp/impacket/) - low-level programmatic access to the packets of network protocols
 * [paramiko](https://github.com/paramiko/paramiko) - Native Python SSHv2 protocol library.
 * [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
+* [h2](https://github.com/python-hyper/h2) - Pure-Python HTTP/2 protocol implementation
 
 ### Network : WebSocket
 Libraries for working with WebSocket.
@@ -71,15 +72,12 @@ Libraries for working with WebSocket.
 * [certifi](https://github.com/certifi/python-certifi) - Curated collection of root certificates for validating TLS connections.
 
 ### Network : Other
-* [RoboBrowser](https://github.com/jmcarp/robobrowser) - A simple, Pythonic library for browsing the web without a standalone web browser.
 * [MechanicalSoup](https://github.com/hickford/MechanicalSoup) - A Python library for automating interaction with websites.
 * [mechanize](https://github.com/python-mechanize/mechanize) - Stateful programmatic web browsing.
 * [socket](https://docs.python.org/3/library/socket.html) - low-level networking interface (stdlib)
-* [hyper](https://github.com/Lukasa/hyper) - HTTP/2 Client for Python
 * [PySocks](https://github.com/Anorov/PySocks) - Updated and actively maintained version of SocksiPy, with bug fixes and extra features. Acts as a drop-in replacement to the socket module.
 * [httpcore](https://github.com/encode/httpcore) - Low-level HTTP transport with sync and async connection pools, the layer HTTPX is built on.
 * [python-zeep](https://github.com/mvantellingen/python-zeep) - SOAP client that builds Python bindings from a WSDL definition.
-* [requests-futures](https://github.com/ross/requests-futures) - Threaded adapter that runs request sets through a thread pool and returns futures.
 
 ## Web Scraping
 
@@ -468,6 +466,7 @@ event loops.*
 * [asyncer](https://github.com/fastapi/asyncer) - Async helpers on top of anyio: asyncify, soonify and task groups.
 * [aiomisc](https://github.com/aiokitchen/aiomisc) - Utilities for asyncio: worker pools, timeouts, signals and services.
 * [aiofiles](https://github.com/Tinche/aiofiles) - File I/O with asyncio, moving blocking reads and writes off the event loop.
+* [requests-futures](https://github.com/ross/requests-futures) - Threaded adapter that runs request sets through a thread pool and returns futures.
 
 ## URL and Network Address
 
