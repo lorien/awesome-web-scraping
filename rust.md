@@ -5,6 +5,7 @@ This list contains Rust crates related to web scraping and data processing
 * [Rust Web Scraping](#rust-web-scraping)
    * [Network](#network)
    * [Web Scraping](#web-scraping)
+   * [Anti-Detection](#anti-detection)
    * [HTML/XML Parsing](#htmlxml-parsing)
    * [Content Extraction](#content-extraction)
    * [Browser Automation](#browser-automation)
@@ -30,8 +31,7 @@ This list contains Rust crates related to web scraping and data processing
 * [isahc](https://github.com/sagebind/isahc) - The practical HTTP client that is fun to use.
 * [attohttpc](https://github.com/sbstp/attohttpc) - Rust lightweight HTTP 1.1 client.
 * [minreq](https://github.com/neonmoe/minreq) - Simple, minimal-dependency HTTP client.
-* [wreq](https://github.com/0x676e67/wreq) - An ergonomic, privacy-aware Rust HTTP Client.
-* [rquest](https://github.com/0x676e67/rquest) - Async network clients, down to the wire.
+* [netty](https://github.com/0x676e67/netty) - Async network clients, down to the wire.
 
 ### Network : HTTP/2
 
@@ -56,6 +56,11 @@ This list contains Rust crates related to web scraping and data processing
 * [spider](https://github.com/spider-rs/spider) - Web crawler and scraper in Rust.
 * [crabler](https://github.com/Gonzih/crabler) - Web Crawler for Crabs.
 * [crawler-rs](https://github.com/raydroplet/crawler-rs) - Asynchronous web crawler built in Rust, featuring dynamic graph visualization.
+
+## Anti-Detection
+
+### Anti-Detection : HTTP Client with Impersonation
+* [wreq](https://github.com/0x676e67/wreq) - An ergonomic, privacy-aware Rust HTTP Client.
 
 ## HTML/XML Parsing
 

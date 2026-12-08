@@ -5,6 +5,7 @@ This list contains JavaScript libraries related to web scraping and data process
 * [JavaScript Web Scraping](#javascript-web-scraping)
    * [Network](#network)
    * [Web Scraping](#web-scraping)
+   * [Anti-Detection](#anti-detection)
    * [HTML/XML Parsing](#htmlxml-parsing)
    * [Content Extraction](#content-extraction)
    * [Browser Automation](#browser-automation)
@@ -30,8 +31,6 @@ This list contains JavaScript libraries related to web scraping and data process
 * [superagent](https://github.com/visionmedia/superagent) - Ajax for Node.js and browsers (JS HTTP client)
 * [urllib](https://github.com/node-modules/urllib) - Request HTTP(s) URLs in a complex world
 * [needle](https://github.com/tomas/needle) - Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate & multipart support
-* [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
-* [browsersmith](https://github.com/jverneuer/browsersmith) - Browser-identical HTTP client for Node.js: byte-accurate TLS (JA3/JA4), HTTP/2 and header-order fingerprints of Chrome, Firefox and Safari, with SOCKS5 proxy and cookie support
 
 ### Network : WebSocket
 * [websocket.io](https://github.com/LearnBoost/websocket.io) - WebSocket.IO is an abstraction of the websocket server previously used by Socket.IO. It has the broadest support for websocket protocol/specifications and an API that allows for interoperability with higher-level frameworks such as Engine, Socket.IO's realtime core.
@@ -51,6 +50,12 @@ This list contains JavaScript libraries related to web scraping and data process
 * [Ayakashi](https://github.com/ayakashi-io/ayakashi) - The next generation web scraping framework. Features all the necessary tools to create reliable and maintainable scraping and automation systems.
 * [pjscrape](https://github.com/nrabinowitz/pjscrape) - A web-scraping framework written in Javascript, using PhantomJS and jQuery
 * [spider-nodejs](https://github.com/spider-rs/spider-nodejs) - Node.js bindings to the Rust spider crawler for crawling sites and collecting pages concurrently
+
+## Anti-Detection
+
+### Anti-Detection : HTTP Client with Impersonation
+* [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
+* [browsersmith](https://github.com/jverneuer/browsersmith) - Browser-identical HTTP client for Node.js: byte-accurate TLS (JA3/JA4), HTTP/2 and header-order fingerprints of Chrome, Firefox and Safari, with SOCKS5 proxy and cookie support
 
 ## HTML/XML Parsing
 

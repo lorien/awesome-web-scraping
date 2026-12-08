@@ -33,8 +33,10 @@ subcategories.
      WAF challenges such as Cloudflare's.
    - `Anti-Detection : Stealth Browsers` — browser builds and drivers patched
      to look like ordinary visitors.
-   - `Anti-Detection : Fingerprint Impersonation` — clients and generators that
-     imitate TLS, HTTP/2, header and in-page fingerprints.
+   - `Anti-Detection : HTTP Client with Impersonation` — HTTP clients that
+     emulate or replay browser TLS, HTTP/2 and header fingerprints.
+   - `Anti-Detection : Fingerprint Impersonation` — generators of browser
+     headers and fingerprints, not request clients.
 4. **HTML/XML Parsing** — parsing and querying markup documents.
    - `HTML/XML Parsing : General`
    - `HTML/XML Parsing : Sanitizing`
@@ -93,6 +95,9 @@ consistent across languages.
 - TLS stacks, bindings and CA bundles go to `Network : TLS/SSL`.
 - SOCKS clients and socket shims go to `Network : SOCKS`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
+- HTTP clients that emulate browser fingerprints go to
+  `Anti-Detection : HTTP Client with Impersonation`; header and fingerprint
+  generators stay in `Fingerprint Impersonation`.
 - Every project appears exactly once: if two categories fit, pick the one
   matching the dominant use case and mention the secondary role in the
   entry description.

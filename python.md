@@ -34,8 +34,6 @@ This list contains python libraries related to web scraping and data processing
 * [urllib3](https://github.com/shazow/urllib3) - Python HTTP library with thread-safe connection pooling, file post support, sanity friendly, and more.
 * [httplib2](https://github.com/httplib2/httplib2) - Small, fast HTTP client library. Features persistent connections, cache, and Google App Engine support.
 * [Unirest for Python](https://github.com/Mashape/unirest-python) - Unirest is a set of lightweight HTTP libraries available in multiple languages
-* [curl cffi](https://github.com/lexiforest/curl_cffi) - curl-impersonate fork via cffi
-* [gakido](https://github.com/HappyHackingSpace/gakido) - The hungry ghost, HTTP client focused on browser impersonation; reproduces real browser TLS (JA3/JA4) and HTTP/2 fingerprints via an optional Go + uTLS backend. 96 browser profiles, sync and async.
 * [httpx](https://github.com/encode/httpx) - HTTPX is a fully featured HTTP client library for Python 3. It includes an integrated command line client, has support for both HTTP/1.1 and HTTP/2, and provides both sync and async APIs.
 * [httpx2](https://github.com/pydantic/httpx2) - Fork of HTTPX; the same client, maintained by Pydantic.
 * [niquests](https://github.com/jawah/niquests) - Requests-compatible HTTP client with HTTP/2, HTTP/3 and async support.
@@ -145,12 +143,16 @@ Libraries for working with WebSocket.
 * [zendriver](https://github.com/cdpdriver/zendriver) - Undetectable async browser automation over CDP, a fork of nodriver.
 * [CloakBrowser-Manager](https://github.com/CloakHQ/CloakBrowser-Manager) - Web-based browser profile manager for CloakBrowser, with isolated profiles and unique fingerprints.
 
-### Anti-Detection : Fingerprint Impersonation
-* [browserforge](https://github.com/daijro/browserforge) - Generates browser headers and fingerprints that match real browsers.
+### Anti-Detection : HTTP Client with Impersonation
+* [curl cffi](https://github.com/lexiforest/curl_cffi) - curl-impersonate fork via cffi
+* [gakido](https://github.com/HappyHackingSpace/gakido) - The hungry ghost, HTTP client focused on browser impersonation; reproduces real browser TLS (JA3/JA4) and HTTP/2 fingerprints via an optional Go + uTLS backend. 96 browser profiles, sync and async.
 * [primp](https://github.com/deedy5/primp) - Rust-backed HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
 * [tls-client](https://github.com/FlorianREGAZ/Python-Tls-Client) - Python bindings to a TLS client that mimics browser fingerprints.
 * [wreq-python](https://github.com/0x676e67/wreq-python) - HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
 * [Stealth-Requests](https://github.com/jpjacobpadilla/Stealth-Requests) - Undetected web-scraping library with seamless HTML parsing.
+
+### Anti-Detection : Fingerprint Impersonation
+* [browserforge](https://github.com/daijro/browserforge) - Generates browser headers and fingerprints that match real browsers.
 
 ## HTML/XML Parsing
 

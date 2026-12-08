@@ -5,6 +5,7 @@ This list contains ruby libraries related to web scraping and data processing
 * [Ruby Web Scraping](#ruby-web-scraping)
    * [Network](#network)
    * [Web Scraping](#web-scraping)
+   * [Anti-Detection](#anti-detection)
    * [HTML/XML Parsing](#htmlxml-parsing)
    * [Content Extraction](#content-extraction)
    * [Browser Automation](#browser-automation)
@@ -31,7 +32,6 @@ This list contains ruby libraries related to web scraping and data processing
 * [RESTClient](https://github.com/rest-client/rest-client) - Simple HTTP and REST client for Ruby, inspired by microframework syntax for specifying actions.
 * [Sawyer](https://github.com/lostisland/sawyer) - Secret user agent of HTTP, built on top of Faraday.
 * [Typhoeus](https://github.com/typhoeus/typhoeus) - Typhoeus wraps libcurl in order to make fast and reliable requests.
-* [wreq](https://github.com/SearchApi/wreq-ruby) - An HTTP client with real browser TLS/HTTP2 fingerprinting, emulating Chrome, Firefox, Safari, Edge, and Opera signatures via BoringSSL.
 
 ### Network : HTTP/2
 * [Http-2](https://github.com/igrigorik/http-2) - Pure Ruby implementation of HTTP/2 protocol
@@ -61,6 +61,11 @@ This list contains ruby libraries related to web scraping and data processing
 * [Anemone](https://github.com/chriskite/anemone) - web spider framework that can spider a domain and collect useful information about the pages it visits
 * [Spidr](https://github.com/postmodern/spidr) - versatile Ruby web spidering library that can spider a site, multiple domains, certain links or infinitely. Spidr is designed to be fast and easy to use.
 * [arachnid2](https://github.com/samnissen/arachnid2) - A simple, fast, framework-less crawler with sensible defaults and lots of options. Crawls the page and runs your code directly against either Typhoeus responses or a Watir browser.
+
+## Anti-Detection
+
+### Anti-Detection : HTTP Client with Impersonation
+* [wreq](https://github.com/SearchApi/wreq-ruby) - An HTTP client with real browser TLS/HTTP2 fingerprinting, emulating Chrome, Firefox, Safari, Edge, and Opera signatures via BoringSSL.
 
 ## HTML/XML Parsing
 
