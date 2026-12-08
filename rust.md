@@ -33,9 +33,12 @@ This list contains Rust crates related to web scraping and data processing
 * [wreq](https://github.com/0x676e67/wreq) - An ergonomic, privacy-aware Rust HTTP Client.
 * [rquest](https://github.com/0x676e67/rquest) - Async network clients, down to the wire.
 
-### Network : Low Level
+### Network : HTTP/2
 
 * [h2](https://github.com/hyperium/h2) - HTTP 2.0 client & server implementation for Rust.
+
+### Network : Low Level
+
 * [httparse](https://github.com/seanmonstar/httparse) - A push parser for the HTTP 1.x protocol in Rust.
 * [huginn-net](https://github.com/biandratti/huginn-net) - Multi-protocol passive fingerprinting library: TCP/HTTP (p0f-style) and TLS (JA4-style).
 * [pingly](https://github.com/0x676e67/pingly) - Analysis server for TLS and HTTP/1/2/3.
