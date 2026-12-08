@@ -19,8 +19,6 @@ subcategories.
    - `Network : WebSocket` — WebSocket protocol client and server libraries.
    - `Network : DNS` — DNS resolution toolkits.
    - `Network : SSH` — SSH clients for shell sessions and device management.
-   - `Network : Certificates` — CA bundles and trust stores used by TLS
-     clients.
    - `Network : Other` — networking that is not a generic HTTP client:
      transport layers, adapters, session machines, protocol-specific clients.
 2. **Web Scraping** — crawl orchestration.
@@ -90,11 +88,8 @@ consistent across languages.
   `Network : Low Level`.
 - HTTP/2 implementations go to `Network : HTTP/2`; generic clients stay in
   `Network : HTTP Client`.
-- TLS stacks and bindings go to `Network : TLS/SSL`; CA bundles stay in
-  `Network : Certificates`.
+- TLS stacks, bindings and CA bundles go to `Network : TLS/SSL`.
 - SOCKS clients and socket shims go to `Network : SOCKS`.
-- Certificate bundles go to `Network : Certificates`, even though they carry
-  no client code.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
 - Every project appears exactly once: if two categories fit, pick the one
   matching the dominant use case and mention the secondary role in the

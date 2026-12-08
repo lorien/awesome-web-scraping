@@ -49,6 +49,7 @@ This list contains python libraries related to web scraping and data processing
 ### Network : TLS/SSL
 * [pyOpenSSL](https://github.com/pyca/pyopenssl) - A Python wrapper around the OpenSSL library
 * [tlslite-ng](https://github.com/tomato42/tlslite-ng) - TLS implementation in pure python
+* [certifi](https://github.com/certifi/python-certifi) - Curated collection of root certificates for validating TLS connections.
 
 ### Network : SOCKS
 * [PySocks](https://github.com/Anorov/PySocks) - Updated and actively maintained version of SocksiPy, with bug fixes and extra features. Acts as a drop-in replacement to the socket module.
@@ -75,9 +76,6 @@ Libraries for working with WebSocket.
 ### Network : SSH
 * [paramiko](https://github.com/paramiko/paramiko) - Native Python SSHv2 protocol library.
 * [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
-
-### Network : Certificates
-* [certifi](https://github.com/certifi/python-certifi) - Curated collection of root certificates for validating TLS connections.
 
 ### Network : Other
 * [MechanicalSoup](https://github.com/hickford/MechanicalSoup) - A Python library for automating interaction with websites.
