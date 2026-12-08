@@ -51,7 +51,6 @@ This list contains python libraries related to web scraping and data processing
 * [niquests](https://github.com/jawah/niquests) - Requests-compatible HTTP client with HTTP/2, HTTP/3 and async support.
 * [treq](https://github.com/dreid/treq) - requests like API (twisted based)
 * [aiohttp](https://github.com/KeepSafe/aiohttp) - http client/server for asyncio (PEP-3156)
-* [aiofiles](https://github.com/Tinche/aiofiles) - File I/O with asyncio, moving blocking reads and writes off the event loop.
 
 ### Network : Low Level
 * [dpkt](https://github.com/kbandla/dpkt) - fast, simple packet creation / parsing, with definitions for the basic TCP/IP protocols
@@ -61,24 +60,24 @@ This list contains python libraries related to web scraping and data processing
 * [impacket](https://github.com/SecureAuthCorp/impacket/) - low-level programmatic access to the packets of network protocols
 * [paramiko](https://github.com/paramiko/paramiko) - Native Python SSHv2 protocol library.
 * [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
-* [certifi](https://github.com/certifi/python-certifi) - Curated collection of root certificates for validating TLS connections.
 
 ### Network : WebSocket
 Libraries for working with WebSocket.
 
-* [Crossbar](https://github.com/crossbario/crossbar/) - Open-source Unified Application Router (Websocket & WAMP for Python on Autobahn).
 * [WebSocket-for-Python](https://github.com/Lawouach/WebSocket-for-Python) - WebSocket client and server library for Python 2 and 3 as well as PyPy.
 * [websockets](https://github.com/python-websockets/websockets) - A library for building WebSocket servers and clients with a focus on correctness and simplicity.
 * [autobahn-python](https://github.com/crossbario/autobahn-python) - WebSocket & WAMP for Python on Twisted and asyncio
 * [websocket-client](https://github.com/websocket-client/websocket-client) - Low-level WebSocket client library with sync and async APIs.
 * [python-socketio](https://github.com/miguelgrinberg/python-socketio) - Socket.IO client and server with sync and asyncio backends.
 * [httpx-ws](https://github.com/frankie567/httpx-ws) - WebSocket support for HTTPX, adding ws:// and wss:// connections to its client.
-* [websockify](https://github.com/novnc/websockify) - WebSocket-to-TCP bridge and proxy.
 
 ### Network : DNS
 * [dnspython](https://github.com/rthalley/dnspython) - a powerful DNS toolkit for python
 * [dnsyo](https://github.com/samarudge/dnsyo) - Check your DNS against over 1500 global DNS servers.
 * [pycares](https://github.com/saghul/pycares) -  interface to c-ares. c-ares is a C library that performs DNS requests and name resolutions asynchronously
+
+### Network : Certificates
+* [certifi](https://github.com/certifi/python-certifi) - Curated collection of root certificates for validating TLS connections.
 
 ## Web Scraping
 
@@ -466,6 +465,7 @@ event loops.*
 * [trio](https://github.com/python-trio/trio) - A friendly library for async concurrency and I/O.
 * [asyncer](https://github.com/fastapi/asyncer) - Async helpers on top of anyio: asyncify, soonify and task groups.
 * [aiomisc](https://github.com/aiokitchen/aiomisc) - Utilities for asyncio: worker pools, timeouts, signals and services.
+* [aiofiles](https://github.com/Tinche/aiofiles) - File I/O with asyncio, moving blocking reads and writes off the event loop.
 
 ## URL and Network Address
 
@@ -508,6 +508,7 @@ event loops.*
 * [ssh-mitm](https://github.com/ssh-mitm/ssh-mitm) - SSH man-in-the-middle server for auditing SSH clients.
 * [XX-Net](https://github.com/XX-net/XX-Net) - A proxy tool to bypass GFW.
 * [TREVORproxy](https://github.com/blacklanternsecurity/TREVORproxy) - SOCKS proxy that randomises the source IP address.
+* [websockify](https://github.com/novnc/websockify) - WebSocket-to-TCP bridge and proxy.
 
 ## Whois
 * [python-whois](https://github.com/joepie91/python-whois) - A python module for retrieving and parsing WHOIS data

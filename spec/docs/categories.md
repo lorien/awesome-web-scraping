@@ -14,6 +14,8 @@ subcategories.
    - `Network : Low Level` — sockets, TLS, packet crafting and sniffing.
    - `Network : WebSocket` — WebSocket protocol client and server libraries.
    - `Network : DNS` — DNS resolution toolkits.
+   - `Network : Certificates` — CA bundles and trust stores used by TLS
+     clients.
 2. **Web Scraping** — crawl orchestration.
    - `Web Scraping : Frameworks` — full featured crawling frameworks.
    - `Web Scraping : Tools` — management UI, schedulers, crawler utilities.
@@ -74,6 +76,8 @@ consistent across languages.
   even when implemented with an HTML parser.
 - Asynchronous HTTP clients go to `Network : General`; event loop and
   coroutine machinery goes to `Concurrency`.
+- Certificate bundles go to `Network : Certificates`, even though they carry
+  no client code; TLS implementations stay in `Network : Low Level`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
 - Every project appears exactly once: if two categories fit, pick the one
   matching the dominant use case and mention the secondary role in the
