@@ -37,6 +37,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [minreq](https://github.com/neonmoe/minreq) - Simple, minimal-dependency HTTP client.
 * [netty](https://github.com/0x676e67/netty) - Async network clients, down to the wire.
 * [leyline-http](https://github.com/manaforged/leyline-http) - Leyline is a fast async HTTP/1.1, HTTP/2, and HTTP/3 client for Rust.
+* [curl](https://github.com/alexcrichton/curl-rust) - Rust bindings to libcurl.
 
 ### Network : HTTP/2
 
@@ -172,6 +173,14 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [encoding_rs](https://github.com/hsivonen/encoding_rs) - A Gecko-oriented implementation of the Encoding Standard in Rust.
 
+### Text Processing : Phone Number
+
+* [phonenumber](https://github.com/whisperfish/rust-phonenumber) - Library for parsing, formatting and validating international phone numbers.
+
+### Text Processing : Human Names
+
+* [human-name](https://github.com/djudd/human-name) - A Rust library for parsing and comparing human names.
+
 ### Text Processing : User-Agent Strings
 
 * [woothee](https://github.com/woothee/woothee-rust) - Rust user-agent strings parser.
@@ -190,6 +199,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : General
 
 * [warc](https://github.com/jedireza/warc) - A Rust library for reading and writing WARC files.
+
+### Structured Formats : Document Conversion
+
+* [html2md](https://gitlab.com/Kanedias/html2md) - Convert HTML to Markdown.
 
 ### Structured Formats : Tabular Data
 
@@ -243,9 +256,22 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [sqlparser](https://github.com/apache/datafusion-sqlparser-rs) - Extensible SQL Lexer and Parser for Rust.
 
+### Structured Formats : Protobuf
+
+* [prost](https://github.com/tokio-rs/prost) - Protocol Buffers implementation for the Rust language.
+
+### Structured Formats : Microformats
+
+* [microformats](https://gitlab.com/labecasse/microformats-parser) - Microformats2 parser.
+
 ### Structured Formats : File Type Detection
 
 * [infer](https://github.com/bojand/infer) - Small crate to infer file and MIME type by checking the magic number.
+
+### Structured Formats : Executable File
+
+* [object](https://github.com/gimli-rs/object) - A unified interface for reading and writing object files.
+* [goblin](https://github.com/m4b/goblin) - An impish, cross-platform binary parsing crate.
 
 ### Structured Formats : Email
 
@@ -254,6 +280,8 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ## Data Serialization
 
 * [serde_json](https://github.com/serde-rs/json) - Strongly typed JSON library for Rust.
+* [postcard](https://github.com/jamesmunns/postcard) - A no_std + serde compatible message library for Rust.
+* [rmp-serde](https://github.com/3Hren/msgpack-rust) - MessagePack implementation for Rust.
 
 ## Concurrency
 
@@ -311,7 +339,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [validator](https://github.com/Keats/validator) - Simple validation for Rust structs.
 * [garde](https://github.com/jprochazk/garde) - A powerful validation library for Rust.
+* [serde_valid](https://github.com/ya7010/serde_valid) - JSON Schema based validation tool using serde.
 
 ## Network Server Framework
 
 * [pingora](https://github.com/cloudflare/pingora) - A library for building fast, reliable and evolvable network services and proxies.
+* [tower](https://github.com/tower-rs/tower) - async fn(Request) -> Result<Response, Error>.

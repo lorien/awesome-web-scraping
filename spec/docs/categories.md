@@ -57,8 +57,9 @@ subcategories.
    detection; usually flat.
 9. **Structured Formats** — parsers and writers for external documents and
    niche file formats: Document Conversion, Tabular Data, Office, PDF,
-   Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Microformats,
-   Executable File, File Type Detection, Bookmarks File, Email, and more.
+   Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Protobuf,
+   Microformats, Executable File, File Type Detection, Bookmarks File, Email,
+   and more.
 10. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, msgpack, schema-validation libraries, extended pickling.
 11. **Concurrency** — event loops, greenlets, thread and process pools.

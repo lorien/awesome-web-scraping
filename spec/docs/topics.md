@@ -117,6 +117,12 @@ Batch 8, reviewed on 2026-12-08, filled the Network subsections the list never
 had (WebSocket, DNS, SOCKS, TLS/SSL) and the Network Server Framework
 category: 9 merged and `rust_decimal` removed on review instruction.
 
+Batch 9, reviewed on 2026-12-08, filled Data Serialization, Protobuf,
+Executable File, Document Conversion, Microformats, Phone Number and Human
+Names: 12 merged and 3 rejected. `human-name` was added outside the cutoff on
+review instruction, and Protobuf was added to the canon's Structured Formats
+list, where ruby.md already used it.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
