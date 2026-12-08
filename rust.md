@@ -80,6 +80,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [siteone-crawler](https://github.com/janreges/siteone-crawler) - SiteOne Crawler is a cross-platform website crawler and analyzer for SEO, security, accessibility and performance.
 * [dom_smoothie](https://github.com/niklak/dom_smoothie) - A Rust crate for extracting readable content from web pages.
+* [CETD content extration](https://github.com/oiwn/dom-content-extraction) - DOM Based Content Extraction via Text Density.
 * [rust-html2text](https://github.com/jugglerchris/rust-html2text) - Rust library to render HTML as text.
 * [readabilityrs](https://github.com/theiskaa/readabilityrs) - Rust port of Mozilla's standalone readability library.
 * [readability](https://github.com/spider-rs/readability) - The readability library for Rust.
