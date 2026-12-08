@@ -103,6 +103,11 @@ the leftover pool and merged all 15. Nothing from the sweep is left queued:
 the 278 repositories that passed the automated filters but were never
 shortlisted are proxy servers, VPN tools, miners and desktop apps.
 
+Batch 6, reviewed on 2026-12-08, came from targeted searches instead, filling
+the empty Structured Formats subsections and the Proxy Tools category: 12
+merged and 1 rejected. `strsim` and `warc` were added on review instruction
+even though their last commits fall outside the one-year cutoff.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

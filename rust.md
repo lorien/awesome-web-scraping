@@ -15,6 +15,7 @@ This list contains Rust crates related to web scraping and data processing
    * [Data Serialization](#data-serialization)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
+   * [Proxy Tools](#proxy-tools)
    * [Proxy Server](#proxy-server)
    * [Whois](#whois)
    * [JavaScript Engine](#javascript-engine)
@@ -122,6 +123,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [regex](https://github.com/rust-lang/regex) - An implementation of regular expressions for Rust, with linear time matching.
 
+### Text Processing : Text Similarity
+
+* [strsim](https://github.com/rapidfuzz/strsim-rs) - Rust implementations of string similarity metrics.
+
 ### Text Processing : Character Encoding
 
 * [encoding_rs](https://github.com/hsivonen/encoding_rs) - A Gecko-oriented implementation of the Encoding Standard in Rust.
@@ -136,6 +141,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ## Structured Formats
 
+### Structured Formats : General
+
+* [warc](https://github.com/jedireza/warc) - A Rust library for reading and writing WARC files.
+
 ### Structured Formats : Tabular Data
 
 * [csv](https://github.com/BurntSushi/rust-csv) - A CSV parser for Rust, with Serde support.
@@ -149,13 +158,42 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [pdf_oxide](https://github.com/yfedoseev/pdf_oxide) - The fastest PDF library for Python and Rust. Text extraction.
 * [pdf-inspector](https://github.com/firecrawl/pdf-inspector) - Fast Rust library for PDF inspection, classification, and text extraction.
 
-### Structured Formats : ATOM/RSS
+### Structured Formats : Markdown
 
-* [feed-rs](https://github.com/feed-rs/feed-rs) - A simple feed parser (RSS, Atom, JSON Feed).
+* [comrak](https://github.com/kivikakk/comrak) - CommonMark + GFM compatible Markdown parser and renderer.
+
+### Structured Formats : YAML
+
+* [yaml-rust2](https://github.com/Ethiraric/yaml-rust2) - A pure Rust YAML implementation.
+
+### Structured Formats : TOML
+
+* [toml](https://github.com/toml-rs/toml) - Rust TOML parser.
 
 ### Structured Formats : JSON
 
 * [jsonpath-rust](https://github.com/besok/jsonpath-rust) - Support for json-path in Rust.
+
+### Structured Formats : CSS
+
+* [cssparser](https://github.com/servo/rust-cssparser) - Rust implementation of CSS Syntax Level 3.
+
+### Structured Formats : ATOM/RSS
+
+* [feed-rs](https://github.com/feed-rs/feed-rs) - A simple feed parser (RSS, Atom, JSON Feed).
+* [rss](https://github.com/rust-syndication/rss) - Library for serializing the RSS web content syndication format.
+
+### Structured Formats : SQL
+
+* [sqlparser](https://github.com/apache/datafusion-sqlparser-rs) - Extensible SQL Lexer and Parser for Rust.
+
+### Structured Formats : File Type Detection
+
+* [infer](https://github.com/bojand/infer) - Small crate to infer file and MIME type by checking the magic number.
+
+### Structured Formats : Email
+
+* [mailparse](https://github.com/staktrace/mailparse) - Rust library to parse mail files.
 
 ## Data Serialization
 
@@ -171,6 +209,14 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### URL and Network Address : URL
 
 * [url](https://github.com/servo/rust-url) - URL parser for Rust.
+
+### URL and Network Address : Network Address
+
+* [ipnet](https://github.com/krisprice/ipnet) - IpNet, Ipv4Net, and Ipv6Net types and methods for Rust.
+
+## Proxy Tools
+
+* [proxy-scraper-checker](https://github.com/monosans/proxy-scraper-checker) - Fast proxy scraper and checker written in Rust. Collects HTTP, SOCKS4 and SOCKS5 proxies and verifies them.
 
 ## Proxy Server
 
