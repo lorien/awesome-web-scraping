@@ -19,6 +19,7 @@ subcategories.
    - `Network : WebSocket` — WebSocket protocol client and server libraries.
    - `Network : DNS` — DNS resolution toolkits.
    - `Network : SSH` — SSH clients for shell sessions and device management.
+   - `Network : SOAP` — SOAP and WSDL clients.
    - `Network : Other` — networking that is not a generic HTTP client:
      transport layers, adapters, protocol-specific clients.
 2. **Web Scraping** — crawl orchestration.
@@ -94,6 +95,7 @@ consistent across languages.
   `Network : HTTP Client`.
 - TLS stacks, bindings and CA bundles go to `Network : TLS/SSL`.
 - SOCKS clients and socket shims go to `Network : SOCKS`.
+- SOAP and WSDL clients go to `Network : SOAP`, not `Network : Other`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
 - HTTP clients that emulate browser fingerprints go to
   `Anti-Detection : HTTP Client with Impersonation`; header and fingerprint

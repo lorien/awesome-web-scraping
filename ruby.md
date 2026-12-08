@@ -51,8 +51,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [em-resolve-replace](https://github.com/mperham/em-resolv-replace) - EventMachine-aware pure Ruby DNS resolution
 * [Celluloid::DNS](https://github.com/celluloid/celluloid-dns) - a high-performance DNS client resolver and server which can be easily integrated into other projects or used as a stand-alone daemon. It was forked from RubyDNS which is now implemented in terms of this library.
 
-### Network : Other
+### Network : SOAP
 * [Savon](https://github.com/savonrb/savon) - Savon is a SOAP client for the Ruby programming language.
+
+### Network : Other
 * [Spyke](https://github.com/balvig/spyke) - Interact with REST services in an ActiveRecord-like manner.
 * [Mechanize](https://github.com/sparklemotion/mechanize) - Mechanize is a ruby library that makes automated web interaction easy.
 

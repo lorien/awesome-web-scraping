@@ -80,7 +80,7 @@ Libraries for working with WebSocket.
 * [paramiko](https://github.com/paramiko/paramiko) - Native Python SSHv2 protocol library.
 * [netmiko](https://github.com/ktbyers/netmiko) - Simplifies Paramiko SSH connections to network devices across vendors.
 
-### Network : Other
+### Network : SOAP
 * [python-zeep](https://github.com/mvantellingen/python-zeep) - SOAP client that builds Python bindings from a WSDL definition.
 
 ## Web Scraping
