@@ -4,6 +4,7 @@ List of packages, services, and manuals related to web scraping.
 
 ## Topics
 
+* [OLEG x402 Web & SEO Audit APIs](https://x402.fored.id/) - Pay-per-call (Base USDC / x402 v2) & MCP endpoints for robots.txt/sitemap crawling, llms.txt & AI-readiness, HTTP redirect chains, ETag/caching, and SEO metadata extraction.
 * [Python](https://github.com/lorien/awesome-web-scraping/blob/master/python.md) - Python packages
 * [PHP](https://github.com/lorien/awesome-web-scraping/blob/master/php.md) - PHP packages
 * [Ruby](https://github.com/lorien/awesome-web-scraping/blob/master/ruby.md) - Ruby packages
