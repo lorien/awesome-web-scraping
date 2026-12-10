@@ -127,6 +127,12 @@ Batch 10, reviewed on 2026-12-08, merged 10 and rejected 8. The rejects leave
 six canon subsections without a maintained Rust project: Captcha Solving,
 Challenge Solving, Path Discovery, Slugify, robots.txt and Bookmarks File.
 
+Batch 11, reviewed on 2026-12-08, came from the two topics the first sweep
+skipped (web-crawler, headless-browser) and deeper result pages: 11 merged and
+4 rejected. `crawlberg` and `stygian` were admitted on review instruction
+despite their MCP crates, `simdxml` was rejected on instruction, and `netweir`
+moved to `python.md` because the product is a PyPI package.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

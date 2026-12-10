@@ -103,6 +103,7 @@ Libraries for working with WebSocket.
 * [grab](https://github.com/lorien/grab) - Web scraping framework with a network layer, lxml parsing and an async API.
 * [OpenWPM](https://github.com/openwpm/OpenWPM) - Browser-based crawler for web privacy measurement, driven by a command-line tool.
 * [icrawler](https://github.com/hellock/icrawler) - Multithreaded image crawler framework with built-in search-engine crawlers.
+* [netweir](https://github.com/netweir/netweir) - Scrapy-style crawler with a Rust core, browser-grade TLS and HTTP/2 impersonation, and a real Chrome fallback.
 
 ### Web Scraping : Tools
 * [portia](https://github.com/scrapinghub/portia) - Visual scraping for Scrapy.

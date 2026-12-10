@@ -82,12 +82,19 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [spider](https://github.com/spider-rs/spider) - Web crawler and scraper in Rust.
 * [crabler](https://github.com/Gonzih/crabler) - Web Crawler for Crabs.
 * [crawler-rs](https://github.com/raydroplet/crawler-rs) - Asynchronous web crawler built in Rust, featuring dynamic graph visualization.
+* [spire](https://github.com/spire-rs/spire) - The flexible crawler and scraper framework for Rust: route pages to typed handlers.
+* [crawlberg](https://github.com/xberg-io/crawlberg) - Turn any website into clean, structured data: Markdown, metadata and links.
+* [stygian](https://github.com/greysquirr3l/stygian) - Graph-based web scraping engine with an anti-detection browser.
 
 ### Web Scraping : Tools
 
 * [spyweb](https://github.com/spyweb-app/spyweb) - Tiny web monitoring, scraping and browser automation engine with Lua scripting.
 
 ## Anti-Detection
+
+### Anti-Detection : Challenge Solving
+
+* [cloudflare-solver](https://github.com/B00H0O/cloudflare-solver) - Solve Cloudflare Turnstile and IUAM challenges with headless Chrome and raw CDP.
 
 ### Anti-Detection : HTTP Client with Impersonation
 * [wreq](https://github.com/0x676e67/wreq) - An ergonomic, privacy-aware Rust HTTP Client.
@@ -113,6 +120,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [scrape-rs](https://github.com/bug-ops/scrape-rs) - High-performance HTML parsing library. Rust core with native bindings.
 * [Skyscraper](https://github.com/James-LG/Skyscraper) - Rust library for scraping HTML using XPath expressions.
 * [markupever](https://github.com/awolverp/markupever) - The fast, most optimal, and correct HTML & XML parsing library.
+* [domq](https://github.com/iamsaquib8/domq) - A tiny, zero-dependency, never-panicking HTML parser with CSS selectors.
+* [kuchikikiki](https://github.com/xtexx/kuchikikiki) - HTML tree-manipulation library for Rust.
+* [xee](https://github.com/Paligo/xee) - XPath and XSLT engine for Rust.
 
 ### HTML/XML Parsing : Sanitizing
 
@@ -130,6 +140,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [rust-html2text](https://github.com/jugglerchris/rust-html2text) - Rust library to render HTML as text.
 * [readabilityrs](https://github.com/theiskaa/readabilityrs) - Rust port of Mozilla's standalone readability library.
 * [readability](https://github.com/spider-rs/readability) - The readability library for Rust.
+* [dom-content-extraction](https://github.com/oiwn/dom-content-extraction) - DOM based content extraction via text density.
 
 ## Browser Automation
 
@@ -142,6 +153,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [playwright-rust](https://github.com/padamson/playwright-rust) - Rust language bindings for Microsoft Playwright.
 * [chromey](https://github.com/spider-rs/chromey) - Fast Chrome DevTools Protocol automation for Rust. Does the job Puppeteer does.
 * [webdriverbidi](https://github.com/TahaHachana/webdriverbidi) - WebDriver BiDi client implementation in Rust.
+
+### Browser Automation : Frameworks
+
+* [bao](https://github.com/putao520/bao) - A Rust-native programmable browser runtime built on Servo and SpiderMonkey.
 
 ### Browser Automation : Tools
 
@@ -213,6 +228,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : Document Conversion
 
 * [html2md](https://gitlab.com/Kanedias/html2md) - Convert HTML to Markdown.
+* [supermarkdown](https://github.com/readerhq/supermarkdown) - High-performance HTML to Markdown converter with full GitHub Flavored Markdown support.
 
 ### Structured Formats : Tabular Data
 
@@ -226,6 +242,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [pdf_oxide](https://github.com/yfedoseev/pdf_oxide) - The fastest PDF library for Python and Rust. Text extraction.
 * [pdf-inspector](https://github.com/firecrawl/pdf-inspector) - Fast Rust library for PDF inspection, classification, and text extraction.
+* [pdfsink-rs](https://github.com/clark-labs-inc/pdfsink-rs) - Fast pure-Rust PDF extraction library and CLI.
 
 ### Structured Formats : Markdown
 
