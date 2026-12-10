@@ -157,12 +157,14 @@ A batch file opens with a title naming the batch and the date, then a `#`
 comment block recording the sweep, the filters and the currency rule in force.
 
 Candidates sit under `## Proposed additions`, one entry per line in the shape
-of the final list entry. The line below each entry is a `# proposed:` comment
-carrying the target section, the star count and the last commit on the default
-branch. An optional `# note:` comment follows when a decision is still open.
+of the final list entry. The lines below carry `# meta:` with the star count
+and the last commit on the default branch, `# category:` naming the target
+section, and an optional `# note:` when a decision is still open.
 
-Rejected candidates sit under `## Proposed rejects`, the line below each entry
-being a `# why:` comment with the reason, the star count and the last commit.
+Rejected candidates sit under `## Proposed rejects` in the same shape, with
+`# meta:`, a `# category:` naming where the entry would go if it were
+promoted, and a `# reject reason:` instead of `# note:`. A `^^` under a reject
+promotes it to that category.
 
 The reviewer writes decisions as `^^` comments on the line after the line they
 address. Processing a batch applies each comment to the line above it, deletes
