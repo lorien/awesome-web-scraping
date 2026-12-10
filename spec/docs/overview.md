@@ -16,7 +16,8 @@ restrictions; the authoritative rules live in `CONTRIBUTING.md`. In short, the
 following are not accepted:
 
 - Web services / websites / remote APIs — anything that is not standalone software
-- Anything related to automation with an AI agent or the Model Context Protocol (MCP)
+- Projects built mainly for AI agents or agentic automation, not tools that
+  merely offer an optional MCP server or LLM integration
 
 Contributions are made via pull requests. New entries are appended to the end
 of the relevant list; they are never inserted into the middle of a list.

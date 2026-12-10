@@ -11,8 +11,10 @@ The following content is restricted in this repo:
 * Projects whose GitHub repo is younger than two months (60 days)
 * Web service / website / remote API - anything that is not standalone
   software
-* Anything related to automation with an AI agent or the Model Context
-  Protocol (MCP) or the Large Language Model (LLM).
+* Projects built mainly for AI agents or agentic automation, whose primary
+  purpose and audience are agents rather than people writing scrapers. An
+  optional MCP server or LLM integration does not disqualify a scraping
+  project.
 * Official SDK/clients to captcha solving services (only universal multi-backend
   client are accepted)
 

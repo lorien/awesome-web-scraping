@@ -50,7 +50,7 @@ async function repoInfo(repo) {
 }
 
 async function classify(info, line) {
-  const prompt = `You curate "awesome-web-scraping", an awesome list of web-scraping software. The list rejects projects about AI agents, AI-assisted/agentic coding, and the Model Context Protocol (MCP). A contributor proposed a GitHub repo. Decide whether the project is primarily about AI agents / agentic AI / MCP (i.e. "AI-shit"). Reply with exactly one word: "yes" or "no".
+  const prompt = `You curate "awesome-web-scraping", an awesome list of web-scraping software. The list rejects projects whose main purpose and audience are AI agents or agentic automation; an optional MCP or LLM feature does not count. A contributor proposed a GitHub repo. Decide whether the project's primary purpose and audience are AI agents or agentic automation, rather than a scraping tool that offers an MCP server or LLM integration as a side feature. Reply with exactly one word: "yes" or "no".
 
 Proposed list entry: ${line || "(none)"}
 Repo description: ${info.description || "(none)"}
@@ -135,7 +135,7 @@ async function main() {
 
   const lines = [
     MARKER,
-    "Note: the following proposed projects are primarily about AI agents / agentic AI / MCP. AI projects are not accepted in this awesome list (see Restricted Content in `CONTRIBUTING.md`).",
+    "Note: the following proposed projects are mainly built for AI agents or agentic automation. Such projects are not accepted in this awesome list (see Restricted Content in `CONTRIBUTING.md`).",
     "",
     ...flagged.map((f) => `- [${f.repo}](https://github.com/${f.repo}) - ${f.description}`),
   ]
