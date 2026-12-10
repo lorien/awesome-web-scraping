@@ -53,6 +53,9 @@ of the relevant list; they are never inserted into the middle of a list.
 ## How the List Is Organized
 
 - The README's Topics section links to each language/domain list file.
+- Language lists hold libraries for that language. An application is listed
+  when its source is instructive, and the description says it is an
+  application rather than a library.
 - The README's More Awesome Lists section links to curated lists maintained
   outside this repository: headless browsers, DNS over HTTPS providers,
   pastebins, tunneling, web archiving, data engineering and Playwright.
