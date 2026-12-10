@@ -15,6 +15,8 @@ This list contains JavaScript libraries related to web scraping and data process
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Proxy Server](#proxy-server)
+   * [Geolocation](#geolocation)
+   * [Data Structure Validation](#data-structure-validation)
    * [Other JavaScript Lists](#other-javascript-lists)
 
 ## Network
@@ -35,6 +37,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [urllib](https://github.com/node-modules/urllib) - Request HTTP(s) URLs in a complex world
 * [needle](https://github.com/tomas/needle) - Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate & multipart support
 
+### Network : SOCKS
+* [socks](https://github.com/JoshGlazebrook/socks) - Fully featured SOCKS proxy client supporting SOCKSv4, v4a and v5.
+
 ### Network : WebSocket
 * [websocket.io](https://github.com/LearnBoost/websocket.io) - WebSocket.IO is an abstraction of the websocket server previously used by Socket.IO. It has the broadest support for websocket protocol/specifications and an API that allows for interoperability with higher-level frameworks such as Engine, Socket.IO's realtime core.
 * [WebScoket-Node](https://github.com/theturtle32/WebSocket-Node) - A WebSocket Implementation for Node.JS (Draft -08 through the final RFC 6455)
@@ -54,7 +59,13 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [pjscrape](https://github.com/nrabinowitz/pjscrape) - A web-scraping framework written in Javascript, using PhantomJS and jQuery
 * [spider-nodejs](https://github.com/spider-rs/spider-nodejs) - Node.js bindings to the Rust spider crawler for crawling sites and collecting pages concurrently
 
+### Web Scraping : Tools
+* [EasySpider](https://github.com/NaiboWang/EasySpider) - A visual no-code web crawler and spider.
+
 ## Anti-Detection
+
+### Anti-Detection : Stealth Browsers
+* [rebrowser-patches](https://github.com/rebrowser/rebrowser-patches) - Collection of patches for puppeteer and playwright to avoid automation leaks.
 
 ### Anti-Detection : HTTP Client with Impersonation
 * [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
@@ -80,6 +91,8 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [ImageResolver](https://github.com/mauricesvay/ImageResolver) - Does its best to determine the main image on a URL without loading all images.
 * [magpie-html](https://github.com/Anonyfox/magpie-html) - Extracts article text, page metadata and RSS/Atom/JSON feeds from HTML, in Node.js and the browser.
 * [linkpeek](https://github.com/thegruber/linkpeek) - Extracts Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL by streaming only the document head.
+* [website-scraper](https://github.com/website-scraper/node-website-scraper) - Download a website to a local directory, including CSS, images and JavaScript.
+* [single-file-cli](https://github.com/gildas-lormeau/single-file-cli) - CLI tool for saving a faithful copy of a complete web page in a single HTML file.
 
 ## Browser Automation
 
@@ -93,6 +106,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [wendigo](https://github.com/angrykoala/wendigo) - Test-oriented headless browser, built on top of Puppeteer.
 * [Playwright](https://github.com/microsoft/playwright) - Node.js library to automate Chromium, Firefox and WebKit with a single API
 * [Figranium](https://github.com/figranium/figranium) - Dockerized browser automation platform built on Playwright that lets you visually build and run browser tasks using modular action blocks and execute them via API
+
+### Browser Automation : Tools
+* [browserless](https://github.com/microlinkhq/browserless) - The headless Chrome/Chromium driver on top of Puppeteer.
 
 ## Text Processing
 
@@ -218,6 +234,13 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [toxy](https://github.com/h2non/toxy) - Hackable HTTP proxy to simulate server failure scenarios and unexpected network conditions
 * [proxy-chain](https://github.com/apifytech/proxy-chain) - Node.js implementation of a proxy server (think Squid) with support for SSL, authentication and upstream proxy chaining
 * [proxlane](https://github.com/proxlane/proxlane) - Self-hosted gateway in front of scraping APIs (ScraperAPI, ScrapingBee, Scrapfly, Bright Data) with automatic failover and block-page detection
+* [whistle](https://github.com/avwo/whistle) - HTTP, HTTP/2, HTTPS and WebSocket debugging proxy.
+
+## Geolocation
+* [geoip-lite](https://github.com/geoip-lite/node-geoip) - Native Node.js implementation of MaxMind's GeoIP API.
+
+## Data Structure Validation
+* [ajv](https://github.com/ajv-validator/ajv) - The fastest JSON schema validator.
 
 ## Other JavaScript Lists
 

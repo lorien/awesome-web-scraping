@@ -133,6 +133,34 @@ skipped (web-crawler, headless-browser) and deeper result pages: 11 merged and
 despite their MCP crates, `simdxml` was rejected on instruction, and `netweir`
 moved to `python.md` because the product is a PyPI package.
 
+## JavaScript
+
+* `topic:web-scraping`, `language:javascript` — 2026-12-08: 50 of
+  1858 matching repositories scanned.
+* `topic:scraper`, `language:javascript` — 2026-12-08: 50 of
+  668 matching repositories scanned.
+* `topic:scraping`, `language:javascript` — 2026-12-08: 50 of
+  247 matching repositories scanned.
+* `topic:crawler`, `language:javascript` — 2026-12-08: 50 of
+  267 matching repositories scanned.
+* `topic:data-extraction`, `language:javascript` — 2026-12-08: 50 of
+  359 matching repositories scanned.
+* `topic:html-parsing`, `language:javascript` — 2026-12-08: 13 of
+  13 matching repositories scanned.
+* `topic:captcha`, `language:javascript` — 2026-12-08: 50 of
+  151 matching repositories scanned.
+* `topic:anti-bot`, `language:javascript` — 2026-12-08: 50 of
+  83 matching repositories scanned.
+* `topic:browser-automation`, `language:javascript` — 2026-12-08: 50 of
+  1632 matching repositories scanned.
+* `topic:proxy`, `language:javascript` — 2026-12-08: 50 of
+  1319 matching repositories scanned.
+
+The JavaScript sweep ran the ten topics with `pushed:>=2025-12-08` on
+2026-12-08: 256 unique repositories remained after deduplication and the
+fork, archived and age filters. Batch 1 merged 10 entries, moved 2 to
+`site-specific-scrapers.md` and rejected 3.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

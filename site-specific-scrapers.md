@@ -24,6 +24,7 @@ named set of websites, regardless of the implementation language.
 * [youtube-transcript-api](https://github.com/jdepoix/youtube-transcript-api) - (Python) Fetches YouTube transcripts and subtitles without an API key.
 * [TikTok-Api](https://github.com/davidteather/TikTok-Api) - (Python) Unofficial client for TikTok's web API: videos, users and trends.
 * [pytubefix](https://github.com/JuanBindez/pytubefix) - (Python) Downloads YouTube videos, maintained fork of pytube.
+* [node-ytdl-core](https://github.com/fent/node-ytdl-core) - (JavaScript) YouTube video downloader; deprecated in favour of the DisTube fork listed above.
 
 ## Social Media and Messengers
 
@@ -84,6 +85,7 @@ named set of websites, regardless of the implementation language.
 * [amazon-orders](https://github.com/alexdlaird/amazon-orders) - (Python) A library (and CLI) for Amazon order history; line items, prices, and receipts.
 * [shopify-spy](https://github.com/ndgigliotti/shopify-spy) - (Python) Library and CLI that exports product catalogs from Shopify, WooCommerce, Magento, BigCommerce and other online stores through their public endpoints.
 * [google-play-scraper](https://github.com/oxylabs/google-play-scraper) - (Python) Collects app details, reviews and search results from Google Play.
+* [google-play-scraper](https://github.com/facundoolano/google-play-scraper) - (JavaScript) Scrapes app details and reviews from Google Play.
 
 ## Other Sites
 
