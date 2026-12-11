@@ -12,6 +12,7 @@ This list contains JavaScript libraries related to web scraping and data process
    * [Text Processing](#text-processing)
    * [Natural Language Processing](#natural-language-processing)
    * [Structured Formats](#structured-formats)
+   * [Data Serialization](#data-serialization)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
    * [Proxy Tools](#proxy-tools)
@@ -105,6 +106,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### HTML/XML Parsing : Metadata
 * [openGraphScraper](https://github.com/jshemas/openGraphScraper) - Node.js scraper for Open Graph and other page metadata.
+* [metascraper](https://github.com/microlinkhq/metascraper) - Scrape metadata from any URL using Open Graph, JSON-LD and other formats.
 * [surgeon](https://github.com/gajus/surgeon) - Declarative DOM extraction expression evaluator
 
 ## Content Extraction
@@ -119,6 +121,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [single-file-cli](https://github.com/gildas-lormeau/single-file-cli) - CLI tool for saving a faithful copy of a complete web page in a single HTML file.
 * [readability](https://github.com/mozilla/readability) - A standalone version of the readability library.
 * [article-extractor](https://github.com/extractus/article-extractor) - Extracts article content from a given URL.
+* [html-to-text](https://github.com/werk85/node-html-to-text) - Advanced HTML to text converter.
 
 ## Browser Automation
 
@@ -169,9 +172,11 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : Date and Time
 * [moment](https://github.com/moment/moment) - Parse, validate, manipulate, and display dates in javascript.
 * [date](https://github.com/MatthewMueller/date) - Date() for humans.
+* [chrono-node](https://github.com/wanasit/chrono) - A natural language date parser in JavaScript.
 
 ### Text Processing : HTML Entities
 * [he](https://github.com/mathiasbynens/he) - A robust HTML entity encoder/decoder written in JavaScript.
+* [entities](https://github.com/fb55/entities) - Encode and decode HTML and XML entities.
 
 ### Text Processing : Money
 * [money.js](https://github.com/openexchangerates/money.js) - Simple and tiny JavaScript library for realtime currency conversion and exchange rate calculation, from any currency, to any currency.
@@ -296,6 +301,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : Email
 * [mailparser](https://github.com/andris9/mailparser) - Decode mime formatted e-mails
 
+## Data Serialization
+* [superjson](https://github.com/blitz-js/superjson) - Safely serialize JavaScript expressions to a superset of JSON.
+
 ## Concurrency
 
 * [nexpect](https://github.com/nodejitsu/nexpect) - spawn and control child processes in node.js with ease
@@ -306,6 +314,8 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [async](https://github.com/caolan/async) - Async utilities for node and the browser
 * [p-limit](https://github.com/sindresorhus/p-limit) - Run multiple promise-returning and async functions with limited concurrency.
 * [p-queue](https://github.com/sindresorhus/p-queue) - Promise queue with concurrency control.
+* [piscina](https://github.com/piscinajs/piscina) - A fast, efficient Node.js worker thread pool implementation.
+* [workerpool](https://github.com/josdejong/workerpool) - Offload tasks to a pool of workers on node.js and in the browser.
 
 ## URL and Network Address
 
@@ -341,6 +351,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ## Data Structure Validation
 * [ajv](https://github.com/ajv-validator/ajv) - The fastest JSON schema validator.
+* [joi](https://github.com/hapijs/joi) - The most powerful data validation library for JS.
 
 ## Other JavaScript Lists
 

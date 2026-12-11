@@ -102,6 +102,12 @@ consistent across languages.
   stay in `Network : Low Level` and `Network : HTTP/2`, runtimes stay in
   `Concurrency`.
 - SOAP and WSDL clients go to `Network : SOAP`, not `Network : Other`.
+- `Text Processing : Date and Time` holds libraries whose primary purpose is
+  parsing date and time strings; libraries that only construct, format,
+  compare or do arithmetic on dates are not listed.
+- `Storage` covers remote storage access: S3, GCS, Azure, HDFS, SFTP and HTTP
+  object stores. Local databases, embedded key-value engines, on-disk caches
+  and JSON-file stores are not listed.
 - MessagePack, BSON and CBOR libraries go to `Structured Formats :
   MessagePack`, `Structured Formats : BSON` and `Structured Formats : CBOR`;
   libraries that support them alongside other formats stay in

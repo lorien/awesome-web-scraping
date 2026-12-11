@@ -183,6 +183,11 @@ Batch 6, reviewed on 2026-12-08, merged 8 and rejected 7: undici, css-select,
 xml2js, fast-xml-parser, DOMPurify, JSONPath, node-csv and ExifReader joined;
 dinero.js and keyv were rejected on review, so Storage stays empty.
 
+Batch 7, reviewed on 2026-12-08, merged 8 and rejected 7: entities,
+html-to-text, piscina, workerpool, chrono-node, superjson, joi and metascraper
+joined. date-fns and dayjs were rejected under the new Date and Time rule (only
+parsers qualify) and lowdb under the Storage rule (remote backends only).
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
@@ -197,6 +202,9 @@ dinero.js and keyv were rejected on review, so Storage stays empty.
   pass, then check `/repos/:owner/:repo/commits`.
 - Append a line per topic and language above, and keep the shortlist and
   reject files outside the repository until entries are accepted.
+- Relevance follows the placement rules in `categories.md`; two of them reject
+  whole classes of projects (Date and Time, Storage) rather than mis-filing
+  them.
 
 ## Review Format
 
