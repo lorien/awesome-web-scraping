@@ -161,6 +161,10 @@ The JavaScript sweep ran the ten topics with `pushed:>=2025-12-08` on
 fork, archived and age filters. Batch 1 merged 10 entries, moved 2 to
 `site-specific-scrapers.md` and rejected 3.
 
+Batch 2, reviewed on 2026-12-08, merged 10, rejected 2, fixed one stale URL
+and held one candidate: HTTP/2, TLS/SSL, Metadata, PDF and Protobuf
+subsections were opened, plus MessagePack, Proxy Tools and Stealth Browsers.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

@@ -14,6 +14,7 @@ This list contains JavaScript libraries related to web scraping and data process
    * [Structured Formats](#structured-formats)
    * [Concurrency](#concurrency)
    * [URL and Network Address](#url-and-network-address)
+   * [Proxy Tools](#proxy-tools)
    * [Proxy Server](#proxy-server)
    * [Geolocation](#geolocation)
    * [Data Structure Validation](#data-structure-validation)
@@ -37,12 +38,19 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [urllib](https://github.com/node-modules/urllib) - Request HTTP(s) URLs in a complex world
 * [needle](https://github.com/tomas/needle) - Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate & multipart support
 
+### Network : HTTP/2
+* [http2-wrapper](https://github.com/szmarczak/http2-wrapper) - Use HTTP/2 the same way as HTTP/1.
+
+### Network : TLS/SSL
+* [forge](https://github.com/digitalbazaar/forge) - A native implementation of TLS in JavaScript.
+
 ### Network : SOCKS
 * [socks](https://github.com/JoshGlazebrook/socks) - Fully featured SOCKS proxy client supporting SOCKSv4, v4a and v5.
 
 ### Network : WebSocket
 * [websocket.io](https://github.com/LearnBoost/websocket.io) - WebSocket.IO is an abstraction of the websocket server previously used by Socket.IO. It has the broadest support for websocket protocol/specifications and an API that allows for interoperability with higher-level frameworks such as Engine, Socket.IO's realtime core.
 * [WebScoket-Node](https://github.com/theturtle32/WebSocket-Node) - A WebSocket Implementation for Node.JS (Draft -08 through the final RFC 6455)
+* [ws](https://github.com/websockets/ws) - Simple to use, fast and thoroughly tested WebSocket client and server.
 
 ### Network : DNS
 * [multicast-dns](https://github.com/mafintosh/multicast-dns) - Low level multicast-dns implementation in pure javascript
@@ -66,6 +74,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Anti-Detection : Stealth Browsers
 * [rebrowser-patches](https://github.com/rebrowser/rebrowser-patches) - Collection of patches for puppeteer and playwright to avoid automation leaks.
+* [OpenBrowser](https://github.com/sheying2013/OpenBrowser) - Local fingerprint browser with multi-profile isolation, proxy and fingerprint control.
 
 ### Anti-Detection : HTTP Client with Impersonation
 * [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
@@ -81,6 +90,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### HTML/XML Parsing : Sanitizing
 * [js-xss](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist.
+
+### HTML/XML Parsing : Metadata
+* [openGraphScraper](https://github.com/jshemas/openGraphScraper) - Node.js scraper for Open Graph and other page metadata.
 * [surgeon](https://github.com/gajus/surgeon) - Declarative DOM extraction expression evaluator
 
 ## Content Extraction
@@ -93,6 +105,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [linkpeek](https://github.com/thegruber/linkpeek) - Extracts Open Graph, Twitter Card and JSON-LD link-preview metadata from a URL by streaming only the document head.
 * [website-scraper](https://github.com/website-scraper/node-website-scraper) - Download a website to a local directory, including CSS, images and JavaScript.
 * [single-file-cli](https://github.com/gildas-lormeau/single-file-cli) - CLI tool for saving a faithful copy of a complete web page in a single HTML file.
+* [readability](https://github.com/mozilla/readability) - A standalone version of the readability library.
 
 ## Browser Automation
 
@@ -105,7 +118,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [puppeteer-recorder](https://github.com/checkly/puppeteer-recorder) - Puppeteer recorder is a Chrome extension that records your browser interactions and generates a Puppeteer script.
 * [wendigo](https://github.com/angrykoala/wendigo) - Test-oriented headless browser, built on top of Puppeteer.
 * [Playwright](https://github.com/microsoft/playwright) - Node.js library to automate Chromium, Firefox and WebKit with a single API
-* [Figranium](https://github.com/figranium/figranium) - Dockerized browser automation platform built on Playwright that lets you visually build and run browser tasks using modular action blocks and execute them via API
+* [Figranium](https://github.com/figranium/browsers) - Dockerized browser automation platform built on Playwright that lets you visually build and run browser tasks using modular action blocks and execute them via API
 
 ### Browser Automation : Tools
 * [browserless](https://github.com/microlinkhq/browserless) - The headless Chrome/Chromium driver on top of Puppeteer.
@@ -171,6 +184,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : Office
 * [js-xlsx](https://github.com/SheetJS/js-xlsx) - XLSX / XLSM / XLSB / XLS / SpreadsheetML (Excel Spreadsheet) / ODS parser and writer
 
+### Structured Formats : PDF
+* [pdf.js](https://github.com/mozilla/pdf.js) - PDF reader in JavaScript, with text extraction in Node.
+
 ### Structured Formats : CSV
 * [BabyParse](https://github.com/Rich-Harris/BabyParse) - Fast and reliable CSV parser based on Papa Parse. Papa Parse is for the browser, Baby Parse is for Node.js.
 * [CSV](https://github.com/knrz/CSV.js) - A simple, blazing-fast CSV parser and encoder. Full RFC 4180 compliance.
@@ -190,6 +206,12 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : SQL
 * [SQL Parser](https://github.com/forward/sql-parser) - SQL Parser is a lexer, grammar and parser for SQL written in JS. Currently it is only capable of parsing fairly basic SELECT queries.
+
+### Structured Formats : Protobuf
+* [protobuf.js](https://github.com/protobufjs/protobuf.js) - High-performance Protocol Buffers for JavaScript.
+
+### Structured Formats : MessagePack
+* [msgpackr](https://github.com/kriszyp/msgpackr) - Ultra-fast MessagePack implementation with extensions.
 
 ### Structured Formats : YAML
 * [JS-YAML](https://github.com/nodeca/js-yaml) - JavaScript YAML parser and dumper. Very fast.
@@ -228,6 +250,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### URL and Network Address : Network Address
 * [node-ip](https://github.com/indutny/node-ip) - IP address tools for node.js
 * [ip-address](https://github.com/beaugunderson/ip-address) - A library for parsing and manipulating IPv6 (and v4) addresses in JavaScript
+
+## Proxy Tools
+* [proxy-scraper](https://github.com/sunny9577/proxy-scraper) - A proxy scraper that collects and publishes public proxy lists.
 
 ## Proxy Server
 
