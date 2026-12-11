@@ -194,6 +194,12 @@ Rejected candidates sit under `## Proposed rejects` in the same shape, with
 promoted, and a `# reject reason:` instead of `# note:`. A `^^` under a reject
 promotes it to that category.
 
+A batch may also carry optional sections: `## Fixed links` for entries whose
+URL has gone stale, `## Moved to <file>` for entries that belong in another
+list such as `site-specific-scrapers.md`, and `## Held for a later batch` for
+candidates verified but not shortlisted. They use the same comment lines,
+with `# note:` saying why the entry is there.
+
 The reviewer writes decisions as `^^` comments on the line after the line they
 address. Processing a batch applies each comment to the line above it, deletes
 the comment line, moves entries between the two sections, and rewrites the
