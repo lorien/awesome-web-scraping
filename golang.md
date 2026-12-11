@@ -67,6 +67,9 @@ This list contains Golang libraries related to web scraping and data processing
 ### Text Processing : General
 * [regexp](https://golang.org/pkg/regexp/) - A built-in package implements regular expression search.
 
+### Text Processing : Date and Time
+* [when](https://github.com/olebedev/when) - A natural EN and RU language date/time parser with pluggable rules
+
 ## Natural Language Processing
 
 *Libraries for working with human languages.*
@@ -96,7 +99,6 @@ This list contains Golang libraries related to web scraping and data processing
 * [stemmer](https://github.com/dchest/stemmer) - Stemmer packages for Go programming language. Includes English and German stemmers.
 * [textcat](https://github.com/pebbe/textcat) - A Go package for n-gram based text categorization, with support for utf-8 and raw text
 * [whatlanggo](https://github.com/abadojack/whatlanggo) - A natural language detection package for Go. Supports 84 languages and 24 scripts (writing systems e.g. Latin, Cyrillic, etc).
-* [when](https://github.com/olebedev/when) - A natural EN and RU language date/time parser with pluggable rules
 
 ## Structured Formats
 

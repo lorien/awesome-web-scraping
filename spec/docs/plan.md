@@ -15,6 +15,12 @@ explicitly planned feature or a decision flagged during earlier work.
 
 ## Content Decisions
 
+- The 2026-12-08 audit of `Date and Time` and `Storage` against the placement
+  rules in `spec/docs/categories.md` removed `dateutil` (python), `moment` and
+  `date` (javascript) and `jiff` (rust), and moved golang `when` into a new
+  `Text Processing : Date and Time` section. `Storage` needed no changes:
+  `smart-open`, `fsspec`, `opendal` and `object_store` all cover remote
+  backends.
 - Expand the `Proxy Tools` category definition in `spec/docs/categories.md`
   and its canon entry.
 - Fix the `Text Processing : Unites of measure` heading typo in `php.md`

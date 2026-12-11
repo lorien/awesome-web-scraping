@@ -170,8 +170,6 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [libphonenumber-js](https://github.com/catamphetamine/libphonenumber-js) - A simpler and smaller rewrite of Google's libphonenumber.
 
 ### Text Processing : Date and Time
-* [moment](https://github.com/moment/moment) - Parse, validate, manipulate, and display dates in javascript.
-* [date](https://github.com/MatthewMueller/date) - Date() for humans.
 * [chrono-node](https://github.com/wanasit/chrono) - A natural language date parser in JavaScript.
 
 ### Text Processing : HTML Entities

@@ -206,10 +206,6 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [woothee](https://github.com/woothee/woothee-rust) - Rust user-agent strings parser.
 
-### Text Processing : Date and Time
-
-* [jiff](https://github.com/BurntSushi/jiff) - A datetime library for Rust.
-
 ### Text Processing : Price and Currency
 
 * [rusty-money](https://github.com/varunsrin/rusty_money) - Money library for Rust: parse, format and calculate with currencies.
