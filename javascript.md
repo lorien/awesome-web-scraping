@@ -75,6 +75,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Anti-Detection : Stealth Browsers
 * [rebrowser-patches](https://github.com/rebrowser/rebrowser-patches) - Collection of patches for puppeteer and playwright to avoid automation leaks.
 * [OpenBrowser](https://github.com/sheying2013/OpenBrowser) - Local fingerprint browser with multi-profile isolation, proxy and fingerprint control.
+* [patchright](https://github.com/Kaliiiiiiiiii-Vinyzu/patchright) - Undetected version of the Playwright testing and automation framework.
 
 ### Anti-Detection : HTTP Client with Impersonation
 * [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
@@ -87,6 +88,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [htmlparser2](https://github.com/fb55/htmlparser2) - forgiving html and xml parser
 * [sax-js](https://github.com/isaacs/sax-js) - A sax style parser for JS
 * [cheerio](https://github.com/cheeriojs/cheerio) - Fast, flexible, and lean implementation of core jQuery designed specifically for the server
+* [jsdom](https://github.com/jsdom/jsdom) - A JavaScript implementation of various web standards, for use with Node.js.
 
 ### HTML/XML Parsing : Sanitizing
 * [js-xss](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist.
@@ -106,6 +108,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [website-scraper](https://github.com/website-scraper/node-website-scraper) - Download a website to a local directory, including CSS, images and JavaScript.
 * [single-file-cli](https://github.com/gildas-lormeau/single-file-cli) - CLI tool for saving a faithful copy of a complete web page in a single HTML file.
 * [readability](https://github.com/mozilla/readability) - A standalone version of the readability library.
+* [article-extractor](https://github.com/extractus/article-extractor) - Extracts article content from a given URL.
 
 ## Browser Automation
 
@@ -133,7 +136,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : General
 * [string.js](https://github.com/jprichardson/string.js) - Extra JavaScript string methods.
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
-* [validator.js](https://github.com/chriso/validator.js) - String validation and sanitization.
+* [validator.js](https://github.com/validatorjs/validator.js) - String validation and sanitization.
+
+### Text Processing : Text Similarity
+* [leven](https://github.com/sindresorhus/leven) - Measure the difference between two strings with the fastest Levenshtein distance algorithm.
 
 ### Text Processing : Slugify
 * [slugify](https://github.com/simov/slugify) - Slugifies a string.
@@ -172,6 +178,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [Hanzi](https://github.com/nieldlr/Hanzi) - HanziJS is a Chinese character and NLP module for Chinese language processing for Node.js
 * [salient](https://github.com/nyxtom/salient) - Machine Learning, Natural Language Processing and Sentiment Analysis Toolkit for Node.js
 * [node-summary](https://github.com/jbrooksuk/node-summary) - Node module that summarizes text using a naive summarization algorithm
+* [talisman](https://github.com/Yomguithereal/talisman) - Fuzzy matching, information retrieval and NLP building blocks for JavaScript.
 
 ### Natural Language Processing : Stemmer
 * [snowball-js](https://github.com/fortnightlabs/snowball-js) - javascript implementation of the popular snowball word stemming nlp algorithm
@@ -190,6 +197,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : General
 * [jBinary](https://github.com/jDataView/jBinary) - High-level I/O (loading, parsing, manipulating, serializing, saving) for binary files with declarative syntax for describing file types and data structures.
 
+### Structured Formats : Document Conversion
+* [turndown](https://github.com/mixmark-io/turndown) - An HTML to Markdown converter written in JavaScript.
+
 ### Structured Formats : Office
 * [js-xlsx](https://git.sheetjs.com/sheetjs/sheetjs) - XLSX / XLSM / XLSB / XLS / SpreadsheetML (Excel Spreadsheet) / ODS parser and writer
 
@@ -199,9 +209,11 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : CSV
 * [BabyParse](https://github.com/Rich-Harris/BabyParse) - Fast and reliable CSV parser based on Papa Parse. Papa Parse is for the browser, Baby Parse is for Node.js.
 * [CSV](https://github.com/knrz/CSV.js) - A simple, blazing-fast CSV parser and encoder. Full RFC 4180 compliance.
+* [PapaParse](https://github.com/mholt/PapaParse) - Fast and powerful CSV parser for the browser and Node.js.
 
 ### Structured Formats : Markdown
 * [markdown-it](https://github.com/markdown-it/markdown-it) - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
+* [remark](https://github.com/remarkjs/remark) - Markdown processor powered by plugins.
 
 ### Structured Formats : YAML
 * [JS-YAML](https://github.com/nodeca/js-yaml) - JavaScript YAML parser and dumper. Very fast.
@@ -211,6 +223,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : RDF
 * [N3.js](https://github.com/rdfjs/N3.js) - Lightning fast, spec-compatible, streaming RDF for JavaScript.
+
+### Structured Formats : HDF5
+* [h5wasm](https://github.com/usnistgov/h5wasm) - A WebAssembly HDF5 reader/writer library.
 
 ### Structured Formats : JSON
 * [json3](https://github.com/bestiejs/json3) - A modern JSON implementation compatible with nearly all JavaScript platforms.
@@ -287,6 +302,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [toxy](https://github.com/h2non/toxy) - Hackable HTTP proxy to simulate server failure scenarios and unexpected network conditions
 * [proxy-chain](https://github.com/apifytech/proxy-chain) - Node.js implementation of a proxy server (think Squid) with support for SSL, authentication and upstream proxy chaining
 * [proxlane](https://github.com/proxlane/proxlane) - Self-hosted gateway in front of scraping APIs (ScraperAPI, ScrapingBee, Scrapfly, Bright Data) with automatic failover and block-page detection
+* [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) - One-liner Node.js http-proxy middleware.
 * [whistle](https://github.com/avwo/whistle) - HTTP, HTTP/2, HTTPS and WebSocket debugging proxy.
 
 ## Geolocation

@@ -169,6 +169,11 @@ Batch 3, reviewed on 2026-12-08, merged 10, rejected 3 and fixed the SheetJS
 URL: File Type Detection, TOML, BSON, CBOR, Microformats, RDF, robots.txt,
 Slugify and Browser Automation : Drivers were opened, plus p-limit.
 
+Batch 4, reviewed on 2026-12-08, merged 10, rejected 3 and fixed the
+validator.js URL: Document Conversion, HDF5 and Text Similarity were opened,
+jsdom, turndown, PapaParse, remark, article-extractor, talisman,
+http-proxy-middleware and patchright joined.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
