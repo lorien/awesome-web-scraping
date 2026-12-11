@@ -179,6 +179,10 @@ Names, General Parser, Transliteration, Whois and Challenge Solving were
 opened, alongside node-html-parser, msgpack-javascript, p-queue and
 proxy-agents.
 
+Batch 6, reviewed on 2026-12-08, merged 8 and rejected 7: undici, css-select,
+xml2js, fast-xml-parser, DOMPurify, JSONPath, node-csv and ExifReader joined;
+dinero.js and keyv were rejected on review, so Storage stays empty.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

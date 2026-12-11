@@ -38,6 +38,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [superagent](https://github.com/visionmedia/superagent) - Ajax for Node.js and browsers (JS HTTP client)
 * [urllib](https://github.com/node-modules/urllib) - Request HTTP(s) URLs in a complex world
 * [needle](https://github.com/tomas/needle) - Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate & multipart support
+* [undici](https://github.com/nodejs/undici) - An HTTP/1.1 client written from scratch for Node.js.
 
 ### Network : HTTP/2
 * [http2-wrapper](https://github.com/szmarczak/http2-wrapper) - Use HTTP/2 the same way as HTTP/1.
@@ -94,9 +95,13 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [cheerio](https://github.com/cheeriojs/cheerio) - Fast, flexible, and lean implementation of core jQuery designed specifically for the server
 * [jsdom](https://github.com/jsdom/jsdom) - A JavaScript implementation of various web standards, for use with Node.js.
 * [node-html-parser](https://github.com/taoqf/node-html-parser) - A very fast HTML parser generating a simplified DOM.
+* [css-select](https://github.com/fb55/css-select) - A CSS selector compiler and engine.
+* [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) - XML to JavaScript object converter.
+* [fast-xml-parser](https://github.com/NaturalIntelligence/fast-xml-parser) - Validate, parse and build XML rapidly.
 
 ### HTML/XML Parsing : Sanitizing
 * [js-xss](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist.
+* [DOMPurify](https://github.com/cure53/DOMPurify) - A DOM-only, super-fast, tolerant XSS sanitizer.
 
 ### HTML/XML Parsing : Metadata
 * [openGraphScraper](https://github.com/jshemas/openGraphScraper) - Node.js scraper for Open Graph and other page metadata.
@@ -227,6 +232,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [BabyParse](https://github.com/Rich-Harris/BabyParse) - Fast and reliable CSV parser based on Papa Parse. Papa Parse is for the browser, Baby Parse is for Node.js.
 * [CSV](https://github.com/knrz/CSV.js) - A simple, blazing-fast CSV parser and encoder. Full RFC 4180 compliance.
 * [PapaParse](https://github.com/mholt/PapaParse) - Fast and powerful CSV parser for the browser and Node.js.
+* [node-csv](https://github.com/adaltas/node-csv) - Full featured CSV parser with a simple API.
 
 ### Structured Formats : Markdown
 * [markdown-it](https://github.com/markdown-it/markdown-it) - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
@@ -246,9 +252,11 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : JSON
 * [json3](https://github.com/bestiejs/json3) - A modern JSON implementation compatible with nearly all JavaScript platforms.
+* [JSONPath](https://github.com/JSONPath-Plus/JSONPath) - Query JSON with JSONPath.
 
 ### Structured Formats : EXIF
 * [exif-js](https://github.com/exif-js/exif-js) - JavaScript library for reading EXIF image metadata
+* [ExifReader](https://github.com/mattiasw/ExifReader) - A JavaScript EXIF info parser.
 
 ### Structured Formats : CSS
 * [parse-css](https://github.com/tabatkins/parse-css) - Standards-based CSS Parser
