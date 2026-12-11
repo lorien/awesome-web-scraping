@@ -165,6 +165,10 @@ Batch 2, reviewed on 2026-12-08, merged 10, rejected 2, fixed one stale URL
 and held one candidate: HTTP/2, TLS/SSL, Metadata, PDF and Protobuf
 subsections were opened, plus MessagePack, Proxy Tools and Stealth Browsers.
 
+Batch 3, reviewed on 2026-12-08, merged 10, rejected 3 and fixed the SheetJS
+URL: File Type Detection, TOML, BSON, CBOR, Microformats, RDF, robots.txt,
+Slugify and Browser Automation : Drivers were opened, plus p-limit.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

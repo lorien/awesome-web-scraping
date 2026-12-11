@@ -113,12 +113,15 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [slimerjs](https://github.com/laurentj/slimerjs) - A PhantomJS-like tool running Gecko.
 * [casperjs](https://github.com/n1k0/casperjs) - Navigation scripting & testing utility for PhantomJS and SlimerJS.
 * [zombie](https://github.com/assaf/zombie) - Insanely fast, full-stack, headless browser testing using node.js.
-* [puppeteer](https://github.com/GoogleChrome/puppeteer) - Puppeteer is a Node library which provides a high-level API to control headless Chrome or Chromium over the DevTools Protocol. It can also be configured to use full (non-headless) Chrome or Chromium.
 * [headless-chrome-crawler](https://github.com/yujiosaka/headless-chrome-crawler) - Distributed crawler powered by Headless Chrome
 * [puppeteer-recorder](https://github.com/checkly/puppeteer-recorder) - Puppeteer recorder is a Chrome extension that records your browser interactions and generates a Puppeteer script.
 * [wendigo](https://github.com/angrykoala/wendigo) - Test-oriented headless browser, built on top of Puppeteer.
-* [Playwright](https://github.com/microsoft/playwright) - Node.js library to automate Chromium, Firefox and WebKit with a single API
 * [Figranium](https://github.com/figranium/browsers) - Dockerized browser automation platform built on Playwright that lets you visually build and run browser tasks using modular action blocks and execute them via API
+
+### Browser Automation : Drivers
+* [puppeteer](https://github.com/GoogleChrome/puppeteer) - Puppeteer is a Node library which provides a high-level API to control headless Chrome or Chromium over the DevTools Protocol. It can also be configured to use full (non-headless) Chrome or Chromium.
+* [Playwright](https://github.com/microsoft/playwright) - Node.js library to automate Chromium, Firefox and WebKit with a single API
+* [chrome-remote-interface](https://github.com/cyrus-and/chrome-remote-interface) - Chrome Debugging Protocol interface for Node.js.
 
 ### Browser Automation : Tools
 * [browserless](https://github.com/microlinkhq/browserless) - The headless Chrome/Chromium driver on top of Puppeteer.
@@ -131,6 +134,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [string.js](https://github.com/jprichardson/string.js) - Extra JavaScript string methods.
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
 * [validator.js](https://github.com/chriso/validator.js) - String validation and sanitization.
+
+### Text Processing : Slugify
+* [slugify](https://github.com/simov/slugify) - Slugifies a string.
 
 ### Text Processing : Date and Time
 * [moment](https://github.com/moment/moment) - Parse, validate, manipulate, and display dates in javascript.
@@ -149,6 +155,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Text Processing : User Agent
 * [UAParser.js](https://github.com/faisalman/ua-parser-js) - Lightweight JavaScript-based User-Agent string parser. Supports browser & node.js environment. 
+
+### Text Processing : robots.txt
+* [robots-parser](https://github.com/samclarke/robots-parser) - Node.js robots.txt parser with support for wildcards and crawl-delay.
 
 ### Text Processing : Semantic Version
 * [node-semver](https://github.com/npm/node-semver) - The semver parser for node
@@ -182,7 +191,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [jBinary](https://github.com/jDataView/jBinary) - High-level I/O (loading, parsing, manipulating, serializing, saving) for binary files with declarative syntax for describing file types and data structures.
 
 ### Structured Formats : Office
-* [js-xlsx](https://github.com/SheetJS/js-xlsx) - XLSX / XLSM / XLSB / XLS / SpreadsheetML (Excel Spreadsheet) / ODS parser and writer
+* [js-xlsx](https://git.sheetjs.com/sheetjs/sheetjs) - XLSX / XLSM / XLSB / XLS / SpreadsheetML (Excel Spreadsheet) / ODS parser and writer
 
 ### Structured Formats : PDF
 * [pdf.js](https://github.com/mozilla/pdf.js) - PDF reader in JavaScript, with text extraction in Node.
@@ -190,6 +199,18 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : CSV
 * [BabyParse](https://github.com/Rich-Harris/BabyParse) - Fast and reliable CSV parser based on Papa Parse. Papa Parse is for the browser, Baby Parse is for Node.js.
 * [CSV](https://github.com/knrz/CSV.js) - A simple, blazing-fast CSV parser and encoder. Full RFC 4180 compliance.
+
+### Structured Formats : Markdown
+* [markdown-it](https://github.com/markdown-it/markdown-it) - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
+
+### Structured Formats : YAML
+* [JS-YAML](https://github.com/nodeca/js-yaml) - JavaScript YAML parser and dumper. Very fast.
+
+### Structured Formats : TOML
+* [smol-toml](https://github.com/squirrelchat/smol-toml) - A small, fast and correct TOML 1.1 parser and serializer.
+
+### Structured Formats : RDF
+* [N3.js](https://github.com/rdfjs/N3.js) - Lightning fast, spec-compatible, streaming RDF for JavaScript.
 
 ### Structured Formats : JSON
 * [json3](https://github.com/bestiejs/json3) - A modern JSON implementation compatible with nearly all JavaScript platforms.
@@ -201,8 +222,8 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [parse-css](https://github.com/tabatkins/parse-css) - Standards-based CSS Parser
 * [parser-lib CSS parser](https://github.com/CSSLint/parser-lib) - The ParserLib CSS parser is a CSS3 SAX-inspired parser written in JavaScript. By default, the parser only deals with standard CSS syntax and doesn't do validation (checking of property names and values).
 
-### Structured Formats : Torrent
-* [parse-torrent](https://github.com/feross/parse-torrent) - Parse a torrent identifier (magnet uri, .torrent file, info hash)
+### Structured Formats : Atom/RSS
+* [node-feedparser](https://github.com/danmactough/node-feedparser) - Robust RSS, Atom, and RDF feed parsing in Node.js
 
 ### Structured Formats : SQL
 * [SQL Parser](https://github.com/forward/sql-parser) - SQL Parser is a lexer, grammar and parser for SQL written in JS. Currently it is only capable of parsing fairly basic SELECT queries.
@@ -213,14 +234,20 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : MessagePack
 * [msgpackr](https://github.com/kriszyp/msgpackr) - Ultra-fast MessagePack implementation with extensions.
 
-### Structured Formats : YAML
-* [JS-YAML](https://github.com/nodeca/js-yaml) - JavaScript YAML parser and dumper. Very fast.
+### Structured Formats : BSON
+* [js-bson](https://github.com/mongodb/js-bson) - BSON parser for node and browser.
 
-### Structured Formats : Markdown
-* [markdown-it](https://github.com/markdown-it/markdown-it) - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
+### Structured Formats : CBOR
+* [cbor-x](https://github.com/kriszyp/cbor-x) - Ultra-fast CBOR encoder/decoder with extensions.
 
-### Structured Formats : Atom/RSS
-* [node-feedparser](https://github.com/danmactough/node-feedparser) - Robust RSS, Atom, and RDF feed parsing in Node.js
+### Structured Formats : Microformats
+* [microformats-parser](https://github.com/microformats/microformats-parser) - A JavaScript microformats parser for the browser.
+
+### Structured Formats : File Type Detection
+* [file-type](https://github.com/sindresorhus/file-type) - Detect the file type of a file, stream, or data.
+
+### Structured Formats : Torrent
+* [parse-torrent](https://github.com/feross/parse-torrent) - Parse a torrent identifier (magnet uri, .torrent file, info hash)
 
 ### Structured Formats : Netscape Bookmarks
 * [node-bookmarks-parser](https://github.com/calibr/node-bookmarks-parser) - Parses Firefox/Chrome HTML bookmarks files
@@ -236,6 +263,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [socket.io](https://github.com/socketio/socket.io) - Realtime application framework (Node.JS server)
 * [engine.io](https://github.com/socketio/engine.io) - Engine.IO is the implementation of transport-based cross-browser/cross-device bi-directional communication layer for Socket.IO
 * [async](https://github.com/caolan/async) - Async utilities for node and the browser
+* [p-limit](https://github.com/sindresorhus/p-limit) - Run multiple promise-returning and async functions with limited concurrency.
 
 ## URL and Network Address
 
