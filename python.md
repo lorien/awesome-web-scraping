@@ -398,6 +398,9 @@ Libraries for working with human languages.
 * [jmespath](https://github.com/jmespath/jmespath.py) - JMESPath query language for JSON, for pulling fields out of API responses.
 * [json_repair](https://github.com/mangiucugna/json_repair) - Repairs malformed JSON strings into parseable output.
 
+### Structured Formats : MessagePack
+* [msgpack](https://github.com/msgpack/msgpack-python) - MessagePack serializer implementation for Python
+
 ### Structured Formats : CSS
 * [cssutils](https://pypi.python.org/pypi/cssutils/) - A CSS library for Python.
 
@@ -439,7 +442,6 @@ Libraries for working with human languages.
 * [orjson](https://github.com/ijl/orjson) - Fast, correct Python JSON library supporting dataclasses and datetimes
 * [ujson](https://github.com/ultrajson/ultrajson) - Ultra fast JSON decoder and encoder written in C with Python bindings
 * [msgspec](https://github.com/jcrist/msgspec) - A fast serialization and validation library, with builtin support for JSON, MessagePack, YAML, and TOML
-* [msgpack](https://github.com/msgpack/msgpack-python) - MessagePack serializer implementation for Python
 * [pydantic](https://github.com/pydantic/pydantic) - Data validation using Python type hints
 * [cloudpickle](https://github.com/cloudpipe/cloudpickle) - Extended pickling support for Python objects
 * [marshmallow](https://github.com/marshmallow-code/marshmallow) - A lightweight library for converting complex objects to and from simple Python datatypes.

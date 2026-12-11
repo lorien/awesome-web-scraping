@@ -287,6 +287,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [prost](https://github.com/tokio-rs/prost) - Protocol Buffers implementation for the Rust language.
 
+### Structured Formats : MessagePack
+
+* [rmp-serde](https://github.com/3Hren/msgpack-rust) - MessagePack implementation for Rust.
+
 ### Structured Formats : Microformats
 
 * [microformats](https://gitlab.com/labecasse/microformats-parser) - Microformats2 parser.
@@ -308,7 +312,6 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 * [serde_json](https://github.com/serde-rs/json) - Strongly typed JSON library for Rust.
 * [postcard](https://github.com/jamesmunns/postcard) - A no_std + serde compatible message library for Rust.
-* [rmp-serde](https://github.com/3Hren/msgpack-rust) - MessagePack implementation for Rust.
 * [ron](https://github.com/ron-rs/ron) - Rusty Object Notation.
 
 ## Concurrency
