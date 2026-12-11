@@ -58,8 +58,8 @@ subcategories.
 9. **Structured Formats** — parsers and writers for external documents and
    niche file formats: Document Conversion, Tabular Data, Office, PDF,
    Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Protobuf,
-   MessagePack, BSON, Microformats, Executable File, File Type Detection,
-   Bookmarks File, Email, and more.
+   MessagePack, BSON, CBOR, Microformats, Executable File, File Type
+   Detection, Bookmarks File, Email, and more.
 10. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, schema-validation libraries, extended pickling.
 11. **Concurrency** — event loops, greenlets, thread and process pools.
@@ -102,9 +102,10 @@ consistent across languages.
   stay in `Network : Low Level` and `Network : HTTP/2`, runtimes stay in
   `Concurrency`.
 - SOAP and WSDL clients go to `Network : SOAP`, not `Network : Other`.
-- MessagePack and BSON libraries go to `Structured Formats : MessagePack` and
-  `Structured Formats : BSON`; libraries that support them alongside other
-  formats stay in `Data Serialization`.
+- MessagePack, BSON and CBOR libraries go to `Structured Formats :
+  MessagePack`, `Structured Formats : BSON` and `Structured Formats : CBOR`;
+  libraries that support them alongside other formats stay in
+  `Data Serialization`.
 - Captcha solving services belong to `Web Scraping : Captcha Solving`.
 - HTTP clients that emulate browser fingerprints go to
   `Anti-Detection : HTTP Client with Impersonation`; header and fingerprint
