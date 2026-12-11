@@ -16,6 +16,7 @@ This list contains JavaScript libraries related to web scraping and data process
    * [URL and Network Address](#url-and-network-address)
    * [Proxy Tools](#proxy-tools)
    * [Proxy Server](#proxy-server)
+   * [Whois](#whois)
    * [Geolocation](#geolocation)
    * [Data Structure Validation](#data-structure-validation)
    * [Other JavaScript Lists](#other-javascript-lists)
@@ -72,6 +73,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ## Anti-Detection
 
+### Anti-Detection : Challenge Solving
+* [pupflare](https://github.com/unixfox/pupflare) - A webpage proxy that requests through Chromium to pass Cloudflare challenges.
+
 ### Anti-Detection : Stealth Browsers
 * [rebrowser-patches](https://github.com/rebrowser/rebrowser-patches) - Collection of patches for puppeteer and playwright to avoid automation leaks.
 * [OpenBrowser](https://github.com/sheying2013/OpenBrowser) - Local fingerprint browser with multi-profile isolation, proxy and fingerprint control.
@@ -89,6 +93,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [sax-js](https://github.com/isaacs/sax-js) - A sax style parser for JS
 * [cheerio](https://github.com/cheeriojs/cheerio) - Fast, flexible, and lean implementation of core jQuery designed specifically for the server
 * [jsdom](https://github.com/jsdom/jsdom) - A JavaScript implementation of various web standards, for use with Node.js.
+* [node-html-parser](https://github.com/taoqf/node-html-parser) - A very fast HTML parser generating a simplified DOM.
 
 ### HTML/XML Parsing : Sanitizing
 * [js-xss](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist.
@@ -141,8 +146,20 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : Text Similarity
 * [leven](https://github.com/sindresorhus/leven) - Measure the difference between two strings with the fastest Levenshtein distance algorithm.
 
+### Text Processing : Transliteration
+* [transliteration](https://github.com/dzcpy/transliteration) - UTF-8 to ASCII transliteration and slugify module.
+
 ### Text Processing : Slugify
 * [slugify](https://github.com/simov/slugify) - Slugifies a string.
+
+### Text Processing : General Parser
+* [chevrotain](https://github.com/Chevrotain/chevrotain) - Parser building toolkit for JavaScript.
+
+### Text Processing : Human Names
+* [humanparser](https://github.com/ralyodio/humanparser) - Parse a human name string into salutation, first name, last name and suffix.
+
+### Text Processing : Phone Number
+* [libphonenumber-js](https://github.com/catamphetamine/libphonenumber-js) - A simpler and smaller rewrite of Google's libphonenumber.
 
 ### Text Processing : Date and Time
 * [moment](https://github.com/moment/moment) - Parse, validate, manipulate, and display dates in javascript.
@@ -248,6 +265,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : MessagePack
 * [msgpackr](https://github.com/kriszyp/msgpackr) - Ultra-fast MessagePack implementation with extensions.
+* [msgpack-javascript](https://github.com/msgpack/msgpack-javascript) - MessagePack for JavaScript, published as @msgpack/msgpack.
 
 ### Structured Formats : BSON
 * [js-bson](https://github.com/mongodb/js-bson) - BSON parser for node and browser.
@@ -279,6 +297,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [engine.io](https://github.com/socketio/engine.io) - Engine.IO is the implementation of transport-based cross-browser/cross-device bi-directional communication layer for Socket.IO
 * [async](https://github.com/caolan/async) - Async utilities for node and the browser
 * [p-limit](https://github.com/sindresorhus/p-limit) - Run multiple promise-returning and async functions with limited concurrency.
+* [p-queue](https://github.com/sindresorhus/p-queue) - Promise queue with concurrency control.
 
 ## URL and Network Address
 
@@ -296,6 +315,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ## Proxy Tools
 * [proxy-scraper](https://github.com/sunny9577/proxy-scraper) - A proxy scraper that collects and publishes public proxy lists.
+* [proxy-agents](https://github.com/TooTallNate/proxy-agents) - Node.js HTTP proxy agents monorepo.
 
 ## Proxy Server
 
@@ -304,6 +324,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [proxlane](https://github.com/proxlane/proxlane) - Self-hosted gateway in front of scraping APIs (ScraperAPI, ScrapingBee, Scrapfly, Bright Data) with automatic failover and block-page detection
 * [http-proxy-middleware](https://github.com/chimurai/http-proxy-middleware) - One-liner Node.js http-proxy middleware.
 * [whistle](https://github.com/avwo/whistle) - HTTP, HTTP/2, HTTPS and WebSocket debugging proxy.
+
+## Whois
+* [node-whois](https://github.com/FurqanSoftware/node-whois) - A simple WHOIS client for NodeJS.
 
 ## Geolocation
 * [geoip-lite](https://github.com/geoip-lite/node-geoip) - Native Node.js implementation of MaxMind's GeoIP API.

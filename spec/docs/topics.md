@@ -174,6 +174,11 @@ validator.js URL: Document Conversion, HDF5 and Text Similarity were opened,
 jsdom, turndown, PapaParse, remark, article-extractor, talisman,
 http-proxy-middleware and patchright joined.
 
+Batch 5, reviewed on 2026-12-08, merged 10 and rejected 8: Phone Number, Human
+Names, General Parser, Transliteration, Whois and Challenge Solving were
+opened, alongside node-html-parser, msgpack-javascript, p-queue and
+proxy-agents.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
