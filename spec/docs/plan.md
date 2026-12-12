@@ -61,3 +61,5 @@ explicitly planned feature or a decision flagged during earlier work.
 - `cli.md` and `manuals.md` were not part of the canonical tree alignment and
   still use pre-canon structures. Decide whether they should align to
   `spec/docs/categories.md`.
+- Probe: temporary entry to verify the PR workflows start after the
+  provider-neutral change.
