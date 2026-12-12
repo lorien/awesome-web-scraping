@@ -106,6 +106,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [css-select](https://github.com/fb55/css-select) - A CSS selector compiler and engine.
 * [xml2js](https://github.com/Leonidas-from-XIV/node-xml2js) - XML to JavaScript object converter.
 * [fast-xml-parser](https://github.com/NaturalIntelligence/fast-xml-parser) - Validate, parse and build XML rapidly.
+* [linkedom](https://github.com/WebReflection/linkedom) - A triple-linked-list based DOM implementation.
+* [happy-dom](https://github.com/capricorn86/happy-dom) - A JavaScript implementation of a web browser without its graphical interface.
+* [xpath](https://github.com/goto100/xpath) - DOM 3 XPath implementation and helper for Node.js.
+* [domutils](https://github.com/fb55/domutils) - Utilities for working with htmlparser2's DOM.
 
 ### HTML/XML Parsing : Sanitizing
 * [js-xss](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist.
@@ -163,6 +167,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : Text Similarity
 * [leven](https://github.com/sindresorhus/leven) - Measure the difference between two strings with the fastest Levenshtein distance algorithm.
 * [fast-levenshtein](https://github.com/hiddentao/fast-levenshtein) - Efficient Levenshtein distance implementation.
+* [Fuse](https://github.com/krisk/Fuse) - Lightweight fuzzy-search in JavaScript.
 
 ### Text Processing : Transliteration
 * [transliteration](https://github.com/dzcpy/transliteration) - UTF-8 to ASCII transliteration and slugify module.
@@ -210,7 +215,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Natural Language Processing : General
 * [natural](https://github.com/NaturalNode/natural) - general natural language facilities for node
-* [nlp_compromise](https://github.com/spencermountain/nlp_compromise) - natural language processing
+* [compromise](https://github.com/spencermountain/compromise) - Modest natural-language processing.
 * [Hanzi](https://github.com/nieldlr/Hanzi) - HanziJS is a Chinese character and NLP module for Chinese language processing for Node.js
 * [salient](https://github.com/nyxtom/salient) - Machine Learning, Natural Language Processing and Sentiment Analysis Toolkit for Node.js
 * [node-summary](https://github.com/jbrooksuk/node-summary) - Node module that summarizes text using a naive summarization algorithm
@@ -232,6 +237,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : General
 * [jBinary](https://github.com/jDataView/jBinary) - High-level I/O (loading, parsing, manipulating, serializing, saving) for binary files with declarative syntax for describing file types and data structures.
+* [binary-parser](https://github.com/Keichi/binary-parser) - A blazing-fast declarative parser builder for binary data.
 
 ### Structured Formats : Document Conversion
 * [turndown](https://github.com/mixmark-io/turndown) - An HTML to Markdown converter written in JavaScript.
@@ -270,6 +276,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : JSON
 * [json3](https://github.com/bestiejs/json3) - A modern JSON implementation compatible with nearly all JavaScript platforms.
 * [JSONPath](https://github.com/JSONPath-Plus/JSONPath) - Query JSON with JSONPath.
+* [jsonata](https://github.com/jsonata-js/jsonata) - JSON query and transformation language.
 
 ### Structured Formats : Image Files
 * [exif-js](https://github.com/exif-js/exif-js) - JavaScript library for reading EXIF image metadata
@@ -317,6 +324,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ## Data Serialization
 * [superjson](https://github.com/blitz-js/superjson) - Safely serialize JavaScript expressions to a superset of JSON.
 * [devalue](https://github.com/Rich-Harris/devalue) - Serialize values that JSON.stringify cannot handle.
+* [serialize-javascript](https://github.com/yahoo/serialize-javascript) - Serialize JavaScript to a superset of JSON.
 
 ## Concurrency
 

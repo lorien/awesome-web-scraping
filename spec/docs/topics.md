@@ -199,6 +199,11 @@ chrome-launcher, fast-levenshtein, isbot, mammoth and unpdf joined; GeoIP2-node
 was removed on review. The remaining empty subsections have no maintained
 JavaScript project.
 
+Batch 10, reviewed on 2026-12-08, merged 8 and rejected 2: linkedom, happy-dom,
+xpath, domutils, jsonata, Fuse, binary-parser and serialize-javascript joined,
+and the nlp_compromise entry moved to its renamed compromise URL. jmespath.js
+is stale and saxes is archived. The pool is now exhausted.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
