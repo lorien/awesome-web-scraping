@@ -66,6 +66,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [Anemone](https://github.com/chriskite/anemone) - web spider framework that can spider a domain and collect useful information about the pages it visits
 * [Spidr](https://github.com/postmodern/spidr) - versatile Ruby web spidering library that can spider a site, multiple domains, certain links or infinitely. Spidr is designed to be fast and easy to use.
 * [arachnid2](https://github.com/samnissen/arachnid2) - A simple, fast, framework-less crawler with sensible defaults and lots of options. Crawls the page and runs your code directly against either Typhoeus responses or a Watir browser.
+* [html2rss](https://github.com/html2rss/html2rss) - Build RSS feeds from websites and JSON APIs, automatically or with a few CSS selectors.
 
 ## Anti-Detection
 
