@@ -1,0 +1,9 @@
+name: zz pull_request_target without permissions
+on:
+  pull_request_target:
+    types: [opened, synchronize]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pt2-ok
