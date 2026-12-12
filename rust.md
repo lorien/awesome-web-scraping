@@ -374,3 +374,5 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [pingora](https://github.com/cloudflare/pingora) - A library for building fast, reliable and evolvable network services and proxies.
 * [tower](https://github.com/tower-rs/tower) - async fn(Request) -> Result<Response, Error>.
 * [tower-http](https://github.com/tower-rs/tower-http) - HTTP specific Tower utilities.
+
+* [probe-opendal](https://github.com/apache/opendal) - Probe entry to exercise the content check.
