@@ -9,10 +9,10 @@ explicitly planned feature or a decision flagged during earlier work.
   currently run only through the pre-commit hook.
 - Link checking via `npm run check:links` stays manual-only by decision; it
   is not wired into CI.
-- The repo content check answers a total credential rejection (401/403) with a
-  generic comment, but a total non-credential outage (429/5xx, network, empty
-  answer) and a credits or quota rejection (402/429) still fall through to the
-  stale-comment delete path.
+- The repo content check answers a total access failure (401/402/403/429) with
+  a generic comment, but a total or partial non-access failure (5xx, network, a
+  provider 400 for the `thinking` field, an unparseable answer) leaves the
+  existing AI-project comment untouched and posts nothing.
 - The helpers in `tools/` have no automated tests; `npm run check` covers
   markdown only. The empty-body handling in `tools/lib/gh.mjs` (204 and other
   bodyless responses) is verified by hand with a stubbed `fetch`.

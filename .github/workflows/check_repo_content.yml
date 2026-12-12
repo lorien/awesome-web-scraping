@@ -24,4 +24,4 @@ jobs:
           GITHUB_REPOSITORY_OWNER: ${{ github.repository_owner }}
           GITHUB_REPOSITORY_NAME: ${{ github.event.repository.name }}
           PR_NUMBER: ${{ github.event.pull_request.number }}
-          OPENCODE_API_KEY: ${{ secrets.OPENCODE_API_KEY }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}

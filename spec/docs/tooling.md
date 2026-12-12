@@ -104,25 +104,37 @@ It runs in `.github/workflows/check_repo_content.yml` on pull requests and:
 - Fetches the PR diff via the GitHub API and collects `github.com/owner/repo`
   links from newly added resource-list lines.
 - For each repo, gathers its description, topics, and README text.
-- Sends that text to an OpenCode Go model (`OPENCODE_MODEL`, default
-  `mimo-v2.5`) via the OpenAI-compatible chat completions endpoint and asks
-  whether the project is primarily about AI agents, agentic AI, or MCP.
+- Sends that text to an OpenAI-compatible chat completions endpoint and asks
+  whether the project is primarily about AI agents, agentic AI, or MCP. The
+  default endpoint is Z.ai's with model `glm-4.5-flash`; thinking is disabled
+  on every request. A provider that validates request bodies rejects the
+  `thinking` field with a 400, which counts as a failed classification.
 - Posts a comment on the PR (marker `<!-- repo-content-check -->`) listing any
   such projects and reminding that AI projects are not accepted; it updates or
   removes the comment on later pushes so the thread stays current. It only
   comments — it does not reject or close the PR.
-- If the classifying API rejects the credentials, posts a separate generic
-  comment saying they do not work, keeps any AI-project warning, and leaves the
-  pull request open. Response details stay in the Actions log.
+- If every inspected repo is rejected with an access failure (401, 402, 403 or
+  429), posts a separate generic comment saying the check's API access does not
+  work, keeps any AI-project warning, and leaves the pull request open.
+  Response details stay in the Actions log. A stale access comment is removed
+  once a run classifies something successfully.
 
-It requires a GitHub token, an `OPENCODE_API_KEY` (OpenCode Go subscription),
-and network access, so it only runs in CI. If `OPENCODE_API_KEY` is unset the
-check skips quietly. Run it locally in dry-run mode without touching GitHub
-comments:
+It requires a GitHub token, an `LLM_API_KEY`, and network access, so it only
+runs in CI. If `LLM_API_KEY` is unset the check skips quietly. Configuration,
+all but the first optional:
 
 ```
-OPENCODE_API_KEY=... node tools/check-repo-content.mjs --dry-run \
-  --repos owner/repo,owner/repo
+LLM_API_KEY=...
+LLM_ENDPOINT=https://api.z.ai/api/paas/v4/chat/completions
+LLM_MODEL=glm-4.5-flash
+LLM_MAX_TOKENS=100
+```
+
+Run it locally in dry-run mode without touching GitHub comments:
+
+```
+LLM_API_KEY=... node tools/check-repo-content.mjs --dry-run \
+  --repos=owner/repo,owner/repo
 ```
 
 ## Changing the Rules

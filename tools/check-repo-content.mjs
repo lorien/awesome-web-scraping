@@ -3,9 +3,12 @@ import { gh, ghAll, collectTargetRepos } from "./lib/gh.mjs"
 const owner = process.env.GITHUB_REPOSITORY_OWNER
 const name = process.env.GITHUB_REPOSITORY_NAME
 const pr = process.env.PR_NUMBER
-const apiKey = process.env.OPENCODE_API_KEY
-const model = process.env.OPENCODE_MODEL ?? "mimo-v2.5"
-const endpoint = process.env.OPENCODE_ENDPOINT ?? "https://opencode.ai/zen/go/v1/chat/completions"
+const apiKey = process.env.LLM_API_KEY
+const model = process.env.LLM_MODEL ?? "glm-4.5-flash"
+const endpoint =
+  process.env.LLM_ENDPOINT ?? "https://api.z.ai/api/paas/v4/chat/completions"
+const maxTokensRaw = Number.parseInt(process.env.LLM_MAX_TOKENS ?? "", 10)
+const maxTokens = Number.isInteger(maxTokensRaw) && maxTokensRaw > 0 ? maxTokensRaw : 100
 
 const args = process.argv.slice(2)
 const dryRun = args.includes("--dry-run")
@@ -20,14 +23,14 @@ if (!owner || !name || !pr) {
 }
 
 if (!apiKey) {
-  console.log("OPENCODE_API_KEY not set; skipping AI-content check")
+  console.log("LLM_API_KEY not set; skipping AI-content check")
   process.exit(0)
 }
 
 const MARKER = "<!-- repo-content-check -->"
-const CREDENTIALS_MARKER = "<!-- repo-content-check-credentials -->"
-const CREDENTIALS_NOTE =
-  "Note: the automated AI-project check could not run because its API credentials are not working. A repository maintainer needs to fix it; this pull request is not blocked."
+const ACCESS_MARKER = "<!-- repo-content-check-credentials -->"
+const ACCESS_NOTE =
+  "Note: the automated AI-project check could not run because its API access is not working. A repository maintainer needs to fix it; this pull request is not blocked."
 const README_CAP = 4000
 
 async function repoInfo(repo) {
@@ -67,8 +70,8 @@ Answer:`
     model,
     messages: [{ role: "user", content: prompt }],
     temperature: 0,
-    max_tokens: 100,
-    reasoning_effort: "none",
+    max_tokens: maxTokens,
+    thinking: { type: "disabled" },
   }
   let res
   for (let attempt = 1; ; attempt++) {
@@ -78,7 +81,6 @@ Answer:`
         "Content-Type": "application/json",
         Authorization: `Bearer ${apiKey}`,
         "User-Agent": "awesome-web-scraping-check/1.0",
-        "x-opencode-session": `check-repo-content-${model}`,
       },
       body: JSON.stringify(body),
     })
@@ -87,16 +89,17 @@ Answer:`
   }
   if (!res.ok) {
     const text = await res.text()
-    const error = new Error(`OpenCode API -> ${res.status}: ${text.slice(0, 300)}`)
-    error.credential = res.status === 401 || res.status === 403
+    const error = new Error(`LLM API -> ${res.status}: ${text.slice(0, 300)}`)
+    error.access = [401, 402, 403, 429].includes(res.status)
     throw error
   }
   const data = await res.json()
   const answer = (data?.choices?.[0]?.message?.content ?? "")
     .trim()
     .toLowerCase()
-  if (!answer) throw new Error("OpenCode returned no answer text")
-  return answer.startsWith("yes")
+  if (/^yes\b/.test(answer)) return true
+  if (/^no\b/.test(answer)) return false
+  throw new Error(`unexpected answer: ${JSON.stringify(answer.slice(0, 40))}`)
 }
 
 async function upsertComment(marked, body, label) {
@@ -128,7 +131,7 @@ async function main() {
   const flagged = []
   let attempted = 0
   let failed = 0
-  let credentialFailed = 0
+  let accessFailed = 0
   for (const repo of repos) {
     const info = await repoInfo(repo)
     if (!info) continue
@@ -138,7 +141,7 @@ async function main() {
       verdict = await classify(info, "")
     } catch (e) {
       failed++
-      if (e.credential) credentialFailed++
+      if (e.access) accessFailed++
       console.log(`skip ${repo}: ${e.message.split("\n")[0]}`)
       continue
     }
@@ -146,13 +149,13 @@ async function main() {
     if (verdict) flagged.push(info)
   }
 
-  const credentialsBroken =
-    attempted > 0 && failed === attempted && credentialFailed === failed
+  const accessBroken =
+    attempted > 0 && failed === attempted && accessFailed === failed
 
   if (dryRun) {
-    if (credentialsBroken) {
+    if (accessBroken) {
       console.log(
-        `dry run: API credentials failed for all ${attempted} repo(s); would post the credentials note`,
+        `dry run: API access failed for all ${attempted} repo(s); would post the access note`,
       )
       return
     }
@@ -162,25 +165,27 @@ async function main() {
 
   const comments = await ghAll(`/repos/${owner}/${name}/issues/${pr}/comments`)
   const marked = comments.find((c) => c.body.includes(MARKER))
-  const markedCredentials = comments.find((c) => c.body.includes(CREDENTIALS_MARKER))
+  const markedAccess = comments.find((c) => c.body.includes(ACCESS_MARKER))
 
-  if (credentialsBroken) {
-    await upsertComment(
-      markedCredentials,
-      `${CREDENTIALS_MARKER}\n${CREDENTIALS_NOTE}`,
-      "credentials note",
-    )
+  if (accessBroken) {
+    await upsertComment(markedAccess, `${ACCESS_MARKER}\n${ACCESS_NOTE}`, "access note")
     return
   }
 
-  if (attempted > failed && markedCredentials) {
-    await gh(`/repos/${owner}/${name}/issues/comments/${markedCredentials.id}`, {
+  if (attempted > failed && markedAccess) {
+    await gh(`/repos/${owner}/${name}/issues/comments/${markedAccess.id}`, {
       method: "DELETE",
     })
-    console.log("removed stale credentials note")
+    console.log("removed stale access note")
   }
 
+  const allFailed = attempted > 0 && failed === attempted
+
   if (flagged.length === 0) {
+    if (allFailed) {
+      console.log("check incomplete; leaving the AI-project comment untouched")
+      return
+    }
     if (marked) {
       await gh(`/repos/${owner}/${name}/issues/comments/${marked.id}`, { method: "DELETE" })
       console.log("no AI projects; removed stale comment")
