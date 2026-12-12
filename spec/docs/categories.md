@@ -58,8 +58,8 @@ subcategories.
 9. **Structured Formats** — parsers and writers for external documents and
    niche file formats: Document Conversion, Tabular Data, Office, PDF,
    Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Protobuf,
-   MessagePack, BSON, CBOR, Microformats, Executable File, File Type
-   Detection, Bookmarks File, Email, and more.
+   MessagePack, BSON, CBOR, Microformats, Executable File, Image Files,
+   File Type Detection, Bookmarks File, Email, and more.
 10. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, schema-validation libraries, extended pickling.
 11. **Concurrency** — event loops, greenlets, thread and process pools.
@@ -108,6 +108,8 @@ consistent across languages.
 - `Storage` covers remote storage access: S3, GCS, Azure, HDFS, SFTP and HTTP
   object stores. Local databases, embedded key-value engines, on-disk caches
   and JSON-file stores are not listed.
+- `Image Files` holds image container metadata, dimensions and header
+  inspection. Disk images, container images and image editors are not listed.
 - MessagePack, BSON and CBOR libraries go to `Structured Formats :
   MessagePack`, `Structured Formats : BSON` and `Structured Formats : CBOR`;
   libraries that support them alongside other formats stay in

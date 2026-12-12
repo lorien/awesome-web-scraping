@@ -265,9 +265,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [json3](https://github.com/bestiejs/json3) - A modern JSON implementation compatible with nearly all JavaScript platforms.
 * [JSONPath](https://github.com/JSONPath-Plus/JSONPath) - Query JSON with JSONPath.
 
-### Structured Formats : EXIF
+### Structured Formats : Image Files
 * [exif-js](https://github.com/exif-js/exif-js) - JavaScript library for reading EXIF image metadata
 * [ExifReader](https://github.com/mattiasw/ExifReader) - A JavaScript EXIF info parser.
+* [image-size](https://codeberg.org/image-size/image-size) - Node.js module for detecting image dimensions from a file or buffer.
 
 ### Structured Formats : CSS
 * [parse-css](https://github.com/tabatkins/parse-css) - Standards-based CSS Parser
