@@ -1,0 +1,9 @@
+name: zz pull_request event
+on:
+  pull_request:
+    types: [opened, synchronize]
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pr-ok
