@@ -132,7 +132,7 @@ This list contains PHP libraries related to web scraping and data processing
 * [Canal](https://github.com/dflydev/dflydev-canal) - A library to determine internet media types.
 * [Apache MIME Types](https://github.com/dflydev/dflydev-apache-mime-types) - A library that parses Apache MIME types.
 
-### Structured Formats : GeoJSON
+### Structured Formats : Geospatial Data
 * [GeoJSON](https://github.com/jmikola/geojson) - A GeoJSON implementation.
 
 ### Structured Formats : Email
