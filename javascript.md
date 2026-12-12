@@ -77,6 +77,8 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Web Scraping : Tools
 * [EasySpider](https://github.com/NaiboWang/EasySpider) - A visual no-code web crawler and spider.
+* [money-llms-txt-actor](https://github.com/mheci/money-llms-txt-actor) - Zero-dependency Node.js 22+ crawler that audits AI-agent readiness and generates `llms.txt` / `llms-full.txt`.
+* [money-sitemap-seo-actor](https://github.com/mheci/money-sitemap-seo-actor) - Zero-dependency Node.js 22+ sitemap.xml & BFS crawler for technical SEO and broken-link auditing.
 
 ## Anti-Detection
 
