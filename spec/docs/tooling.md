@@ -111,6 +111,9 @@ It runs in `.github/workflows/check_repo_content.yml` on pull requests and:
   such projects and reminding that AI projects are not accepted; it updates or
   removes the comment on later pushes so the thread stays current. It only
   comments — it does not reject or close the PR.
+- If the classifying API rejects the credentials, posts a separate generic
+  comment saying they do not work, keeps any AI-project warning, and leaves the
+  pull request open. Response details stay in the Actions log.
 
 It requires a GitHub token, an `OPENCODE_API_KEY` (OpenCode Go subscription),
 and network access, so it only runs in CI. If `OPENCODE_API_KEY` is unset the

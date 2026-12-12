@@ -25,6 +25,9 @@ if (!apiKey) {
 }
 
 const MARKER = "<!-- repo-content-check -->"
+const CREDENTIALS_MARKER = "<!-- repo-content-check-credentials -->"
+const CREDENTIALS_NOTE =
+  "Note: the automated AI-project check could not run because its API credentials are not working. A repository maintainer needs to fix it; this pull request is not blocked."
 const README_CAP = 4000
 
 async function repoInfo(repo) {
@@ -84,7 +87,9 @@ Answer:`
   }
   if (!res.ok) {
     const text = await res.text()
-    throw new Error(`OpenCode API -> ${res.status}: ${text.slice(0, 300)}`)
+    const error = new Error(`OpenCode API -> ${res.status}: ${text.slice(0, 300)}`)
+    error.credential = res.status === 401 || res.status === 403
+    throw error
   }
   const data = await res.json()
   const answer = (data?.choices?.[0]?.message?.content ?? "")
@@ -94,6 +99,26 @@ Answer:`
   return answer.startsWith("yes")
 }
 
+async function upsertComment(marked, body, label) {
+  if (marked) {
+    if (marked.body === body) {
+      console.log(`${label} already up to date`)
+      return
+    }
+    await gh(`/repos/${owner}/${name}/issues/comments/${marked.id}`, {
+      method: "PATCH",
+      body: { body },
+    })
+    console.log(`updated ${label}`)
+    return
+  }
+  await gh(`/repos/${owner}/${name}/issues/${pr}/comments`, {
+    method: "POST",
+    body: { body },
+  })
+  console.log(`posted ${label}`)
+}
+
 async function main() {
   let repos = reposOverride
   if (!repos) {
@@ -101,13 +126,19 @@ async function main() {
   }
 
   const flagged = []
+  let attempted = 0
+  let failed = 0
+  let credentialFailed = 0
   for (const repo of repos) {
     const info = await repoInfo(repo)
     if (!info) continue
+    attempted++
     let verdict
     try {
       verdict = await classify(info, "")
     } catch (e) {
+      failed++
+      if (e.credential) credentialFailed++
       console.log(`skip ${repo}: ${e.message.split("\n")[0]}`)
       continue
     }
@@ -115,13 +146,39 @@ async function main() {
     if (verdict) flagged.push(info)
   }
 
+  const credentialsBroken =
+    attempted > 0 && failed === attempted && credentialFailed === failed
+
   if (dryRun) {
+    if (credentialsBroken) {
+      console.log(
+        `dry run: API credentials failed for all ${attempted} repo(s); would post the credentials note`,
+      )
+      return
+    }
     console.log(`dry run: ${flagged.length} flagged repo(s); no comments posted`)
     return
   }
 
   const comments = await ghAll(`/repos/${owner}/${name}/issues/${pr}/comments`)
   const marked = comments.find((c) => c.body.includes(MARKER))
+  const markedCredentials = comments.find((c) => c.body.includes(CREDENTIALS_MARKER))
+
+  if (credentialsBroken) {
+    await upsertComment(
+      markedCredentials,
+      `${CREDENTIALS_MARKER}\n${CREDENTIALS_NOTE}`,
+      "credentials note",
+    )
+    return
+  }
+
+  if (attempted > failed && markedCredentials) {
+    await gh(`/repos/${owner}/${name}/issues/comments/${markedCredentials.id}`, {
+      method: "DELETE",
+    })
+    console.log("removed stale credentials note")
+  }
 
   if (flagged.length === 0) {
     if (marked) {
@@ -140,18 +197,7 @@ async function main() {
     ...flagged.map((f) => `- [${f.repo}](https://github.com/${f.repo}) - ${f.description}`),
   ]
   const body = lines.join("\n")
-
-  if (marked) {
-    if (marked.body === body) {
-      console.log("comment already up to date")
-      return
-    }
-    await gh(`/repos/${owner}/${name}/issues/comments/${marked.id}`, { method: "PATCH", body: { body } })
-    console.log("updated comment")
-  } else {
-    await gh(`/repos/${owner}/${name}/issues/${pr}/comments`, { method: "POST", body: { body } })
-    console.log("posted comment")
-  }
+  await upsertComment(marked, body, "comment")
 }
 
 main().catch((e) => {
