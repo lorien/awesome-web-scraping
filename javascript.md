@@ -19,6 +19,7 @@ This list contains JavaScript libraries related to web scraping and data process
    * [Proxy Server](#proxy-server)
    * [Whois](#whois)
    * [Geolocation](#geolocation)
+   * [Storage](#storage)
    * [Data Structure Validation](#data-structure-validation)
    * [Other JavaScript Lists](#other-javascript-lists)
 
@@ -40,6 +41,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [urllib](https://github.com/node-modules/urllib) - Request HTTP(s) URLs in a complex world
 * [needle](https://github.com/tomas/needle) - Nimble, streamable HTTP client for Node.js. With proxy, iconv, cookie, deflate & multipart support
 * [undici](https://github.com/nodejs/undici) - An HTTP/1.1 client written from scratch for Node.js.
+* [ky](https://github.com/sindresorhus/ky) - Tiny and elegant HTTP client based on the Fetch API.
 
 ### Network : HTTP/2
 * [http2-wrapper](https://github.com/szmarczak/http2-wrapper) - Use HTTP/2 the same way as HTTP/1.
@@ -58,6 +60,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Network : DNS
 * [multicast-dns](https://github.com/mafintosh/multicast-dns) - Low level multicast-dns implementation in pure javascript
 * [node-dns](https://github.com/tjfontaine/node-dns) - Replacement dns module in pure javascript for node.js
+
+### Network : Other
+* [tough-cookie](https://github.com/salesforce/tough-cookie) - RFC6265 cookies and a cookie jar for Node.js.
 
 ## Web Scraping
 
@@ -86,6 +91,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Anti-Detection : HTTP Client with Impersonation
 * [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
 * [browsersmith](https://github.com/jverneuer/browsersmith) - Browser-identical HTTP client for Node.js: byte-accurate TLS (JA3/JA4), HTTP/2 and header-order fingerprints of Chrome, Firefox and Safari, with SOCKS5 proxy and cookie support
+* [got-scraping](https://github.com/apify/got-scraping) - HTTP client made for scraping, based on got.
 
 ## HTML/XML Parsing
 
@@ -141,6 +147,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Browser Automation : Tools
 * [browserless](https://github.com/microlinkhq/browserless) - The headless Chrome/Chromium driver on top of Puppeteer.
+* [ghost-cursor](https://github.com/Xetera/ghost-cursor) - Generate human-like mouse movements with Puppeteer or Playwright.
 
 ## Text Processing
 
@@ -236,6 +243,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [CSV](https://github.com/knrz/CSV.js) - A simple, blazing-fast CSV parser and encoder. Full RFC 4180 compliance.
 * [PapaParse](https://github.com/mholt/PapaParse) - Fast and powerful CSV parser for the browser and Node.js.
 * [node-csv](https://github.com/adaltas/node-csv) - Full featured CSV parser with a simple API.
+* [fast-csv](https://github.com/C2FO/fast-csv) - CSV parser and formatter for node.
 
 ### Structured Formats : Markdown
 * [markdown-it](https://github.com/markdown-it/markdown-it) - Markdown parser, done right. 100% CommonMark support, extensions, syntax plugins & high speed
@@ -328,6 +336,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### URL and Network Address : Network Address
 * [node-ip](https://github.com/indutny/node-ip) - IP address tools for node.js
 * [ip-address](https://github.com/beaugunderson/ip-address) - A library for parsing and manipulating IPv6 (and v4) addresses in JavaScript
+* [ipaddr.js](https://github.com/whitequark/ipaddr.js) - IP address manipulation library in JavaScript.
+
+### URL and Network Address : Domain Names
+* [tldts](https://github.com/remusao/tldts) - Extract domains, subdomains and public suffixes from URLs and hostnames.
 
 ## Proxy Tools
 * [proxy-scraper](https://github.com/sunny9577/proxy-scraper) - A proxy scraper that collects and publishes public proxy lists.
@@ -346,6 +358,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ## Geolocation
 * [geoip-lite](https://github.com/geoip-lite/node-geoip) - Native Node.js implementation of MaxMind's GeoIP API.
+
+## Storage
+* [minio-js](https://github.com/minio/minio-js) - MinIO client SDK for JavaScript, S3-compatible object storage.
 
 ## Data Structure Validation
 * [ajv](https://github.com/ajv-validator/ajv) - The fastest JSON schema validator.

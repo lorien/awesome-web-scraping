@@ -188,6 +188,12 @@ html-to-text, piscina, workerpool, chrono-node, superjson, joi and metascraper
 joined. date-fns and dayjs were rejected under the new Date and Time rule (only
 parsers qualify) and lowdb under the Storage rule (remote backends only).
 
+Batch 8, reviewed on 2026-12-08, merged 8 and rejected 4: ky, tough-cookie,
+got-scraping, ghost-cursor, tldts, ipaddr.js, minio-js and fast-csv joined.
+Network : Other, Domain Names and Storage were opened; Path Discovery, Low
+Level, Packets, Normalization and Executable File have no maintained
+JavaScript project.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
