@@ -118,8 +118,8 @@ check skips quietly. Run it locally in dry-run mode without touching GitHub
 comments:
 
 ```
-OPENCODE_API_KEY=... node tools/check-repo-content.mjs --dry-run \
-  --repos owner/repo,owner/repo
+GITHUB_TOKEN=... OPENCODE_API_KEY=... node tools/check-repo-content.mjs \
+  --dry-run --repos=owner/repo,owner/repo
 ```
 
 ## Changing the Rules
