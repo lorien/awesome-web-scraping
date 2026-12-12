@@ -194,6 +194,11 @@ Network : Other, Domain Names and Storage were opened; Path Discovery, Low
 Level, Packets, Normalization and Executable File have no maintained
 JavaScript project.
 
+Batch 9, reviewed on 2026-12-08, merged 7 and rejected 7: devalue, dns-packet,
+chrome-launcher, fast-levenshtein, isbot, mammoth and unpdf joined; GeoIP2-node
+was removed on review. The remaining empty subsections have no maintained
+JavaScript project.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

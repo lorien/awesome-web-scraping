@@ -60,6 +60,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Network : DNS
 * [multicast-dns](https://github.com/mafintosh/multicast-dns) - Low level multicast-dns implementation in pure javascript
 * [node-dns](https://github.com/tjfontaine/node-dns) - Replacement dns module in pure javascript for node.js
+* [dns-packet](https://github.com/mafintosh/dns-packet) - An abstract-encoding compliant module for encoding and decoding DNS packets.
 
 ### Network : Other
 * [tough-cookie](https://github.com/salesforce/tough-cookie) - RFC6265 cookies and a cookie jar for Node.js.
@@ -148,6 +149,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Browser Automation : Tools
 * [browserless](https://github.com/microlinkhq/browserless) - The headless Chrome/Chromium driver on top of Puppeteer.
 * [ghost-cursor](https://github.com/Xetera/ghost-cursor) - Generate human-like mouse movements with Puppeteer or Playwright.
+* [chrome-launcher](https://github.com/GoogleChrome/chrome-launcher) - Launch Google Chrome with ease from Node.
 
 ## Text Processing
 
@@ -160,6 +162,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Text Processing : Text Similarity
 * [leven](https://github.com/sindresorhus/leven) - Measure the difference between two strings with the fastest Levenshtein distance algorithm.
+* [fast-levenshtein](https://github.com/hiddentao/fast-levenshtein) - Efficient Levenshtein distance implementation.
 
 ### Text Processing : Transliteration
 * [transliteration](https://github.com/dzcpy/transliteration) - UTF-8 to ASCII transliteration and slugify module.
@@ -193,6 +196,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Text Processing : User Agent
 * [UAParser.js](https://github.com/faisalman/ua-parser-js) - Lightweight JavaScript-based User-Agent string parser. Supports browser & node.js environment. 
+* [isbot](https://github.com/omrilotan/isbot) - Detect bots, crawlers and spiders by user agent.
 
 ### Text Processing : robots.txt
 * [robots-parser](https://github.com/samclarke/robots-parser) - Node.js robots.txt parser with support for wildcards and crawl-delay.
@@ -234,9 +238,11 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : Office
 * [js-xlsx](https://git.sheetjs.com/sheetjs/sheetjs) - XLSX / XLSM / XLSB / XLS / SpreadsheetML (Excel Spreadsheet) / ODS parser and writer
+* [mammoth](https://github.com/mwilliamson/mammoth.js) - Convert Word documents to HTML.
 
 ### Structured Formats : PDF
 * [pdf.js](https://github.com/mozilla/pdf.js) - PDF reader in JavaScript, with text extraction in Node.
+* [unpdf](https://github.com/unjs/unpdf) - PDF extraction and rendering across all JavaScript runtimes.
 
 ### Structured Formats : CSV
 * [BabyParse](https://github.com/Rich-Harris/BabyParse) - Fast and reliable CSV parser based on Papa Parse. Papa Parse is for the browser, Baby Parse is for Node.js.
@@ -310,6 +316,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ## Data Serialization
 * [superjson](https://github.com/blitz-js/superjson) - Safely serialize JavaScript expressions to a superset of JSON.
+* [devalue](https://github.com/Rich-Harris/devalue) - Serialize values that JSON.stringify cannot handle.
 
 ## Concurrency
 
