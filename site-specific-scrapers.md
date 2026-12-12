@@ -86,6 +86,7 @@ named set of websites, regardless of the implementation language.
 * [shopify-spy](https://github.com/ndgigliotti/shopify-spy) - (Python) Library and CLI that exports product catalogs from Shopify, WooCommerce, Magento, BigCommerce and other online stores through their public endpoints.
 * [google-play-scraper](https://github.com/oxylabs/google-play-scraper) - (Python) Collects app details, reviews and search results from Google Play.
 * [google-play-scraper](https://github.com/facundoolano/google-play-scraper) - (JavaScript) Scrapes app details and reviews from Google Play.
+* [amazon-scraper-api](https://github.com/pangolinfo/amazon-scraper-api) - (Go) Open-source Go Amazon keyword/SERP HTML parser and client tools for Amazon product, Buy Box, BSR, and review data extraction.
 
 ## Other Sites
 
