@@ -1,0 +1,10 @@
+name: Probe
+on:
+  push:
+    branches: [test/ci-probe]
+  workflow_dispatch:
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo probe-ok
