@@ -59,7 +59,7 @@ subcategories.
    niche file formats: Document Conversion, Tabular Data, Office, PDF,
    Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Protobuf,
    MessagePack, BSON, CBOR, Microformats, Executable File, Image Files,
-   File Type Detection, Bookmarks File, Email, and more.
+   File Type Detection, MIME Types, Bookmarks File, Email, and more.
 10. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, schema-validation libraries, extended pickling.
 11. **Concurrency** — event loops, greenlets, thread and process pools.
@@ -110,6 +110,9 @@ consistent across languages.
   and JSON-file stores are not listed.
 - `Image Files` holds image container metadata, dimensions and header
   inspection. Disk images, container images and image editors are not listed.
+- `MIME Types` holds parsers and serializers for media type strings and their
+  parameters. Header values are not transports, so they do not go under
+  `Network`; byte-level sniffing stays in `File Type Detection`.
 - MessagePack, BSON and CBOR libraries go to `Structured Formats :
   MessagePack`, `Structured Formats : BSON` and `Structured Formats : CBOR`;
   libraries that support them alongside other formats stay in

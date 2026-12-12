@@ -204,6 +204,12 @@ xpath, domutils, jsonata, Fuse, binary-parser and serialize-javascript joined,
 and the nlp_compromise entry moved to its renamed compromise URL. jmespath.js
 is stale and saxes is archived. The pool is now exhausted.
 
+Batch 11, reviewed on 2026-12-08, merged 6 and rejected 3: rss-parser,
+postal-mime, magic-bytes, whatwg-mimetype, docx and CycleTLS joined, and the
+CSV entry moved to the renamed supacsv. Node CSV and piscina were already
+listed. pdf-lib, exceljs and unorm are stale. Structured Formats : MIME Types
+was opened for header-value parsers.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,

@@ -93,6 +93,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
 * [browsersmith](https://github.com/jverneuer/browsersmith) - Browser-identical HTTP client for Node.js: byte-accurate TLS (JA3/JA4), HTTP/2 and header-order fingerprints of Chrome, Firefox and Safari, with SOCKS5 proxy and cookie support
 * [got-scraping](https://github.com/apify/got-scraping) - HTTP client made for scraping, based on got.
+* [CycleTLS](https://github.com/Danny-Dasilva/CycleTLS) - Spoof TLS and JA3 fingerprints from Go and JavaScript.
 
 ## HTML/XML Parsing
 
@@ -245,6 +246,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Structured Formats : Office
 * [js-xlsx](https://git.sheetjs.com/sheetjs/sheetjs) - XLSX / XLSM / XLSB / XLS / SpreadsheetML (Excel Spreadsheet) / ODS parser and writer
 * [mammoth](https://github.com/mwilliamson/mammoth.js) - Convert Word documents to HTML.
+* [docx](https://github.com/dolanmiu/docx) - Easily generate and modify .docx files with JavaScript.
 
 ### Structured Formats : PDF
 * [pdf.js](https://github.com/mozilla/pdf.js) - PDF reader in JavaScript, with text extraction in Node.
@@ -252,7 +254,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : CSV
 * [BabyParse](https://github.com/Rich-Harris/BabyParse) - Fast and reliable CSV parser based on Papa Parse. Papa Parse is for the browser, Baby Parse is for Node.js.
-* [CSV](https://github.com/knrz/CSV.js) - A simple, blazing-fast CSV parser and encoder. Full RFC 4180 compliance.
+* [supacsv](https://github.com/CyrusNuevoDia/supacsv) - Fast CSV and TSV library for JavaScript.
 * [PapaParse](https://github.com/mholt/PapaParse) - Fast and powerful CSV parser for the browser and Node.js.
 * [node-csv](https://github.com/adaltas/node-csv) - Full featured CSV parser with a simple API.
 * [fast-csv](https://github.com/C2FO/fast-csv) - CSV parser and formatter for node.
@@ -289,6 +291,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : Atom/RSS
 * [node-feedparser](https://github.com/danmactough/node-feedparser) - Robust RSS, Atom, and RDF feed parsing in Node.js
+* [rss-parser](https://github.com/rbren/rss-parser) - A lightweight RSS parser for Node and the browser.
 
 ### Structured Formats : SQL
 * [SQL Parser](https://github.com/forward/sql-parser) - SQL Parser is a lexer, grammar and parser for SQL written in JS. Currently it is only capable of parsing fairly basic SELECT queries.
@@ -311,6 +314,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : File Type Detection
 * [file-type](https://github.com/sindresorhus/file-type) - Detect the file type of a file, stream, or data.
+* [magic-bytes](https://github.com/LarsKoelpin/magic-bytes) - Detect file types from their magic bytes.
+
+### Structured Formats : MIME Types
+* [whatwg-mimetype](https://github.com/jsdom/whatwg-mimetype) - Parses and serializes MIME type strings.
 
 ### Structured Formats : Torrent
 * [parse-torrent](https://github.com/feross/parse-torrent) - Parse a torrent identifier (magnet uri, .torrent file, info hash)
@@ -320,6 +327,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : Email
 * [mailparser](https://github.com/andris9/mailparser) - Decode mime formatted e-mails
+* [postal-mime](https://github.com/postalsys/postal-mime) - Email parser for browser and serverless environments.
 
 ## Data Serialization
 * [superjson](https://github.com/blitz-js/superjson) - Safely serialize JavaScript expressions to a superset of JSON.
