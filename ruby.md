@@ -92,6 +92,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [LinkThumbnailer](https://github.com/gottfrois/link_thumbnailer) - Ruby gem that generates thumbnail images and videos from a given URL. Much like popular social website with link preview.
 * [docsplit](http://documentcloud.github.io/docsplit/) - Docsplit is a command-line utility and Ruby library for splitting apart documents into their component parts
 * [Ruby Readability](https://github.com/cantino/ruby-readability) - a tool for extracting the primary readable content of a webpage
+* [html2rss](https://github.com/html2rss/html2rss) - Build RSS feeds from websites and JSON APIs, automatically or with a few CSS selectors.
 
 ## Browser Automation
 
