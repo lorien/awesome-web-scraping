@@ -124,7 +124,7 @@ This list contains PHP libraries related to web scraping and data processing
 ### Structured Formats : BBCode
 * [Decoda](https://github.com/milesj/decoda) - A lightweight lexical string parser for BBCode styled markup.
 
-### Structured Formats : vCard
+### Structured Formats : Calendar and Contact Data
 * [vobject](https://github.com/fruux/sabre-vobject) - The VObject library allows you to easily parse and manipulate iCalendar and vCard objects.
 
 ### Structured Formats : File Type Detection

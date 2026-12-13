@@ -59,8 +59,8 @@ subcategories.
    niche file formats: Document Conversion, Tabular Data, Office, PDF,
    Markdown, YAML, TOML, RDF, HDF5, JSON, CSS, ATOM/RSS, SQL, Protobuf,
    MessagePack, BSON, CBOR, Microformats, Executable File, Image Files,
-   File Type Detection, MIME Types, Geospatial Data, Bookmarks File, Email,
-   and more.
+   File Type Detection, MIME Types, Geospatial Data, Calendar and Contact
+   Data, Bookmarks File, Email, and more.
 10. **Data Serialization** — encoding your own objects to wire formats: JSON
    codecs, schema-validation libraries, extended pickling.
 11. **Concurrency** — event loops, greenlets, thread and process pools.
@@ -118,6 +118,11 @@ consistent across languages.
   carry coordinates: GeoJSON, WKT, TopoJSON, KML, GPX. `Geolocation` resolves
   addresses and IPs to places, so geometry never goes there and location
   lookup never goes here. Byte-level sniffing stays in `File Type Detection`.
+- `Calendar and Contact Data` holds parsers and serializers for calendars and
+  contact cards: iCalendar and jCal (RFC 5545, RFC 7265), vCard and jCard
+  (RFC 6350, RFC 7095). HTML-embedded h-event and h-card stay in
+  `Microformats`; a vCard attachment is still `Email` when the message is what
+  is parsed.
 - MessagePack, BSON and CBOR libraries go to `Structured Formats :
   MessagePack`, `Structured Formats : BSON` and `Structured Formats : CBOR`;
   libraries that support them alongside other formats stay in
