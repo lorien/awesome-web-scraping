@@ -101,6 +101,9 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [got-scraping](https://github.com/apify/got-scraping) - HTTP client made for scraping, based on got.
 * [CycleTLS](https://github.com/Danny-Dasilva/CycleTLS) - Spoof TLS and JA3 fingerprints from Go and JavaScript.
 
+### Anti-Detection : Fingerprint Impersonation
+* [fingerprint-suite](https://github.com/apify/fingerprint-suite) - Browser fingerprinting tools for anonymizing scrapers.
+
 ## HTML/XML Parsing
 
 ### HTML/XML Parsing : General
@@ -139,7 +142,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [single-file-cli](https://github.com/gildas-lormeau/single-file-cli) - CLI tool for saving a faithful copy of a complete web page in a single HTML file.
 * [readability](https://github.com/mozilla/readability) - A standalone version of the readability library.
 * [article-extractor](https://github.com/extractus/article-extractor) - Extracts article content from a given URL.
-* [html-to-text](https://github.com/werk85/node-html-to-text) - Advanced HTML to text converter.
+* [html-to-text](https://github.com/html-to-text/node-html-to-text) - Advanced HTML to text converter.
 
 ## Browser Automation
 
@@ -169,6 +172,12 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Text Processing : General
 * [string.js](https://github.com/jprichardson/string.js) - Extra JavaScript string methods.
 * [accounting.js](https://github.com/openexchangerates/accounting.js) - A lightweight JavaScript library for number, money and currency formatting - fully localisable, zero dependencies.
+
+### Text Processing : Regular Expressions
+* [re2](https://github.com/uhop/node-re2) - Bindings for RE2, a fast and safe alternative to the backtracking RegExp engine.
+* [regexp-tree](https://github.com/DmitrySoshnikov/regexp-tree) - Regular expressions processor in JavaScript.
+
+### Text Processing : Format Validation
 * [validator.js](https://github.com/validatorjs/validator.js) - String validation and sanitization.
 
 ### Text Processing : Text Similarity

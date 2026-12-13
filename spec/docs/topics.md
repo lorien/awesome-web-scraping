@@ -216,6 +216,12 @@ SOAP, Geospatial Data and Calendar and Contact Data were empty before this
 batch; the last two entered the canon first. sanitize-html is archived and
 libphonenumber-js was already listed.
 
+Batch 13, reviewed on 2026-12-08, merged 3, moved 1 and rejected 5:
+fingerprint-suite, re2 and regexp-tree joined, validator.js moved to Format
+Validation, and html-to-text took its current repository URL. Regular
+Expressions and Fingerprint Impersonation opened as sections. article-extractor
+was already listed; node_pcap, franc, tinyld and currency.js are stale.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
