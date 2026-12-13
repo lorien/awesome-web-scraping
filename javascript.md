@@ -62,6 +62,12 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 * [node-dns](https://github.com/tjfontaine/node-dns) - Replacement dns module in pure javascript for node.js
 * [dns-packet](https://github.com/mafintosh/dns-packet) - An abstract-encoding compliant module for encoding and decoding DNS packets.
 
+### Network : SSH
+* [ssh2](https://github.com/mscdex/ssh2) - SSH2 client and server modules in pure JavaScript.
+
+### Network : SOAP
+* [node-soap](https://github.com/vpulim/node-soap) - A SOAP client and server for Node.js.
+
 ### Network : Other
 * [tough-cookie](https://github.com/salesforce/tough-cookie) - RFC6265 cookies and a cookie jar for Node.js.
 
@@ -172,6 +178,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Text Processing : Transliteration
 * [transliteration](https://github.com/dzcpy/transliteration) - UTF-8 to ASCII transliteration and slugify module.
+
+### Text Processing : Character Encoding
+* [iconv-lite](https://github.com/ashtuchkin/iconv-lite) - Convert character encodings in pure JavaScript.
+* [encoding.js](https://github.com/polygonplanet/encoding.js) - Convert and detect character encodings in JavaScript.
 
 ### Text Processing : Slugify
 * [slugify](https://github.com/simov/slugify) - Slugifies a string.
@@ -318,6 +328,12 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Structured Formats : MIME Types
 * [whatwg-mimetype](https://github.com/jsdom/whatwg-mimetype) - Parses and serializes MIME type strings.
+
+### Structured Formats : Geospatial Data
+* [turf](https://github.com/Turfjs/turf) - A modular geospatial engine written in JavaScript.
+
+### Structured Formats : Calendar and Contact Data
+* [ical.js](https://github.com/kewisch/ical.js) - Parser for iCalendar (RFC 5545) and vCard (RFC 6350).
 
 ### Structured Formats : Torrent
 * [parse-torrent](https://github.com/feross/parse-torrent) - Parse a torrent identifier (magnet uri, .torrent file, info hash)

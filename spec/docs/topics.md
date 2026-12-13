@@ -210,6 +210,12 @@ CSV entry moved to the renamed supacsv. Node CSV and piscina were already
 listed. pdf-lib, exceljs and unorm are stale. Structured Formats : MIME Types
 was opened for header-value parsers.
 
+Batch 12, reviewed on 2026-12-08, merged 6 and rejected 2: iconv-lite,
+encoding.js, ssh2, node-soap, turf and ical.js joined. Character Encoding, SSH,
+SOAP, Geospatial Data and Calendar and Contact Data were empty before this
+batch; the last two entered the canon first. sanitize-html is archived and
+libphonenumber-js was already listed.
+
 ## Running a sweep
 
 - Query: `topic:<topic> language:<language> pushed:>=<date> stars:>=50`,
