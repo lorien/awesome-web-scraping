@@ -509,6 +509,8 @@ event loops.*
 * [ProxyPool](https://github.com/Python3WebSpider/ProxyPool) - Proxy pool with fetchers, validators and an API server.
 * [cloudproxy](https://github.com/claffin/cloudproxy) - Provisions cloud instances as rotating proxies for scrapers.
 * [swiftshadow](https://github.com/sachin-sankar/swiftshadow) - Retrieves and rotates free public proxies, with country and protocol filters and a cached pool.
+* [socks5-bench](https://github.com/ProxyHatCom/socks5-bench) - CLI to benchmark SOCKS5 proxies: latency, success rate and exit-IP rotation, with JSON export.
+* [ipvet](https://github.com/ProxyHatCom/ipvet) - CLI to check proxy IP reputation: blacklist hits, datacenter/residential classification and a quality score.
 
 ## Proxy Server
 * [shadowsocks](https://github.com/shadowsocks/shadowsocks) - A fast tunnel proxy that helps you bypass firewalls (TCP & UDP support, User management API, TCP Fast Open, Workers and graceful restart, Destination IP blacklist)
