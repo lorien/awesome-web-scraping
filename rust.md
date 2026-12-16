@@ -157,6 +157,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ### Browser Automation : Frameworks
 
 * [bao](https://github.com/putao520/bao) - A Rust-native programmable browser runtime built on Servo and SpiderMonkey.
+* [diting](https://github.com/yinnho/diting) - Single-binary Rust + V8 web & information engine for AI agents (zero Chromium): tiered Markdown extraction, CDP/Playwright, native WebMCP, stealth TLS, and interactive sessions.
 
 ### Browser Automation : Tools
 
