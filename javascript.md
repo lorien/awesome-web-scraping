@@ -2,7 +2,6 @@
 
 This list contains JavaScript libraries related to web scraping and data processing. The content of that list is focused on libs that could be run in nodejs (without real web-browser).
 
-* [apify-eu-b2b-mcp](https://github.com/oriancy/apify-eu-b2b-mcp) - Zero-dependency MIT Node.js CLI and MCP server bridging 6 pure-HTTP Pay-Per-Event Apify Actors (EU KYB, BOAMP/TED public tenders, OFAC/EU/UN sanctions, SEC Form D, FR RGE BTP, EU TARIC duties).
 * [JavaScript Web Scraping](#javascript-web-scraping)
    * [Network](#network)
    * [Web Scraping](#web-scraping)
@@ -75,6 +74,7 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 ## Web Scraping
 
 ### Web Scraping : Frameworks
+* [apify-eu-b2b-mcp](https://github.com/oriancy/apify-eu-b2b-mcp) - Zero-dependency MIT Node.js CLI and MCP server bridging 6 pure-HTTP Pay-Per-Event Apify Actors (EU KYB, BOAMP/TED public tenders, OFAC/EU/UN sanctions, SEC Form D, FR RGE BTP, EU TARIC duties).
 * [webparsy](https://github.com/joseconstela/webparsy) - NodeJS lib and cli for scraping websites using Puppeteer and YAML
 * [node-crawler](https://github.com/sylvinus/node-crawler) - Web Crawler/Spider for NodeJS + server-side jQuery
 * [node-simplecrawler](https://github.com/cgiffard/node-simplecrawler) - Flexible event driven crawler for node
