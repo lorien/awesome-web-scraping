@@ -102,3 +102,4 @@ named set of websites, regardless of the implementation language.
 * [boss-zhipin-scraper](https://github.com/eatmoreduck/boss-zhipin-scraper) - (Python) Chrome-CDP based crawler for BOSS Zhipin job listings, reusing a real login session and defeating font obfuscation.
 * [fundus](https://github.com/flairNLP/fundus) - (Python) Crawls news sites and extracts articles.
 * [arxivscraper](https://github.com/Mahdisadjadi/arxivscraper) - (Python) Scrapes arXiv metadata for a date range and category.
+* [jobscraper_hourly](https://github.com/smresponsibilities/jobscraper_hourly) - (TypeScript) Polls 13,700+ company ATS career boards (Greenhouse, Lever, Ashby, SmartRecruiters, Workday) hourly and sends email alerts for new software roles, keeping state in GitHub Actions cache instead of a database.
