@@ -97,10 +97,10 @@ See also: [HTTP Client with Impersonation](#anti-detection--http-client-with-imp
 
 ### Anti-Detection : HTTP Client with Impersonation
 * [node-wreq](https://github.com/StopMakingThatBigFace/node-wreq) - Node.js (ESM/CJS) HTTP client with native TLS/HTTP2 browser impersonation, JA3/JA4 control and WebSocket support.
-* [impit](https://github.com/apify/impit) - HTTP client with browser impersonation for Node.js and Python, powered by a Rust core.
 * [browsersmith](https://github.com/jverneuer/browsersmith) - Browser-identical HTTP client for Node.js: byte-accurate TLS (JA3/JA4), HTTP/2 and header-order fingerprints of Chrome, Firefox and Safari, with SOCKS5 proxy and cookie support
 * [got-scraping](https://github.com/apify/got-scraping) - HTTP client made for scraping, based on got.
 * [CycleTLS](https://github.com/Danny-Dasilva/CycleTLS) - Spoof TLS and JA3 fingerprints from Go and JavaScript.
+* [impit](https://github.com/apify/impit) - HTTP client with browser impersonation for Node.js and Python, powered by a Rust core.
 
 ### Anti-Detection : Fingerprint Impersonation
 * [fingerprint-suite](https://github.com/apify/fingerprint-suite) - Browser fingerprinting tools for anonymizing scrapers.
