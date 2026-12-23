@@ -118,6 +118,7 @@ Libraries for working with WebSocket.
 * [vcrpy](https://github.com/kevin1024/vcrpy) - Records HTTP interactions to cassettes and replays them in tests.
 * [tenacity](https://github.com/jd/tenacity) - Retry library with configurable backoff and stop policies.
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
+* [driftfix-check](https://github.com/AnastSid1/driftfix-check) - MIT-licensed CLI and Python library for catching silent 0-item scraper drift and locally pruning/redacting HTML snapshots.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
