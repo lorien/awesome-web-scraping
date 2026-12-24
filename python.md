@@ -219,6 +219,7 @@ Libraries for working with WebSocket.
 * [Pinkerton](https://github.com/dsssssssm/Pinkerton) - Crawls a site's JavaScript files and searches them for secrets such as API keys.
 * [TheScrapper](https://github.com/champmq/TheScrapper) - Scrapes emails, phone numbers and social media accounts from a website.
 
+* [ai-agent-data-tools-mcp](https://github.com/chenzhiwei951/ai-agent-data-tools-mcp) - Zero-dependency Python & remote Streamable-HTTP MCP server (Official MCP Registry: `io.github.chenzhiwei951/ai-agent-data-tools`) wrapping 5 browserless async extraction tools for B2B domain/tech-stack enrichment, Hacker News hiring leads, GitHub developer discovery, sitemap/RSS/changelog monitoring, and PyPI/npm/Crates.io package intelligence.
 ## Browser Automation
 
 ### Browser Automation : Drivers
