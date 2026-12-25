@@ -57,6 +57,7 @@ named set of websites, regardless of the implementation language.
 * [googlemaps-scraper](https://github.com/gaspa93/googlemaps-scraper) - (Python) Scrapes Google Maps reviews.
 * [magic_google](https://github.com/howie6879/magic_google) - (Python) Crawls Google search results.
 * [google-reviews-scraper-pro](https://github.com/georgekhananaev/google-reviews-scraper-pro) - (Python) Scrapes Google Maps reviews with images and multi-language support.
+* [google-news-scraper](https://github.com/lewisdonovan/google-news-scraper) - (JavaScript) Scrapes Google News search results, topics, and top stories via RSS feeds and resolves redirect URLs to publisher links.
 
 ## Media and Entertainment
 
