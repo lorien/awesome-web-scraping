@@ -121,6 +121,7 @@ Libraries for working with WebSocket.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
+* [logiover](https://github.com/logiover/logiover-python-sdk) - Zero-dependency Python SDK (`pip install logiover`) for 88 edge-cached REST extraction APIs (LLM Markdown, Google SERP, YouTube transcripts, European KYB) and 329 Pay-Per-Event Apify cloud scrapers.
 
 ## Anti-Detection
 
