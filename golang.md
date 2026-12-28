@@ -45,6 +45,7 @@ This list contains Golang libraries related to web scraping and data processing
 * [flyscrape](https://github.com/philippta/flyscrape) - flyscrape is a standalone and scriptable web scraper.
 * [goscrapy](https://github.com/tech-engine/goscrapy) - Scrapy inspired webscraping framework.
 * [ferret](https://github.com/MontFerret/ferret) - A web scraping tool with a declarative query language.
+* [magpie](https://github.com/motherlodelab/magpie) - Fast, single-binary web scraper that outputs clean Markdown or structured JSON, with an optional MCP server.
 
 ## HTML/XML Parsing
 
