@@ -245,6 +245,8 @@ Libraries for working with WebSocket.
 
 ### Browser Automation : Tools
 * [xvfbwrapper](https://github.com/cgoldberg/xvfbwrapper) - Python wrapper for running a display inside X virtual framebuffer (Xvfb)
+* [undetected-firefox](https://github.com/anxkhn/undetected-firefox) - Surgically patched, Marionette-driven Firefox for stealth browser automation with cross-platform libxul patching, geckodriver `--connect-existing`, and Selenium atom leak shielding.
+
 
 ## Text Processing
 
