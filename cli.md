@@ -23,6 +23,7 @@ This list contains network and data processing tools with command line interface
 * [spider_cli](https://github.com/spider-rs/spider/tree/main/spider_cli) - Command line web crawler written in Rust that crawls a site and downloads or prints its pages
 * [shot-scraper](https://github.com/simonw/shot-scraper) - Command-line tool for screenshots and PDFs of pages, scriptable with JavaScript.
 * [TorCrawl.py](https://github.com/MikeMeliz/TorCrawl.py) - Crawls and extracts regular or onion pages through the Tor network.
+* [magpie](https://github.com/motherlodelab/magpie) - Single-binary web scraper that fetches pages, cleans boilerplate and outputs Markdown or JSON.
 
 ## Content Discovery
 
