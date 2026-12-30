@@ -119,6 +119,7 @@ Libraries for working with WebSocket.
 * [vcrpy](https://github.com/kevin1024/vcrpy) - Records HTTP interactions to cassettes and replays them in tests.
 * [tenacity](https://github.com/jd/tenacity) - Retry library with configurable backoff and stop policies.
 * [mirage](https://github.com/millennialdreamer/mirage) - Anti-detection hardening and soft-ban early-warning radar for Python scrapers
+* [CamouFlow](https://github.com/Tort1k558/Camouflow) - Windows desktop app that records scraping tasks by mouse, runs them across browser profiles and saves tables, with Python steps for the rest.
 
 ### Web Scraping : Path Discovery
 * [dirsearch](https://github.com/maurosoria/dirsearch) - Web path scanner that enumerates directories and files on a target site.
