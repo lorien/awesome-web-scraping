@@ -157,6 +157,7 @@ Libraries for working with WebSocket.
 * [tls-client](https://github.com/FlorianREGAZ/Python-Tls-Client) - Python bindings to a TLS client that mimics browser fingerprints.
 * [wreq-python](https://github.com/0x676e67/wreq-python) - HTTP client that impersonates browser TLS and HTTP/2 fingerprints.
 * [Stealth-Requests](https://github.com/jpjacobpadilla/Stealth-Requests) - Undetected web-scraping library with seamless HTML parsing.
+* [mimicry](https://github.com/roachadam/mimicry) - Go HTTP client with a Python SDK (`mimicry-http`) that reproduces Chrome, Firefox and Safari TLS, HTTP/2, HTTP/3 and header order.
 
 ### Anti-Detection : Fingerprint Impersonation
 * [browserforge](https://github.com/daijro/browserforge) - Generates browser headers and fingerprints that match real browsers.
